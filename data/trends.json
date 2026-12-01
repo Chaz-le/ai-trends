@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-11-30T15:16:15.9022742+00:00",
+  "generatedAt": "2026-12-01T15:52:16.0934648+00:00",
   "weekly": [
     {
       "owner": "mvanhorn",
@@ -33,11 +33,11 @@
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 4898,
-      "totalStars": 77967,
-      "forks": 7002,
+      "starsGained": 4887,
+      "totalStars": 78711,
+      "forks": 7118,
       "license": "MIT",
-      "pushedAt": "11/30/2026 06:40:20",
+      "pushedAt": "12/01/2026 14:47:55",
       "tags": [
         "agent",
         "learning"
@@ -92,11 +92,11 @@
       ],
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
-      "starsGained": 3016,
-      "totalStars": 12921,
-      "forks": 1030,
+      "starsGained": 2904,
+      "totalStars": 13291,
+      "forks": 1058,
       "license": "MIT",
-      "pushedAt": "11/30/2026 06:42:26",
+      "pushedAt": "12/01/2026 15:35:33",
       "tags": [
         "agent",
         "llm",
@@ -134,11 +134,11 @@
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 2387,
-      "totalStars": 14718,
-      "forks": 1768,
+      "starsGained": 2555,
+      "totalStars": 15148,
+      "forks": 1816,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 06:22:01",
+      "pushedAt": "12/01/2026 01:46:15",
       "tags": [
         "agent",
         "llm",
@@ -196,11 +196,11 @@
       ],
       "homepage": "https://nod.n8n.io/",
       "language": "TypeScript",
-      "starsGained": 2065,
-      "totalStars": 5510,
-      "forks": 804,
+      "starsGained": 2264,
+      "totalStars": 5872,
+      "forks": 848,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 15:04:58",
+      "pushedAt": "12/01/2026 15:26:15",
       "tags": [
         "agent",
         "llm",
@@ -243,11 +243,11 @@
       ],
       "homepage": "https://open-codereview.ai",
       "language": "Go",
-      "starsGained": 1958,
-      "totalStars": 57400,
-      "forks": 4648,
+      "starsGained": 1889,
+      "totalStars": 57663,
+      "forks": 4653,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 13:28:27",
+      "pushedAt": "12/01/2026 14:24:05",
       "tags": [
         "agent",
         "llm",
@@ -271,79 +271,6 @@
         "scenarioPoints": [
           "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
           "适用线索：Operating system: Windows, macOS, or Linux."
-        ]
-      }
-    },
-    {
-      "owner": "meta",
-      "repo": "astryx",
-      "fullName": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "topics": [],
-      "homepage": "http://astryx.atmeta.com",
-      "language": "TypeScript",
-      "starsGained": 1803,
-      "totalStars": 34051,
-      "forks": 2655,
-      "license": "MIT",
-      "pushedAt": "11/30/2026 15:07:20",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Astryx",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
-        "projectIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
-        "featurePoints": [
-          "核心线索：An open source design system that's fully customizable and agent ready"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "GoogleChrome",
-      "repo": "modern-web-guidance-src",
-      "fullName": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39191?s=40&v=4",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "topics": [],
-      "homepage": "https://goo.gle/modern-web-guidance",
-      "language": "TypeScript",
-      "starsGained": 1662,
-      "totalStars": 11944,
-      "forks": 801,
-      "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 15:12:27",
-      "tags": [
-        "agent",
-        "coding"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Modern Web Guidance (Source)",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -378,9 +305,9 @@
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 1465,
-      "totalStars": 55255,
-      "forks": 3922,
+      "starsGained": 1722,
+      "totalStars": 55528,
+      "forks": 3939,
       "license": "MIT",
       "pushedAt": "11/26/2026 17:50:16",
       "tags": [
@@ -408,6 +335,119 @@
       }
     },
     {
+      "owner": "meta",
+      "repo": "astryx",
+      "fullName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "topics": [],
+      "homepage": "http://astryx.atmeta.com",
+      "language": "TypeScript",
+      "starsGained": 1655,
+      "totalStars": 34270,
+      "forks": 2667,
+      "license": "MIT",
+      "pushedAt": "12/01/2026 15:48:49",
+      "tags": [
+        "agent"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Astryx",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
+        "projectIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
+        "featurePoints": [
+          "核心线索：An open source design system that's fully customizable and agent ready"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
+      "owner": "GoogleChrome",
+      "repo": "modern-web-guidance-src",
+      "fullName": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39191?s=40&v=4",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "topics": [],
+      "homepage": "https://goo.gle/modern-web-guidance",
+      "language": "TypeScript",
+      "starsGained": 1547,
+      "totalStars": 12182,
+      "forks": 798,
+      "license": "Apache-2.0",
+      "pushedAt": "12/01/2026 14:55:16",
+      "tags": [
+        "agent",
+        "coding"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Modern Web Guidance (Source)",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+        ]
+      }
+    },
+    {
+      "owner": "tradermonty",
+      "repo": "claude-trading-skills",
+      "fullName": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "topics": [],
+      "homepage": "https://tradermonty.github.io/claude-trading-skills/",
+      "language": "Python",
+      "starsGained": 1300,
+      "totalStars": 9323,
+      "forks": 1545,
+      "license": "MIT",
+      "pushedAt": "12/01/2026 15:09:22",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Claude Trading Skills",
+        "category": "pm-skills",
+        "zhTitle": "产品经理 Agent 技能市场",
+        "zhIntro": "面向产品发现、策略、路线图、执行、发布和增长的 Agent 技能集合，把产品经理工作流拆成可复用命令和插件。",
+        "projectIntro": "面向产品发现、策略、路线图、执行、发布和增长的 Agent 技能集合，把产品经理工作流拆成可复用命令和插件。",
+        "featurePoints": [
+          "覆盖产品调研、策略制定、路线图、上线和增长等 PM 常见任务。",
+          "用技能、命令和插件组织工作流，让 Agent 按产品阶段连续执行。",
+          "适合把产品决策过程结构化，而不是只让 AI 做零散问答。"
+        ],
+        "scenarioPoints": [
+          "适合产品经理、创业团队或独立开发者用 AI 辅助做需求判断、发布计划和增长分析。",
+          "可按 README 示例落地：Choose a workflow: Trading Skills Navigator recommends a starting path from your goal."
+        ]
+      }
+    },
+    {
       "owner": "backnotprop",
       "repo": "plannotator",
       "fullName": "backnotprop/plannotator",
@@ -427,11 +467,11 @@
       ],
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
-      "starsGained": 1370,
-      "totalStars": 15818,
-      "forks": 1417,
+      "starsGained": 1258,
+      "totalStars": 16016,
+      "forks": 1413,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 15:15:36",
+      "pushedAt": "12/01/2026 15:50:41",
       "tags": [
         "agent",
         "llm",
@@ -457,42 +497,50 @@
       }
     },
     {
-      "owner": "tradermonty",
-      "repo": "claude-trading-skills",
-      "fullName": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "topics": [],
-      "homepage": "https://tradermonty.github.io/claude-trading-skills/",
-      "language": "Python",
-      "starsGained": 1220,
-      "totalStars": 9185,
-      "forks": 1542,
-      "license": "MIT",
-      "pushedAt": "11/30/2026 14:37:03",
+      "owner": "ChromeDevTools",
+      "repo": "chrome-devtools-mcp",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
+      "description": "Chrome DevTools for coding agents",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "homepage": "https://developer.chrome.com/docs/devtools/agents",
+      "language": "TypeScript",
+      "starsGained": 1006,
+      "totalStars": 60062,
+      "forks": 4846,
+      "license": "Apache-2.0",
+      "pushedAt": "12/01/2026 15:24:34",
       "tags": [
         "agent",
-        "llm",
-        "learning"
+        "coding"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "Claude Trading Skills",
-        "category": "pm-skills",
-        "zhTitle": "产品经理 Agent 技能市场",
-        "zhIntro": "面向产品发现、策略、路线图、执行、发布和增长的 Agent 技能集合，把产品经理工作流拆成可复用命令和插件。",
-        "projectIntro": "面向产品发现、策略、路线图、执行、发布和增长的 Agent 技能集合，把产品经理工作流拆成可复用命令和插件。",
+        "readmeTitle": "Chrome DevTools for agents",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
         "featurePoints": [
-          "覆盖产品调研、策略制定、路线图、上线和增长等 PM 常见任务。",
-          "用技能、命令和插件组织工作流，让 Agent 按产品阶段连续执行。",
-          "适合把产品决策过程结构化，而不是只让 AI 做零散问答。"
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合产品经理、创业团队或独立开发者用 AI 辅助做需求判断、发布计划和增长分析。",
-          "可按 README 示例落地：Choose a workflow: Trading Skills Navigator recommends a starting path from your goal."
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Google collects usage statistics (such as tool invocation success rates, latency, and environment information) to improve the reliability and performance of Chrome DevTools MCP."
         ]
       }
     },
@@ -527,11 +575,11 @@
       ],
       "homepage": "https://univer.ai",
       "language": "TypeScript",
-      "starsGained": 1068,
-      "totalStars": 32221,
-      "forks": 2851,
+      "starsGained": 975,
+      "totalStars": 32304,
+      "forks": 2852,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 15:13:57",
+      "pushedAt": "12/01/2026 13:01:44",
       "tags": [
         "agent"
       ],
@@ -552,54 +600,6 @@
         "scenarioPoints": [
           "适合企业资料入库、PDF/Office 文档问答、知识库构建和批量文档预处理。",
           "可按 README 示例落地：For manual control, see the Plugin Mode example below."
-        ]
-      }
-    },
-    {
-      "owner": "ChromeDevTools",
-      "repo": "chrome-devtools-mcp",
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
-      "description": "Chrome DevTools for coding agents",
-      "topics": [
-        "browser",
-        "chrome",
-        "chrome-devtools",
-        "debugging",
-        "devtools",
-        "mcp",
-        "mcp-server",
-        "puppeteer"
-      ],
-      "homepage": "https://developer.chrome.com/docs/devtools/agents",
-      "language": "TypeScript",
-      "starsGained": 1061,
-      "totalStars": 59915,
-      "forks": 4833,
-      "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 11:07:41",
-      "tags": [
-        "agent",
-        "coding"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Chrome DevTools for agents",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Google collects usage statistics (such as tool invocation success rates, latency, and environment information) to improve the reliability and performance of Chrome DevTools MCP."
         ]
       }
     }
@@ -624,11 +624,11 @@
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 52556,
-      "totalStars": 84715,
-      "forks": 14836,
+      "starsGained": 51651,
+      "totalStars": 85870,
+      "forks": 15003,
       "license": "MIT",
-      "pushedAt": "11/30/2026 15:15:50",
+      "pushedAt": "12/01/2026 15:42:19",
       "tags": [
         "agent",
         "llm"
@@ -673,9 +673,9 @@
       ],
       "homepage": "",
       "language": "JavaScript",
-      "starsGained": 43076,
-      "totalStars": 91288,
-      "forks": 2598,
+      "starsGained": 40507,
+      "totalStars": 92070,
+      "forks": 2615,
       "license": "NOASSERTION",
       "pushedAt": "11/30/2026 08:02:53",
       "tags": [
@@ -712,9 +712,9 @@
       "topics": [],
       "homepage": "",
       "language": "JavaScript",
-      "starsGained": 27928,
-      "totalStars": 80410,
-      "forks": 5471,
+      "starsGained": 26065,
+      "totalStars": 81014,
+      "forks": 5517,
       "license": "MIT",
       "pushedAt": "09/14/2026 19:29:02",
       "tags": [
@@ -741,6 +741,45 @@
       }
     },
     {
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "topics": [],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 24242,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "security-scanner",
+        "zhTitle": "AI Agent 技能安全扫描器",
+        "zhIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
+        "projectIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
+        "featurePoints": [
+          "扫描 Git 仓库、URL、压缩包、目录或单文件中的 Agent 技能内容。",
+          "结合静态规则和可选 LLM 语义分析，识别恶意指令、危险权限和供应链风险。",
+          "可查询漏洞数据源，帮助发现依赖或代码中的已知安全问题。"
+        ],
+        "scenarioPoints": [
+          "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。"
+        ]
+      }
+    },
+    {
       "owner": "pbakaus",
       "repo": "impeccable",
       "fullName": "pbakaus/impeccable",
@@ -756,11 +795,11 @@
       ],
       "homepage": "https://impeccable.style",
       "language": "Rust",
-      "starsGained": 24980,
-      "totalStars": 119357,
-      "forks": 7155,
+      "starsGained": 22149,
+      "totalStars": 120105,
+      "forks": 7220,
       "license": "Apache-2.0",
-      "pushedAt": "11/29/2026 01:13:39",
+      "pushedAt": "12/01/2026 12:35:01",
       "tags": [
         "agent",
         "coding",
@@ -786,63 +825,6 @@
       }
     },
     {
-      "owner": "elementalsouls",
-      "repo": "Claude-BugHunter",
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-      "language": "Python",
-      "starsGained": 22883,
-      "totalStars": 29625,
-      "forks": 3013,
-      "license": "MIT",
-      "pushedAt": "11/30/2026 04:30:51",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "claude-bughunter",
-        "category": "security-scanner",
-        "zhTitle": "AI Agent 技能安全扫描器",
-        "zhIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
-        "projectIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
-        "featurePoints": [
-          "扫描 Git 仓库、URL、压缩包、目录或单文件中的 Agent 技能内容。",
-          "结合静态规则和可选 LLM 语义分析，识别恶意指令、危险权限和供应链风险。",
-          "可查询漏洞数据源，帮助发现依赖或代码中的已知安全问题。"
-        ],
-        "scenarioPoints": [
-          "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。",
-          "适用线索：Option A — install as a Claude Code plugin (recommended). From inside Claude Code:"
-        ]
-      }
-    },
-    {
       "owner": "milind-soni",
       "repo": "OpenMausBot",
       "fullName": "milind-soni/OpenMausBot",
@@ -864,11 +846,11 @@
       ],
       "homepage": "https://www.mausbot.com/",
       "language": "TypeScript",
-      "starsGained": 22104,
-      "totalStars": 29273,
-      "forks": 4158,
+      "starsGained": 20304,
+      "totalStars": 29663,
+      "forks": 4224,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 15:12:31",
+      "pushedAt": "12/01/2026 15:38:24",
       "tags": [
         "agent",
         "llm"
@@ -903,9 +885,9 @@
       "topics": [],
       "homepage": "https://www.usehallmark.com/",
       "language": "CSS",
-      "starsGained": 21544,
-      "totalStars": 63393,
-      "forks": 3514,
+      "starsGained": 20258,
+      "totalStars": 64136,
+      "forks": 3571,
       "license": "MIT",
       "pushedAt": "11/11/2026 11:56:16",
       "tags": [
@@ -926,6 +908,48 @@
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
+      "owner": "anthropics",
+      "repo": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
+      "description": "Public repository for Agent Skills",
+      "topics": [
+        "agent-skills"
+      ],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 17538,
+      "totalStars": 203097,
+      "forks": 23773,
+      "license": "",
+      "pushedAt": "11/16/2026 14:22:50",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Skills",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Example usage 1"
         ]
       }
     },
@@ -955,11 +979,11 @@
       ],
       "homepage": "https://usemagpie.ai",
       "language": "Go",
-      "starsGained": 18389,
-      "totalStars": 43616,
-      "forks": 4009,
+      "starsGained": 17361,
+      "totalStars": 44238,
+      "forks": 4070,
       "license": "MIT",
-      "pushedAt": "11/30/2026 15:09:57",
+      "pushedAt": "12/01/2026 15:38:55",
       "tags": [
         "agent",
         "llm",
@@ -986,93 +1010,29 @@
       }
     },
     {
-      "owner": "anthropics",
-      "repo": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
-      "homepage": "",
-      "language": "Python",
-      "starsGained": 18120,
-      "totalStars": 202638,
-      "forks": 23721,
-      "license": "",
-      "pushedAt": "11/16/2026 14:22:50",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Skills",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Example usage 1"
-        ]
-      }
-    },
-    {
       "owner": "heygen-com",
       "repo": "hyperframes",
       "fullName": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "homepage": "https://hyperframes.studio",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
-      "starsGained": 17617,
-      "totalStars": 93130,
-      "forks": 8709,
-      "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 14:54:47",
+      "starsGained": 17156,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
-        "llm",
-        "learning"
+        "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "or, with no picker (scripts, CI):",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "academic-research",
         "zhTitle": "学术研究写作技能集",
         "zhIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
@@ -1083,8 +1043,7 @@
           "强调研究输出质量和可审阅流程，而不是通用聊天问答。"
         ],
         "scenarioPoints": [
-          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
-          "适用线索：Using Claude Code, Codex, Cursor, or another coding agent? Install the skills once, then ask your agent to make a video."
+          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。"
         ]
       }
     },
@@ -1119,11 +1078,11 @@
       ],
       "homepage": "https://claude-mem.ai",
       "language": "TypeScript",
-      "starsGained": 16982,
-      "totalStars": 120796,
-      "forks": 10514,
+      "starsGained": 14470,
+      "totalStars": 121087,
+      "forks": 10544,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 00:44:01",
+      "pushedAt": "11/30/2026 22:46:58",
       "tags": [
         "agent",
         "llm",
@@ -1171,11 +1130,11 @@
       ],
       "homepage": "http://arxiv.org/abs/2604.26962",
       "language": "Python",
-      "starsGained": 15346,
-      "totalStars": 64495,
-      "forks": 7774,
+      "starsGained": 12526,
+      "totalStars": 64822,
+      "forks": 7812,
       "license": "Apache-2.0",
-      "pushedAt": "11/30/2026 13:04:37",
+      "pushedAt": "12/01/2026 13:55:56",
       "tags": [
         "agent",
         "rag",
