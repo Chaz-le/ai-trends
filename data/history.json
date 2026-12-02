@@ -1,44 +1,6 @@
 {
-  "generatedAt": "2026-12-01T22:31:59.154Z",
+  "generatedAt": "2026-12-02T21:34:48.774Z",
   "snapshots": [
-    {
-      "date": "2026-10-03",
-      "generatedAt": "2026-10-03T09:49:46.1314211+00:00",
-      "repos": {
-        "debpalash/VoiceStudio": {
-          "stars": 52157,
-          "periodGain": 16475
-        },
-        "vectorize-io/hindsight": {
-          "stars": 44845,
-          "periodGain": 22756
-        },
-        "paperclipai/paperclip": {
-          "stars": 96462,
-          "periodGain": 16583
-        },
-        "rohitg00/ai-engineering-from-scratch": {
-          "stars": 62783,
-          "periodGain": 5600
-        },
-        "pbakaus/impeccable": {
-          "stars": 74571,
-          "periodGain": 3124
-        },
-        "heygen-com/hyperframes": {
-          "stars": 56064,
-          "periodGain": 12185
-        },
-        "TencentCloud/Octop": {
-          "stars": 6477,
-          "periodGain": 1425
-        },
-        "alirezarezvani/claude-skills": {
-          "stars": 27379,
-          "periodGain": 832
-        }
-      }
-    },
     {
       "date": "2026-10-04",
       "generatedAt": "2026-10-04T10:33:05.3484729+00:00",
@@ -4986,6 +4948,108 @@
         "HKUDS/DeepTutor": {
           "stars": 64874,
           "periodGain": 12526
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T21:34:20.6845856+00:00",
+      "repos": {
+        "mvanhorn/last30days-skill": {
+          "stars": 79504,
+          "periodGain": 4939
+        },
+        "kajisho5/ffmpeg-skill": {
+          "stars": 13687,
+          "periodGain": 2804
+        },
+        "google-labs-code/stitch-skills": {
+          "stars": 15657,
+          "periodGain": 2622
+        },
+        "n8n-io/nod": {
+          "stars": 6225,
+          "periodGain": 2504
+        },
+        "obsidianmd/obsidian-skills": {
+          "stars": 55837,
+          "periodGain": 1935
+        },
+        "alibaba/open-code-review": {
+          "stars": 57892,
+          "periodGain": 1761
+        },
+        "meta/astryx": {
+          "stars": 34467,
+          "periodGain": 1529
+        },
+        "GoogleChrome/modern-web-guidance-src": {
+          "stars": 12393,
+          "periodGain": 1487
+        },
+        "backnotprop/plannotator": {
+          "stars": 16198,
+          "periodGain": 1222
+        },
+        "tradermonty/claude-trading-skills": {
+          "stars": 9499,
+          "periodGain": 1116
+        },
+        "ChromeDevTools/chrome-devtools-mcp": {
+          "stars": 60203,
+          "periodGain": 969
+        },
+        "ag-ui-protocol/ag-ui": {
+          "stars": 22490,
+          "periodGain": 883
+        },
+        "pingdotgg/t3code": {
+          "stars": 87282,
+          "periodGain": 49700
+        },
+        "Ebony-Vinyl/dsh-our-free-model": {
+          "stars": 92917,
+          "periodGain": 39629
+        },
+        "elementalsouls/Claude-BugHunter": {
+          "stars": 33034,
+          "periodGain": 25825
+        },
+        "cloudflare/security-audit-skill": {
+          "stars": 81620,
+          "periodGain": 25473
+        },
+        "pbakaus/impeccable": {
+          "stars": 120924,
+          "periodGain": 21714
+        },
+        "Nutlope/hallmark": {
+          "stars": 65152,
+          "periodGain": 20003
+        },
+        "milind-soni/OpenMausBot": {
+          "stars": 30038,
+          "periodGain": 19783
+        },
+        "anthropics/skills": {
+          "stars": 203615,
+          "periodGain": 17593
+        },
+        "heygen-com/hyperframes": {
+          "stars": 94726,
+          "periodGain": 17361
+        },
+        "yetone/magpie": {
+          "stars": 44861,
+          "periodGain": 17257
+        },
+        "thedotmack/claude-mem": {
+          "stars": 121378,
+          "periodGain": 13258
+        },
+        "HKUDS/DeepTutor": {
+          "stars": 65160,
+          "periodGain": 11735
         }
       }
     }
