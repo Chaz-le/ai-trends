@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-03T03:43:26.9072198+00:00",
+  "generatedAt": "2026-12-04T00:56:35.7310235+00:00",
   "weekly": [
     {
       "owner": "mvanhorn",
@@ -33,11 +33,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 4684,
-      "totalStars": 79684,
-      "forks": 7288,
+      "starsGained": 4623,
+      "totalStars": 80228,
+      "forks": 7391,
       "license": "MIT",
-      "pushedAt": "12/02/2026 23:03:30",
+      "pushedAt": "12/03/2026 06:41:32",
       "tags": [
         "agent",
         "learning"
@@ -58,6 +58,47 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合做产品调研、竞品观察、热点复盘、市场信号收集和会议前背景梳理。"
+        ]
+      }
+    },
+    {
+      "owner": "google-labs-code",
+      "repo": "stitch-skills",
+      "fullName": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "topics": [],
+      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "language": "TypeScript",
+      "starsGained": 2852,
+      "totalStars": 16129,
+      "forks": 1846,
+      "license": "Apache-2.0",
+      "pushedAt": "12/03/2026 16:46:19",
+      "tags": [
+        "agent",
+        "llm",
+        "coding",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Stitch Design Skills",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "featurePoints": [
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+        ],
+        "scenarioPoints": [
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "适用线索：Paste this prompt into your coding agent (Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, etc.):"
         ]
       }
     },
@@ -92,11 +133,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://nod.n8n.io/",
       "language": "TypeScript",
-      "starsGained": 2709,
-      "totalStars": 6306,
-      "forks": 916,
+      "starsGained": 2652,
+      "totalStars": 6566,
+      "forks": 942,
       "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 01:18:44",
+      "pushedAt": "12/03/2026 23:39:31",
       "tags": [
         "agent",
         "llm",
@@ -153,11 +194,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
-      "starsGained": 2675,
-      "totalStars": 13754,
-      "forks": 1083,
+      "starsGained": 2577,
+      "totalStars": 14014,
+      "forks": 1099,
       "license": "MIT",
-      "pushedAt": "12/02/2026 23:38:30",
+      "pushedAt": "12/04/2026 00:41:52",
       "tags": [
         "agent",
         "llm",
@@ -182,47 +223,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
-        ]
-      }
-    },
-    {
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "fullName": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "topics": [],
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "language": "TypeScript",
-      "starsGained": 2668,
-      "totalStars": 15781,
-      "forks": 1834,
-      "license": "Apache-2.0",
-      "pushedAt": "12/01/2026 18:35:50",
-      "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Stitch Design Skills",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：Paste this prompt into your coding agent (Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, etc.):"
         ]
       }
     },
@@ -257,9 +257,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 2082,
-      "totalStars": 55890,
-      "forks": 3953,
+      "starsGained": 2175,
+      "totalStars": 56096,
+      "forks": 3962,
       "license": "MIT",
       "pushedAt": "11/26/2026 17:50:16",
       "tags": [
@@ -303,11 +303,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://open-codereview.ai",
       "language": "Go",
-      "starsGained": 1678,
-      "totalStars": 57926,
-      "forks": 4626,
+      "starsGained": 1511,
+      "totalStars": 58056,
+      "forks": 4616,
       "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 03:36:26",
+      "pushedAt": "12/03/2026 10:56:32",
       "tags": [
         "agent",
         "llm",
@@ -344,11 +344,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "http://astryx.atmeta.com",
       "language": "TypeScript",
-      "starsGained": 1429,
-      "totalStars": 34514,
-      "forks": 2687,
+      "starsGained": 1409,
+      "totalStars": 34737,
+      "forks": 2703,
       "license": "MIT",
-      "pushedAt": "12/03/2026 03:42:43",
+      "pushedAt": "12/04/2026 00:46:37",
       "tags": [
         "agent"
       ],
@@ -379,11 +379,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://goo.gle/modern-web-guidance",
       "language": "TypeScript",
-      "starsGained": 1420,
-      "totalStars": 12429,
-      "forks": 783,
+      "starsGained": 1319,
+      "totalStars": 12511,
+      "forks": 757,
       "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 03:05:10",
+      "pushedAt": "12/03/2026 16:20:50",
       "tags": [
         "agent",
         "coding"
@@ -427,11 +427,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
-      "starsGained": 1177,
-      "totalStars": 16232,
-      "forks": 1387,
+      "starsGained": 1153,
+      "totalStars": 16355,
+      "forks": 1379,
       "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 03:26:17",
+      "pushedAt": "12/03/2026 22:14:23",
       "tags": [
         "agent",
         "llm",
@@ -466,11 +466,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
       "language": "Python",
-      "starsGained": 1076,
-      "totalStars": 9533,
-      "forks": 1526,
+      "starsGained": 1089,
+      "totalStars": 9650,
+      "forks": 1514,
       "license": "MIT",
-      "pushedAt": "12/02/2026 13:22:27",
+      "pushedAt": "12/03/2026 06:26:18",
       "tags": [
         "agent",
         "llm",
@@ -515,11 +515,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://developer.chrome.com/docs/devtools/agents",
       "language": "TypeScript",
-      "starsGained": 922,
-      "totalStars": 60234,
-      "forks": 4846,
+      "starsGained": 933,
+      "totalStars": 60375,
+      "forks": 4856,
       "license": "Apache-2.0",
-      "pushedAt": "12/02/2026 20:52:11",
+      "pushedAt": "12/03/2026 15:55:33",
       "tags": [
         "agent",
         "coding"
@@ -560,11 +560,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://ag-ui.com",
       "language": "TypeScript",
-      "starsGained": 808,
-      "totalStars": 22504,
-      "forks": 2072,
+      "starsGained": 753,
+      "totalStars": 22575,
+      "forks": 2051,
       "license": "MIT",
-      "pushedAt": "12/03/2026 00:09:04",
+      "pushedAt": "12/03/2026 23:38:04",
       "tags": [
         "agent"
       ],
@@ -607,11 +607,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 47623,
-      "totalStars": 87552,
-      "forks": 15211,
+      "starsGained": 45414,
+      "totalStars": 88527,
+      "forks": 15332,
       "license": "MIT",
-      "pushedAt": "12/03/2026 03:42:08",
+      "pushedAt": "12/04/2026 00:54:19",
       "tags": [
         "agent",
         "llm"
@@ -656,11 +656,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "JavaScript",
-      "starsGained": 38831,
-      "totalStars": 93069,
-      "forks": 2654,
+      "starsGained": 37714,
+      "totalStars": 93642,
+      "forks": 2667,
       "license": "NOASSERTION",
-      "pushedAt": "11/30/2026 08:02:53",
+      "pushedAt": "12/03/2026 16:00:49",
       "tags": [
         "agent",
         "llm",
@@ -692,31 +692,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "topics": [],
+      "homepage": "",
       "language": "Python",
-      "starsGained": 27436,
-      "totalStars": 33330,
-      "forks": 3300,
-      "license": "MIT",
-      "pushedAt": "12/02/2026 07:01:33",
+      "starsGained": 28887,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm",
@@ -751,9 +734,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "JavaScript",
-      "starsGained": 24957,
-      "totalStars": 81715,
-      "forks": 5568,
+      "starsGained": 24416,
+      "totalStars": 82055,
+      "forks": 5591,
       "license": "MIT",
       "pushedAt": "09/14/2026 19:29:02",
       "tags": [
@@ -795,11 +778,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://impeccable.style",
       "language": "Rust",
-      "starsGained": 21211,
-      "totalStars": 121037,
-      "forks": 7298,
+      "starsGained": 20719,
+      "totalStars": 121573,
+      "forks": 7332,
       "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 03:34:01",
+      "pushedAt": "12/04/2026 00:49:51",
       "tags": [
         "agent",
         "coding",
@@ -834,9 +817,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://www.usehallmark.com/",
       "language": "CSS",
-      "starsGained": 19575,
-      "totalStars": 65406,
-      "forks": 3642,
+      "starsGained": 19701,
+      "totalStars": 66220,
+      "forks": 3689,
       "license": "MIT",
       "pushedAt": "11/11/2026 11:56:16",
       "tags": [
@@ -882,11 +865,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.mausbot.com/",
       "language": "TypeScript",
-      "starsGained": 19211,
-      "totalStars": 30104,
-      "forks": 4292,
+      "starsGained": 18938,
+      "totalStars": 30326,
+      "forks": 4335,
       "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 02:50:55",
+      "pushedAt": "12/04/2026 00:35:15",
       "tags": [
         "agent",
         "llm"
@@ -923,11 +906,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 17562,
-      "totalStars": 203708,
-      "forks": 23850,
+      "starsGained": 17590,
+      "totalStars": 204041,
+      "forks": 23885,
       "license": "",
-      "pushedAt": "12/01/2026 23:11:29",
+      "pushedAt": "12/03/2026 05:36:07",
       "tags": [
         "agent",
         "llm",
@@ -960,45 +943,23 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/heygen-com/hyperframes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "homepage": "https://hyperframes.studio",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
-      "starsGained": 17451,
-      "totalStars": 94862,
-      "forks": 8921,
-      "license": "Apache-2.0",
-      "pushedAt": "12/03/2026 03:36:13",
+      "starsGained": 17495,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
-        "llm",
-        "learning"
+        "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "or, with no picker (scripts, CI):",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "academic-research",
         "zhTitle": "学术研究写作技能集",
         "zhIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
@@ -1009,8 +970,7 @@ window.GITHUB_AI_TRENDS = {
           "强调研究输出质量和可审阅流程，而不是通用聊天问答。"
         ],
         "scenarioPoints": [
-          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
-          "适用线索：Using Claude Code, Codex, Cursor, or another coding agent? Install the skills once, then ask your agent to make a video."
+          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。"
         ]
       }
     },
@@ -1040,11 +1000,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://usemagpie.ai",
       "language": "Go",
-      "starsGained": 17005,
-      "totalStars": 44993,
-      "forks": 4134,
+      "starsGained": 16764,
+      "totalStars": 45342,
+      "forks": 4173,
       "license": "MIT",
-      "pushedAt": "12/03/2026 03:31:57",
+      "pushedAt": "12/04/2026 00:25:18",
       "tags": [
         "agent",
         "llm",
@@ -1067,6 +1027,55 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
           "适用线索：3 · Pick a model for each agent on the Agents page. Start a new session and it's on the new model."
+        ]
+      }
+    },
+    {
+      "owner": "HKUDS",
+      "repo": "DeepTutor",
+      "fullName": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150592536?s=40&v=4",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "topics": [
+        "ai-agents",
+        "ai-tutor",
+        "clawbot",
+        "cli-tool",
+        "deepresearch",
+        "interactive-learning",
+        "learning",
+        "multi-agent-systems",
+        "rag"
+      ],
+      "homepage": "http://arxiv.org/abs/2604.26962",
+      "language": "Python",
+      "starsGained": 11071,
+      "totalStars": 65424,
+      "forks": 7869,
+      "license": "Apache-2.0",
+      "pushedAt": "12/03/2026 12:36:25",
+      "tags": [
+        "agent",
+        "rag",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "One shot, machine-readable",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "featurePoints": [
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+        ],
+        "scenarioPoints": [
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
     },
@@ -1101,11 +1110,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://claude-mem.ai",
       "language": "TypeScript",
-      "starsGained": 11718,
-      "totalStars": 121422,
-      "forks": 10582,
+      "starsGained": 10766,
+      "totalStars": 121611,
+      "forks": 10595,
       "license": "Apache-2.0",
-      "pushedAt": "12/02/2026 18:02:11",
+      "pushedAt": "12/03/2026 19:26:33",
       "tags": [
         "agent",
         "llm",
@@ -1130,55 +1139,6 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
           "可按 README 示例落地：Your memory lives in /.claude-mem on your machine. Cloud sync is opt-in. Anonymous usage analytics are on by default; npx claude-mem telemetry disable turns them off (what's collected)."
-        ]
-      }
-    },
-    {
-      "owner": "HKUDS",
-      "repo": "DeepTutor",
-      "fullName": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/150592536?s=40&v=4",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-      "topics": [
-        "ai-agents",
-        "ai-tutor",
-        "clawbot",
-        "cli-tool",
-        "deepresearch",
-        "interactive-learning",
-        "learning",
-        "multi-agent-systems",
-        "rag"
-      ],
-      "homepage": "http://arxiv.org/abs/2604.26962",
-      "language": "Python",
-      "starsGained": 11282,
-      "totalStars": 65227,
-      "forks": 7855,
-      "license": "Apache-2.0",
-      "pushedAt": "12/02/2026 16:23:43",
-      "tags": [
-        "agent",
-        "rag",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "One shot, machine-readable",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
     }
