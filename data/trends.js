@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-05T13:14:58.1189979+00:00",
+  "generatedAt": "2026-12-06T07:16:16.7617906+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -33,11 +33,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 14211,
-      "totalStars": 157520,
-      "forks": 10142,
+      "starsGained": 14537,
+      "totalStars": 158789,
+      "forks": 10243,
       "license": "MIT",
-      "pushedAt": "12/05/2026 13:13:00",
+      "pushedAt": "12/06/2026 07:16:02",
       "tags": [
         "agent",
         "llm"
@@ -80,9 +80,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 6175,
-      "totalStars": 333083,
-      "forks": 29856,
+      "starsGained": 5922,
+      "totalStars": 333450,
+      "forks": 29902,
       "license": "MIT",
       "pushedAt": "11/28/2026 05:13:56",
       "tags": [
@@ -128,11 +128,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://diagramdesign.dev",
       "language": "HTML",
-      "starsGained": 4880,
-      "totalStars": 79397,
-      "forks": 5562,
+      "starsGained": 4816,
+      "totalStars": 79664,
+      "forks": 5591,
       "license": "MIT",
-      "pushedAt": "12/01/2026 23:45:54",
+      "pushedAt": "12/05/2026 21:19:26",
       "tags": [
         "agent",
         "llm",
@@ -155,6 +155,57 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+        ]
+      }
+    },
+    {
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "homepage": "https://getdesign.md/design-md-pro",
+      "language": "",
+      "starsGained": 4625,
+      "totalStars": 135144,
+      "forks": 14847,
+      "license": "MIT",
+      "pushedAt": "12/02/2026 21:06:00",
+      "tags": [
+        "agent",
+        "coding",
+        "generation",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Awesome DESIGN.md",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：Copy a site's DESIGN.md into your project root"
         ]
       }
     },
@@ -189,11 +240,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://autoclip.tv/",
       "language": "Python",
-      "starsGained": 4676,
-      "totalStars": 22253,
-      "forks": 3088,
+      "starsGained": 4478,
+      "totalStars": 22431,
+      "forks": 3112,
       "license": "MIT",
-      "pushedAt": "12/05/2026 11:44:05",
+      "pushedAt": "12/06/2026 06:48:30",
       "tags": [
         "agent",
         "llm",
@@ -249,11 +300,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 4550,
-      "totalStars": 80902,
-      "forks": 7516,
+      "starsGained": 4425,
+      "totalStars": 81158,
+      "forks": 7541,
       "license": "MIT",
-      "pushedAt": "12/05/2026 06:27:41",
+      "pushedAt": "12/06/2026 06:27:40",
       "tags": [
         "agent",
         "learning"
@@ -274,57 +325,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合做产品调研、竞品观察、热点复盘、市场信号收集和会议前背景梳理。"
-        ]
-      }
-    },
-    {
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "fullName": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "topics": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "homepage": "https://getdesign.md/design-md-pro",
-      "language": "",
-      "starsGained": 3289,
-      "totalStars": 134089,
-      "forks": 14703,
-      "license": "MIT",
-      "pushedAt": "12/02/2026 21:06:00",
-      "tags": [
-        "agent",
-        "coding",
-        "generation",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Awesome DESIGN.md",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：Copy a site's DESIGN.md into your project root"
         ]
       }
     },
@@ -359,9 +359,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://mjmirza.github.io/app-store-compliance/",
       "language": "Shell",
-      "starsGained": 3284,
-      "totalStars": 11174,
-      "forks": 949,
+      "starsGained": 3008,
+      "totalStars": 11288,
+      "forks": 956,
       "license": "NOASSERTION",
       "pushedAt": "12/05/2026 11:51:35",
       "tags": [
@@ -398,11 +398,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 2963,
-      "totalStars": 16621,
-      "forks": 1912,
+      "starsGained": 2930,
+      "totalStars": 16804,
+      "forks": 1931,
       "license": "Apache-2.0",
-      "pushedAt": "12/05/2026 04:49:34",
+      "pushedAt": "12/05/2026 20:55:06",
       "tags": [
         "agent",
         "llm",
@@ -447,9 +447,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://heretic-project.org",
       "language": "Python",
-      "starsGained": 2050,
-      "totalStars": 45609,
-      "forks": 8677,
+      "starsGained": 2158,
+      "totalStars": 45763,
+      "forks": 8787,
       "license": "AGPL-3.0",
       "pushedAt": "11/28/2026 10:32:25",
       "tags": [
@@ -467,41 +467,6 @@ window.GITHUB_AI_TRENDS = {
         "projectIntro": "该项目的 GitHub 简介是：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "featurePoints": [
           "核心线索：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "cursor",
-      "repo": "plugins",
-      "fullName": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-      "description": "Cursor plugin specification and official plugins",
-      "topics": [],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 1667,
-      "totalStars": 21781,
-      "forks": 2697,
-      "license": "",
-      "pushedAt": "12/05/2026 07:20:59",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Cursor plugins",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
-        "projectIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
-        "featurePoints": [
-          "核心线索：Cursor plugin specification and official plugins"
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
@@ -529,11 +494,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
-      "starsGained": 1386,
-      "totalStars": 17736,
-      "forks": 1264,
+      "starsGained": 2111,
+      "totalStars": 18494,
+      "forks": 1350,
       "license": "MIT",
-      "pushedAt": "12/05/2026 13:14:43",
+      "pushedAt": "12/05/2026 23:37:17",
       "tags": [
         "agent",
         "llm",
@@ -558,6 +523,41 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "cursor",
+      "repo": "plugins",
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+      "description": "Cursor plugin specification and official plugins",
+      "topics": [],
+      "homepage": "",
+      "language": "TypeScript",
+      "starsGained": 1728,
+      "totalStars": 21970,
+      "forks": 2764,
+      "license": "",
+      "pushedAt": "12/05/2026 22:25:54",
+      "tags": [
+        "agent"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Cursor plugins",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
+        "projectIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
+        "featurePoints": [
+          "核心线索：Cursor plugin specification and official plugins"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "anthropics",
       "repo": "formal-math",
       "fullName": "anthropics/formal-math",
@@ -567,9 +567,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "Lean",
-      "starsGained": 761,
-      "totalStars": 1980,
-      "forks": 256,
+      "starsGained": 864,
+      "totalStars": 2052,
+      "forks": 263,
       "license": "Apache-2.0",
       "pushedAt": "12/02/2026 18:17:04",
       "tags": [
@@ -613,11 +613,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 44283,
-      "totalStars": 89918,
-      "forks": 15509,
+      "starsGained": 43200,
+      "totalStars": 90514,
+      "forks": 15608,
       "license": "MIT",
-      "pushedAt": "12/05/2026 13:14:51",
+      "pushedAt": "12/06/2026 07:15:48",
       "tags": [
         "agent",
         "llm"
@@ -660,9 +660,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 24626,
-      "totalStars": 333083,
-      "forks": 29856,
+      "starsGained": 24523,
+      "totalStars": 333450,
+      "forks": 29902,
       "license": "MIT",
       "pushedAt": "11/28/2026 05:13:56",
       "tags": [
@@ -711,11 +711,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.mausbot.com/",
       "language": "TypeScript",
-      "starsGained": 18877,
-      "totalStars": 30754,
-      "forks": 4375,
+      "starsGained": 18546,
+      "totalStars": 30892,
+      "forks": 4393,
       "license": "Apache-2.0",
-      "pushedAt": "12/05/2026 12:59:13",
+      "pushedAt": "12/06/2026 02:50:02",
       "tags": [
         "agent",
         "llm"
@@ -752,9 +752,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 17628,
-      "totalStars": 204583,
-      "forks": 23979,
+      "starsGained": 17641,
+      "totalStars": 204864,
+      "forks": 24018,
       "license": "",
       "pushedAt": "12/04/2026 17:29:03",
       "tags": [
@@ -779,45 +779,6 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
           "可按 README 示例落地：Example usage 1"
-        ]
-      }
-    },
-    {
-      "owner": "NVIDIA",
-      "repo": "auto-ontology",
-      "fullName": "NVIDIA/auto-ontology",
-      "url": "https://github.com/NVIDIA/auto-ontology",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/263323607?s=40&v=4",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "topics": [],
-      "homepage": "",
-      "language": "Python",
-      "starsGained": 15591,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
-      "tags": [
-        "agent",
-        "llm",
-        "rag"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "context-compression",
-        "zhTitle": "LLM 上下文压缩工具",
-        "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
-        "projectIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
-        "featurePoints": [
-          "压缩日志、文件内容、RAG 分块和工具调用结果，降低长上下文成本。",
-          "提供库、代理和 MCP Server 等接入方式，方便放进 Claude Code、Codex、Cursor 等 Agent 工作流。",
-          "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
-        ],
-        "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。"
         ]
       }
     },
@@ -852,11 +813,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 14334,
-      "totalStars": 80902,
-      "forks": 7516,
+      "starsGained": 14560,
+      "totalStars": 81158,
+      "forks": 7541,
       "license": "MIT",
-      "pushedAt": "12/05/2026 06:27:41",
+      "pushedAt": "12/06/2026 06:27:40",
       "tags": [
         "agent",
         "learning"
@@ -887,22 +848,42 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/google/elephant-goldfish-model",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5912894?s=40&v=4",
       "description": "Open-source plugin for designing and reviewing software with agents",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-plugin",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "gemini",
+        "llm",
+        "multi-agent",
+        "prompt-engineering",
+        "spec-driven-development"
+      ],
+      "homepage": "https://egm.dev",
       "language": "Python",
-      "starsGained": 13408,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "starsGained": 13183,
+      "totalStars": 25352,
+      "forks": 1879,
+      "license": "Apache-2.0",
+      "pushedAt": "12/05/2026 17:54:16",
       "tags": [
         "agent",
-        "ml"
+        "llm",
+        "ml",
+        "generation",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
+        "source": "readme",
         "readmeTitle": "",
         "category": "academic-research",
         "zhTitle": "学术研究写作技能集",
@@ -928,9 +909,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 12922,
-      "totalStars": 71169,
-      "forks": 6710,
+      "starsGained": 13168,
+      "totalStars": 71332,
+      "forks": 6731,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -956,6 +937,46 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "NVIDIA",
+      "repo": "auto-ontology",
+      "fullName": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/263323607?s=40&v=4",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "topics": [],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 13148,
+      "totalStars": 19407,
+      "forks": 1769,
+      "license": "Apache-2.0",
+      "pushedAt": "12/04/2026 14:12:23",
+      "tags": [
+        "agent",
+        "llm",
+        "rag"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Auto Ontology",
+        "category": "context-compression",
+        "zhTitle": "LLM 上下文压缩工具",
+        "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
+        "projectIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
+        "featurePoints": [
+          "压缩日志、文件内容、RAG 分块和工具调用结果，降低长上下文成本。",
+          "提供库、代理和 MCP Server 等接入方式，方便放进 Claude Code、Codex、Cursor 等 Agent 工作流。",
+          "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
+        ],
+        "scenarioPoints": [
+          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
+          "适用线索：Clone the repository and create .env:"
+        ]
+      }
+    },
+    {
       "owner": "vercel-labs",
       "repo": "agent-browser",
       "fullName": "vercel-labs/agent-browser",
@@ -963,21 +984,21 @@ window.GITHUB_AI_TRENDS = {
       "avatarUrl": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
       "description": "Browser automation CLI for AI agents",
       "topics": [],
-      "homepage": "",
+      "homepage": "https://agent-browser.dev",
       "language": "Rust",
-      "starsGained": 10163,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "starsGained": 10182,
+      "totalStars": 55680,
+      "forks": 3881,
+      "license": "Apache-2.0",
+      "pushedAt": "12/06/2026 07:11:22",
       "tags": [
         "agent"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "agent-browser",
         "category": "terminal-coding-agent",
         "zhTitle": "终端 AI 编码 Agent",
         "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
@@ -988,7 +1009,8 @@ window.GITHUB_AI_TRENDS = {
           "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "可按 README 示例落地：The snapshot for example.com:"
         ]
       }
     },
@@ -1023,11 +1045,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
-      "starsGained": 9734,
-      "totalStars": 14399,
-      "forks": 1124,
+      "starsGained": 9887,
+      "totalStars": 14566,
+      "forks": 1132,
       "license": "MIT",
-      "pushedAt": "12/05/2026 08:04:35",
+      "pushedAt": "12/05/2026 21:39:14",
       "tags": [
         "agent",
         "llm",
@@ -1061,29 +1083,38 @@ window.GITHUB_AI_TRENDS = {
       "fullName": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42829555?s=40&v=4",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "topics": [],
-      "homepage": "",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance",
+        "quantitative-trading"
+      ],
+      "homepage": "https://dsa.zhulinsen.tech",
       "language": "Python",
-      "starsGained": 8748,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "starsGained": 8847,
+      "totalStars": 76229,
+      "forks": 59564,
+      "license": "MIT",
+      "pushedAt": "12/06/2026 06:37:01",
       "tags": [
+        "agent",
         "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "📈 股票智能分析系统",
         "category": "other",
         "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-        "projectIntro": "该项目的 GitHub 简介是：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "zhIntro": "该项目的 GitHub 简介是：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "projectIntro": "该项目的 GitHub 简介是：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
         "featurePoints": [
-          "核心线索：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
+          "核心线索：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
@@ -1100,11 +1131,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 7782,
-      "totalStars": 16621,
-      "forks": 1912,
+      "starsGained": 8026,
+      "totalStars": 16804,
+      "forks": 1931,
       "license": "Apache-2.0",
-      "pushedAt": "12/05/2026 04:49:34",
+      "pushedAt": "12/05/2026 20:55:06",
       "tags": [
         "agent",
         "llm",
