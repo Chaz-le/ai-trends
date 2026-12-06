@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-06T07:16:16.7617906+00:00",
+  "generatedAt": "2026-12-06T08:48:15.8600304+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 14537,
-      "totalStars": 158789,
-      "forks": 10243,
+      "totalStars": 158952,
+      "forks": 10258,
       "license": "MIT",
-      "pushedAt": "12/06/2026 07:16:02",
+      "pushedAt": "12/06/2026 08:47:36",
       "tags": [
         "agent",
         "llm"
@@ -62,6 +62,63 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "language": "Python",
+      "starsGained": 8163,
+      "totalStars": 35633,
+      "forks": 3528,
+      "license": "MIT",
+      "pushedAt": "12/06/2026 04:27:17",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "claude-bughunter",
+        "category": "security-scanner",
+        "zhTitle": "AI Agent 技能安全扫描器",
+        "zhIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
+        "projectIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
+        "featurePoints": [
+          "扫描 Git 仓库、URL、压缩包、目录或单文件中的 Agent 技能内容。",
+          "结合静态规则和可选 LLM 语义分析，识别恶意指令、危险权限和供应链风险。",
+          "可查询漏洞数据源，帮助发现依赖或代码中的已知安全问题。"
+        ],
+        "scenarioPoints": [
+          "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。",
+          "适用线索：Option A — install as a Claude Code plugin (recommended). From inside Claude Code:"
+        ]
+      }
+    },
+    {
       "owner": "obra",
       "repo": "superpowers",
       "fullName": "obra/superpowers",
@@ -81,8 +138,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Shell",
       "starsGained": 5922,
-      "totalStars": 333450,
-      "forks": 29902,
+      "totalStars": 333476,
+      "forks": 29905,
       "license": "MIT",
       "pushedAt": "11/28/2026 05:13:56",
       "tags": [
@@ -129,8 +186,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://diagramdesign.dev",
       "language": "HTML",
       "starsGained": 4816,
-      "totalStars": 79664,
-      "forks": 5591,
+      "totalStars": 79684,
+      "forks": 5596,
       "license": "MIT",
       "pushedAt": "12/05/2026 21:19:26",
       "tags": [
@@ -179,8 +236,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 4625,
-      "totalStars": 135144,
-      "forks": 14847,
+      "totalStars": 135225,
+      "forks": 14856,
       "license": "MIT",
       "pushedAt": "12/02/2026 21:06:00",
       "tags": [
@@ -241,10 +298,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://autoclip.tv/",
       "language": "Python",
       "starsGained": 4478,
-      "totalStars": 22431,
-      "forks": 3112,
+      "totalStars": 22438,
+      "forks": 3113,
       "license": "MIT",
-      "pushedAt": "12/06/2026 06:48:30",
+      "pushedAt": "12/06/2026 08:40:15",
       "tags": [
         "agent",
         "llm",
@@ -301,8 +358,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 4425,
-      "totalStars": 81158,
-      "forks": 7541,
+      "totalStars": 81183,
+      "forks": 7542,
       "license": "MIT",
       "pushedAt": "12/06/2026 06:27:40",
       "tags": [
@@ -360,8 +417,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://mjmirza.github.io/app-store-compliance/",
       "language": "Shell",
       "starsGained": 3008,
-      "totalStars": 11288,
-      "forks": 956,
+      "totalStars": 11295,
+      "forks": 957,
       "license": "NOASSERTION",
       "pushedAt": "12/05/2026 11:51:35",
       "tags": [
@@ -399,7 +456,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
       "starsGained": 2930,
-      "totalStars": 16804,
+      "totalStars": 16826,
       "forks": 1931,
       "license": "Apache-2.0",
       "pushedAt": "12/05/2026 20:55:06",
@@ -448,8 +505,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://heretic-project.org",
       "language": "Python",
       "starsGained": 2158,
-      "totalStars": 45763,
-      "forks": 8787,
+      "totalStars": 45778,
+      "forks": 8798,
       "license": "AGPL-3.0",
       "pushedAt": "11/28/2026 10:32:25",
       "tags": [
@@ -495,10 +552,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 2111,
-      "totalStars": 18494,
-      "forks": 1350,
+      "totalStars": 18566,
+      "forks": 1353,
       "license": "MIT",
-      "pushedAt": "12/05/2026 23:37:17",
+      "pushedAt": "12/06/2026 08:40:46",
       "tags": [
         "agent",
         "llm",
@@ -533,8 +590,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 1728,
-      "totalStars": 21970,
-      "forks": 2764,
+      "totalStars": 21989,
+      "forks": 2768,
       "license": "",
       "pushedAt": "12/05/2026 22:25:54",
       "tags": [
@@ -551,41 +608,6 @@ window.GITHUB_AI_TRENDS = {
         "projectIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
         "featurePoints": [
           "核心线索：Cursor plugin specification and official plugins"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "anthropics",
-      "repo": "formal-math",
-      "fullName": "anthropics/formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
-      "description": "",
-      "topics": [],
-      "homepage": "",
-      "language": "Lean",
-      "starsGained": 864,
-      "totalStars": 2052,
-      "forks": 263,
-      "license": "Apache-2.0",
-      "pushedAt": "12/02/2026 18:17:04",
-      "tags": [
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "formal-math",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目与 AI 工具、Agent 或模型工作流相关，但 README/简介信息不足，需要进入仓库进一步确认。",
-        "projectIntro": "该项目与 AI 工具、Agent 或模型工作流相关，但 README/简介信息不足，需要进入仓库进一步确认。",
-        "featurePoints": [
-          "信息不足：需要查看 README、示例和 issue 后再判断具体能力。"
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
@@ -614,10 +636,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 43200,
-      "totalStars": 90514,
-      "forks": 15608,
+      "totalStars": 90553,
+      "forks": 15615,
       "license": "MIT",
-      "pushedAt": "12/06/2026 07:15:48",
+      "pushedAt": "12/06/2026 08:47:48",
       "tags": [
         "agent",
         "llm"
@@ -642,6 +664,63 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "language": "Python",
+      "starsGained": 30565,
+      "totalStars": 35633,
+      "forks": 3528,
+      "license": "MIT",
+      "pushedAt": "12/06/2026 04:27:17",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "claude-bughunter",
+        "category": "security-scanner",
+        "zhTitle": "AI Agent 技能安全扫描器",
+        "zhIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
+        "projectIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
+        "featurePoints": [
+          "扫描 Git 仓库、URL、压缩包、目录或单文件中的 Agent 技能内容。",
+          "结合静态规则和可选 LLM 语义分析，识别恶意指令、危险权限和供应链风险。",
+          "可查询漏洞数据源，帮助发现依赖或代码中的已知安全问题。"
+        ],
+        "scenarioPoints": [
+          "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。",
+          "适用线索：Option A — install as a Claude Code plugin (recommended). From inside Claude Code:"
+        ]
+      }
+    },
+    {
       "owner": "obra",
       "repo": "superpowers",
       "fullName": "obra/superpowers",
@@ -661,8 +740,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Shell",
       "starsGained": 24523,
-      "totalStars": 333450,
-      "forks": 29902,
+      "totalStars": 333476,
+      "forks": 29905,
       "license": "MIT",
       "pushedAt": "11/28/2026 05:13:56",
       "tags": [
@@ -712,8 +791,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.mausbot.com/",
       "language": "TypeScript",
       "starsGained": 18546,
-      "totalStars": 30892,
-      "forks": 4393,
+      "totalStars": 30900,
+      "forks": 4394,
       "license": "Apache-2.0",
       "pushedAt": "12/06/2026 02:50:02",
       "tags": [
@@ -753,8 +832,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 17641,
-      "totalStars": 204864,
-      "forks": 24018,
+      "totalStars": 204890,
+      "forks": 24022,
       "license": "",
       "pushedAt": "12/04/2026 17:29:03",
       "tags": [
@@ -814,8 +893,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 14560,
-      "totalStars": 81158,
-      "forks": 7541,
+      "totalStars": 81183,
+      "forks": 7542,
       "license": "MIT",
       "pushedAt": "12/06/2026 06:27:40",
       "tags": [
@@ -869,8 +948,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://egm.dev",
       "language": "Python",
       "starsGained": 13183,
-      "totalStars": 25352,
-      "forks": 1879,
+      "totalStars": 25369,
+      "forks": 1881,
       "license": "Apache-2.0",
       "pushedAt": "12/05/2026 17:54:16",
       "tags": [
@@ -910,7 +989,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 13168,
-      "totalStars": 71332,
+      "totalStars": 71342,
       "forks": 6731,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
@@ -947,10 +1026,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 13148,
-      "totalStars": 19407,
+      "totalStars": 19418,
       "forks": 1769,
       "license": "Apache-2.0",
-      "pushedAt": "12/04/2026 14:12:23",
+      "pushedAt": "12/06/2026 07:29:53",
       "tags": [
         "agent",
         "llm",
@@ -987,10 +1066,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://agent-browser.dev",
       "language": "Rust",
       "starsGained": 10182,
-      "totalStars": 55680,
+      "totalStars": 55689,
       "forks": 3881,
       "license": "Apache-2.0",
-      "pushedAt": "12/06/2026 07:11:22",
+      "pushedAt": "12/06/2026 08:45:26",
       "tags": [
         "agent"
       ],
@@ -1046,8 +1125,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
       "starsGained": 9887,
-      "totalStars": 14566,
-      "forks": 1132,
+      "totalStars": 14585,
+      "forks": 1133,
       "license": "MIT",
       "pushedAt": "12/05/2026 21:39:14",
       "tags": [
@@ -1096,10 +1175,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://dsa.zhulinsen.tech",
       "language": "Python",
       "starsGained": 8847,
-      "totalStars": 76229,
-      "forks": 59564,
+      "totalStars": 76251,
+      "forks": 59572,
       "license": "MIT",
-      "pushedAt": "12/06/2026 06:37:01",
+      "pushedAt": "12/06/2026 08:38:13",
       "tags": [
         "agent",
         "llm"
@@ -1118,47 +1197,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "fullName": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "topics": [],
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "language": "TypeScript",
-      "starsGained": 8026,
-      "totalStars": 16804,
-      "forks": 1931,
-      "license": "Apache-2.0",
-      "pushedAt": "12/05/2026 20:55:06",
-      "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Stitch Design Skills",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：Paste this prompt into your coding agent (Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, etc.):"
         ]
       }
     }

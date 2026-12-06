@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:16:34.331Z",
+  "generatedAt": "2026-12-06T08:48:31.158Z",
   "snapshots": [
     {
       "date": "2026-10-08",
@@ -5025,90 +5025,90 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T07:16:16.7617906+00:00",
+      "generatedAt": "2026-12-06T08:48:15.8600304+00:00",
       "repos": {
         "stablyai/orca": {
-          "stars": 158789,
+          "stars": 158952,
           "periodGain": 14537
         },
+        "elementalsouls/Claude-BugHunter": {
+          "stars": 35633,
+          "periodGain": 30565
+        },
         "obra/superpowers": {
-          "stars": 333450,
+          "stars": 333476,
           "periodGain": 24523
         },
         "cathrynlavery/diagram-design": {
-          "stars": 79664,
+          "stars": 79684,
           "periodGain": 4816
         },
         "VoltAgent/awesome-design-md": {
-          "stars": 135144,
+          "stars": 135225,
           "periodGain": 4625
         },
         "zhouxiaoka/autoclip": {
-          "stars": 22431,
+          "stars": 22438,
           "periodGain": 4478
         },
         "mvanhorn/last30days-skill": {
-          "stars": 81158,
+          "stars": 81183,
           "periodGain": 14560
         },
         "mjmirza/app-store-compliance": {
-          "stars": 11288,
+          "stars": 11295,
           "periodGain": 3008
         },
         "google-labs-code/stitch-skills": {
-          "stars": 16804,
-          "periodGain": 8026
+          "stars": 16826,
+          "periodGain": 2930
         },
         "p-e-w/heretic": {
-          "stars": 45763,
+          "stars": 45778,
           "periodGain": 2158
         },
         "thesysdev/openui": {
-          "stars": 18494,
+          "stars": 18566,
           "periodGain": 2111
         },
         "cursor/plugins": {
-          "stars": 21970,
+          "stars": 21989,
           "periodGain": 1728
         },
-        "anthropics/formal-math": {
-          "stars": 2052,
-          "periodGain": 864
-        },
         "pingdotgg/t3code": {
-          "stars": 90514,
+          "stars": 90553,
           "periodGain": 43200
         },
         "milind-soni/OpenMausBot": {
-          "stars": 30892,
+          "stars": 30900,
           "periodGain": 18546
         },
         "anthropics/skills": {
-          "stars": 204864,
+          "stars": 204890,
           "periodGain": 17641
         },
         "google/elephant-goldfish-model": {
-          "stars": 25352,
+          "stars": 25369,
           "periodGain": 13183
         },
         "HKUDS/CLI-Anything": {
-          "stars": 71332,
+          "stars": 71342,
           "periodGain": 13168
         },
         "NVIDIA/auto-ontology": {
-          "stars": 19407,
+          "stars": 19418,
           "periodGain": 13148
         },
         "vercel-labs/agent-browser": {
-          "stars": 55680,
+          "stars": 55689,
           "periodGain": 10182
         },
         "kajisho5/ffmpeg-skill": {
-          "stars": 14566,
+          "stars": 14585,
           "periodGain": 9887
         },
         "ZhuLinsen/daily_stock_analysis": {
-          "stars": 76229,
+          "stars": 76251,
           "periodGain": 8847
         }
       }
