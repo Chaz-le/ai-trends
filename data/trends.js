@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-06T13:21:16.5592329+00:00",
+  "generatedAt": "2026-12-07T07:51:02.3809169+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -33,11 +33,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 14537,
-      "totalStars": 159420,
-      "forks": 10287,
+      "starsGained": 15240,
+      "totalStars": 161444,
+      "forks": 10389,
       "license": "MIT",
-      "pushedAt": "12/06/2026 13:20:43",
+      "pushedAt": "12/07/2026 07:50:23",
       "tags": [
         "agent",
         "llm"
@@ -88,11 +88,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 8163,
-      "totalStars": 35724,
-      "forks": 3533,
+      "starsGained": 7983,
+      "totalStars": 36042,
+      "forks": 3551,
       "license": "MIT",
-      "pushedAt": "12/06/2026 04:27:17",
+      "pushedAt": "12/07/2026 04:31:43",
       "tags": [
         "agent",
         "llm",
@@ -119,6 +119,57 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "homepage": "https://getdesign.md/design-md-pro",
+      "language": "",
+      "starsGained": 5939,
+      "totalStars": 136164,
+      "forks": 14937,
+      "license": "MIT",
+      "pushedAt": "12/06/2026 17:23:54",
+      "tags": [
+        "agent",
+        "coding",
+        "generation",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Awesome DESIGN.md",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：Copy a site's DESIGN.md into your project root"
+        ]
+      }
+    },
+    {
       "owner": "obra",
       "repo": "superpowers",
       "fullName": "obra/superpowers",
@@ -137,9 +188,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 5922,
-      "totalStars": 333617,
-      "forks": 29921,
+      "starsGained": 5642,
+      "totalStars": 334095,
+      "forks": 29944,
       "license": "MIT",
       "pushedAt": "11/28/2026 05:13:56",
       "tags": [
@@ -185,11 +236,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://diagramdesign.dev",
       "language": "HTML",
-      "starsGained": 4816,
-      "totalStars": 79754,
+      "starsGained": 4658,
+      "totalStars": 80064,
       "forks": 5603,
       "license": "MIT",
-      "pushedAt": "12/05/2026 21:19:26",
+      "pushedAt": "12/06/2026 17:35:54",
       "tags": [
         "agent",
         "llm",
@@ -212,117 +263,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
-        ]
-      }
-    },
-    {
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "fullName": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "topics": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "homepage": "https://getdesign.md/design-md-pro",
-      "language": "",
-      "starsGained": 4625,
-      "totalStars": 135437,
-      "forks": 14869,
-      "license": "MIT",
-      "pushedAt": "12/02/2026 21:06:00",
-      "tags": [
-        "agent",
-        "coding",
-        "generation",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Awesome DESIGN.md",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：Copy a site's DESIGN.md into your project root"
-        ]
-      }
-    },
-    {
-      "owner": "zhouxiaoka",
-      "repo": "autoclip",
-      "fullName": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "topics": [
-        "ai-agent",
-        "ai-video-editor",
-        "claude-code",
-        "content-repurposing",
-        "desktop-app",
-        "douyin",
-        "instagram-reels",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "open-source",
-        "opusclip-alternative",
-        "podcast",
-        "subtitles",
-        "tiktok",
-        "video-clipping",
-        "video-editing-software",
-        "whisper",
-        "xiaohongshu",
-        "youtube-shorts"
-      ],
-      "homepage": "https://autoclip.tv/",
-      "language": "Python",
-      "starsGained": 4478,
-      "totalStars": 22503,
-      "forks": 3120,
-      "license": "MIT",
-      "pushedAt": "12/06/2026 13:04:19",
-      "tags": [
-        "agent",
-        "llm",
-        "multimodal"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "AutoClip",
-        "category": "agent-web-reach",
-        "zhTitle": "Agent 互联网检索工具",
-        "zhIntro": "给 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的能力，主打无需官方 API。",
-        "projectIntro": "给 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的能力，主打无需官方 API。",
-        "featurePoints": [
-          "通过一个 CLI 帮 Agent 读取多个网站和社区平台内容。",
-          "面向没有 API 权限或不想接多个平台 API 的信息收集场景。",
-          "适合把网页和社交内容作为 Agent 调研、监控和分析的输入。"
-        ],
-        "scenarioPoints": [
-          "适合舆情观察、内容调研、竞品动态跟踪和让 Agent 自动查找互联网上的实时资料。"
         ]
       }
     },
@@ -357,11 +297,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 4425,
-      "totalStars": 81271,
-      "forks": 7553,
+      "starsGained": 4233,
+      "totalStars": 81602,
+      "forks": 7586,
       "license": "MIT",
-      "pushedAt": "12/06/2026 06:27:40",
+      "pushedAt": "12/07/2026 06:39:03",
       "tags": [
         "agent",
         "learning"
@@ -386,55 +326,111 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "kunkundi",
-      "repo": "crossdesk",
-      "fullName": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "fullName": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "topics": [
-        "cli",
-        "cplusplus",
-        "dsh-plugin",
-        "libdatachannel",
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
         "mcp",
-        "remote-control",
-        "remote-desktop",
-        "rtc",
-        "rtp",
-        "slint",
-        "video-streaming",
-        "web-client",
-        "webrtc",
-        "xmake"
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
       ],
-      "homepage": "https://www.crossdesk.cn",
-      "language": "C++",
-      "starsGained": 2930,
-      "totalStars": 11968,
-      "forks": 1330,
-      "license": "NOASSERTION",
-      "pushedAt": "12/06/2026 13:14:42",
+      "homepage": "https://autoclip.tv/",
+      "language": "Python",
+      "starsGained": 4162,
+      "totalStars": 22814,
+      "forks": 3127,
+      "license": "MIT",
+      "pushedAt": "12/07/2026 07:22:36",
       "tags": [
-        "agent"
+        "agent",
+        "llm",
+        "multimodal"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "Character graphics in a standard terminal",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "readmeTitle": "AutoClip",
+        "category": "agent-web-reach",
+        "zhTitle": "Agent 互联网检索工具",
+        "zhIntro": "给 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的能力，主打无需官方 API。",
+        "projectIntro": "给 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的能力，主打无需官方 API。",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "通过一个 CLI 帮 Agent 读取多个网站和社区平台内容。",
+          "面向没有 API 权限或不想接多个平台 API 的信息收集场景。",
+          "适合把网页和社交内容作为 Agent 调研、监控和分析的输入。"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：Prepare the host. Install and run CrossDesk on the computer to control, select ID mode, and wait for the server-connected status, then find its ID and password under Local Desktop."
+          "适合舆情观察、内容调研、竞品动态跟踪和让 Agent 自动查找互联网上的实时资料。"
+        ]
+      }
+    },
+    {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+      "description": "The Open Standard for Generative UI",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "homepage": "https://www.openui.com",
+      "language": "TypeScript",
+      "starsGained": 3232,
+      "totalStars": 19729,
+      "forks": 1488,
+      "license": "MIT",
+      "pushedAt": "12/07/2026 07:39:20",
+      "tags": [
+        "agent",
+        "llm",
+        "generation"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
+        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
+        "featurePoints": [
+          "核心线索：The Open Standard for Generative UI"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
         ]
       }
     },
@@ -448,9 +444,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 2930,
-      "totalStars": 16876,
-      "forks": 1935,
+      "starsGained": 2853,
+      "totalStars": 17047,
+      "forks": 1945,
       "license": "Apache-2.0",
       "pushedAt": "12/05/2026 20:55:06",
       "tags": [
@@ -480,6 +476,59 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "kunkundi",
+      "repo": "crossdesk",
+      "fullName": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "topics": [
+        "cli",
+        "cplusplus",
+        "dsh-plugin",
+        "libdatachannel",
+        "mcp",
+        "remote-control",
+        "remote-desktop",
+        "rtc",
+        "rtp",
+        "slint",
+        "video-streaming",
+        "web-client",
+        "webrtc",
+        "xmake"
+      ],
+      "homepage": "https://www.crossdesk.cn",
+      "language": "C++",
+      "starsGained": 2822,
+      "totalStars": 12194,
+      "forks": 1352,
+      "license": "NOASSERTION",
+      "pushedAt": "12/07/2026 06:56:10",
+      "tags": [
+        "agent"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Character graphics in a standard terminal",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "featurePoints": [
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+        ],
+        "scenarioPoints": [
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "适用线索：Prepare the host. Install and run CrossDesk on the computer to control, select ID mode, and wait for the server-connected status, then find its ID and password under Local Desktop."
+        ]
+      }
+    },
+    {
       "owner": "p-e-w",
       "repo": "heretic",
       "fullName": "p-e-w/heretic",
@@ -497,9 +546,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://heretic-project.org",
       "language": "Python",
-      "starsGained": 2158,
-      "totalStars": 45850,
-      "forks": 8842,
+      "starsGained": 2057,
+      "totalStars": 46137,
+      "forks": 9020,
       "license": "AGPL-3.0",
       "pushedAt": "11/28/2026 10:32:25",
       "tags": [
@@ -524,55 +573,6 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
-      "description": "The Open Standard for Generative UI",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "homepage": "https://www.openui.com",
-      "language": "TypeScript",
-      "starsGained": 2111,
-      "totalStars": 18784,
-      "forks": 1367,
-      "license": "MIT",
-      "pushedAt": "12/06/2026 12:31:55",
-      "tags": [
-        "agent",
-        "llm",
-        "generation"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "featurePoints": [
-          "核心线索：The Open Standard for Generative UI"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
-        ]
-      }
-    },
-    {
       "owner": "cursor",
       "repo": "plugins",
       "fullName": "cursor/plugins",
@@ -582,11 +582,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 1728,
-      "totalStars": 22025,
-      "forks": 2770,
+      "starsGained": 1798,
+      "totalStars": 22185,
+      "forks": 2772,
       "license": "",
-      "pushedAt": "12/05/2026 22:25:54",
+      "pushedAt": "12/07/2026 05:24:39",
       "tags": [
         "agent"
       ],
@@ -628,11 +628,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 43200,
-      "totalStars": 90736,
-      "forks": 15646,
+      "starsGained": 42374,
+      "totalStars": 91568,
+      "forks": 15731,
       "license": "MIT",
-      "pushedAt": "12/06/2026 13:21:21",
+      "pushedAt": "12/07/2026 07:48:27",
       "tags": [
         "agent",
         "llm"
@@ -683,11 +683,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 30565,
-      "totalStars": 35724,
-      "forks": 3533,
+      "starsGained": 30664,
+      "totalStars": 36042,
+      "forks": 3551,
       "license": "MIT",
-      "pushedAt": "12/06/2026 04:27:17",
+      "pushedAt": "12/07/2026 04:31:43",
       "tags": [
         "agent",
         "llm",
@@ -732,9 +732,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 24523,
-      "totalStars": 333617,
-      "forks": 29921,
+      "starsGained": 24444,
+      "totalStars": 334095,
+      "forks": 29944,
       "license": "MIT",
       "pushedAt": "11/28/2026 05:13:56",
       "tags": [
@@ -771,9 +771,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://www.usehallmark.com/",
       "language": "CSS",
-      "starsGained": 18982,
-      "totalStars": 67587,
-      "forks": 3782,
+      "starsGained": 18721,
+      "totalStars": 67963,
+      "forks": 3801,
       "license": "MIT",
       "pushedAt": "11/11/2026 11:56:16",
       "tags": [
@@ -794,6 +794,48 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
+      "owner": "anthropics",
+      "repo": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
+      "description": "Public repository for Agent Skills",
+      "topics": [
+        "agent-skills"
+      ],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 17647,
+      "totalStars": 205266,
+      "forks": 24061,
+      "license": "",
+      "pushedAt": "12/04/2026 17:29:03",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Skills",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Example usage 1"
         ]
       }
     },
@@ -819,11 +861,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.mausbot.com/",
       "language": "TypeScript",
-      "starsGained": 18546,
-      "totalStars": 30939,
-      "forks": 4400,
+      "starsGained": 16838,
+      "totalStars": 31097,
+      "forks": 4424,
       "license": "Apache-2.0",
-      "pushedAt": "12/06/2026 13:16:46",
+      "pushedAt": "12/07/2026 07:33:49",
       "tags": [
         "agent",
         "llm"
@@ -845,48 +887,6 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
           "适用线索：Requirements: macOS, Windows, or Ubuntu 24.04 x64, Node 24+, pnpm, and at least one engine: an agent CLI — claude or"
-        ]
-      }
-    },
-    {
-      "owner": "anthropics",
-      "repo": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
-      "homepage": "",
-      "language": "Python",
-      "starsGained": 17641,
-      "totalStars": 204970,
-      "forks": 24027,
-      "license": "",
-      "pushedAt": "12/04/2026 17:29:03",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Skills",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Example usage 1"
         ]
       }
     },
@@ -921,11 +921,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 14560,
-      "totalStars": 81271,
-      "forks": 7553,
+      "starsGained": 14858,
+      "totalStars": 81602,
+      "forks": 7586,
       "license": "MIT",
-      "pushedAt": "12/06/2026 06:27:40",
+      "pushedAt": "12/07/2026 06:39:03",
       "tags": [
         "agent",
         "learning"
@@ -959,9 +959,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 13168,
-      "totalStars": 71389,
-      "forks": 6737,
+      "starsGained": 13363,
+      "totalStars": 71587,
+      "forks": 6740,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -1017,11 +1017,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
-      "starsGained": 9887,
-      "totalStars": 14629,
-      "forks": 1136,
+      "starsGained": 10064,
+      "totalStars": 14830,
+      "forks": 1146,
       "license": "MIT",
-      "pushedAt": "12/05/2026 21:39:14",
+      "pushedAt": "12/07/2026 01:13:54",
       "tags": [
         "agent",
         "llm",
@@ -1067,11 +1067,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://dsa.zhulinsen.tech",
       "language": "Python",
-      "starsGained": 8847,
-      "totalStars": 76304,
-      "forks": 59593,
+      "starsGained": 9048,
+      "totalStars": 76500,
+      "forks": 59667,
       "license": "MIT",
-      "pushedAt": "12/06/2026 12:56:23",
+      "pushedAt": "12/06/2026 15:17:51",
       "tags": [
         "agent",
         "llm"
@@ -1103,9 +1103,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 8026,
-      "totalStars": 16876,
-      "forks": 1935,
+      "starsGained": 8309,
+      "totalStars": 17047,
+      "forks": 1945,
       "license": "Apache-2.0",
       "pushedAt": "12/05/2026 20:55:06",
       "tags": [
@@ -1154,11 +1154,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
-      "starsGained": 6788,
-      "totalStars": 16672,
-      "forks": 1439,
+      "starsGained": 6904,
+      "totalStars": 16769,
+      "forks": 1441,
       "license": "Apache-2.0",
-      "pushedAt": "12/06/2026 13:15:10",
+      "pushedAt": "12/07/2026 06:28:09",
       "tags": [
         "agent",
         "llm",
