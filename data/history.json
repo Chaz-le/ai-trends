@@ -1,76 +1,6 @@
 {
-  "generatedAt": "2026-12-08T15:26:18.339Z",
+  "generatedAt": "2026-12-09T11:03:44.471Z",
   "snapshots": [
-    {
-      "date": "2026-10-10",
-      "generatedAt": "2026-10-10T10:34:27.5685355+00:00",
-      "repos": {
-        "mattpocock/skills": {
-          "stars": 283502,
-          "periodGain": 8156
-        },
-        "Panniantong/Agent-Reach": {
-          "stars": 95254,
-          "periodGain": 7084
-        },
-        "DuarteSantos8/openGym": {
-          "stars": 8940,
-          "periodGain": 6749
-        },
-        "heygen-com/hyperframes": {
-          "stars": 60058,
-          "periodGain": 11576
-        },
-        "thedotmack/claude-mem": {
-          "stars": 99094,
-          "periodGain": 3850
-        },
-        "mvschwarz/openrig": {
-          "stars": 6600,
-          "periodGain": 2338
-        },
-        "earthtojake/text-to-cad": {
-          "stars": 18881,
-          "periodGain": 2125
-        },
-        "cursor/plugins": {
-          "stars": 10669,
-          "periodGain": 1125
-        },
-        "debpalash/VoiceStudio": {
-          "stars": 56751,
-          "periodGain": 34560
-        },
-        "vectorize-io/hindsight": {
-          "stars": 47891,
-          "periodGain": 24617
-        },
-        "alibaba/open-code-review": {
-          "stars": 45705,
-          "periodGain": 23028
-        },
-        "affaan-m/ECC": {
-          "stars": 276192,
-          "periodGain": 22710
-        },
-        "paperclipai/paperclip": {
-          "stars": 99441,
-          "periodGain": 19137
-        },
-        "JustVugg/colibri": {
-          "stars": 40902,
-          "periodGain": 13755
-        },
-        "Tencent/WeKnora": {
-          "stars": 32977,
-          "periodGain": 11118
-        },
-        "NVIDIA/OpenShell": {
-          "stars": 15661,
-          "periodGain": 7118
-        }
-      }
-    },
     {
       "date": "2026-10-11",
       "generatedAt": "2026-10-11T10:47:03.6477346+00:00",
@@ -5122,6 +5052,88 @@
         "backnotprop/plannotator": {
           "stars": 16942,
           "periodGain": 7015
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T11:03:22.2031246+00:00",
+      "repos": {
+        "stablyai/orca": {
+          "stars": 168194,
+          "periodGain": 17137
+        },
+        "Niko1221/Strata": {
+          "stars": 58349,
+          "periodGain": 8036
+        },
+        "VoltAgent/awesome-design-md": {
+          "stars": 137870,
+          "periodGain": 7273
+        },
+        "thesysdev/openui": {
+          "stars": 21885,
+          "periodGain": 5688
+        },
+        "tt-a1i/archify": {
+          "stars": 106557,
+          "periodGain": 4283
+        },
+        "mvanhorn/last30days-skill": {
+          "stars": 82606,
+          "periodGain": 15596
+        },
+        "magnitudedev/magnitude": {
+          "stars": 13922,
+          "periodGain": 3172
+        },
+        "kunkundi/crossdesk": {
+          "stars": 12951,
+          "periodGain": 2514
+        },
+        "Infisical/infisical": {
+          "stars": 33450,
+          "periodGain": 2408
+        },
+        "jesdga95/basalt": {
+          "stars": 4850,
+          "periodGain": 1879
+        },
+        "cursor/plugins": {
+          "stars": 22660,
+          "periodGain": 1782
+        },
+        "ArnasDon/wacrm": {
+          "stars": 3969,
+          "periodGain": 1051
+        },
+        "pingdotgg/t3code": {
+          "stars": 94060,
+          "periodGain": 41921
+        },
+        "elementalsouls/Claude-BugHunter": {
+          "stars": 36872,
+          "periodGain": 31462
+        },
+        "anthropics/skills": {
+          "stars": 206143,
+          "periodGain": 17301
+        },
+        "HKUDS/CLI-Anything": {
+          "stars": 72117,
+          "periodGain": 13760
+        },
+        "kajisho5/ffmpeg-skill": {
+          "stars": 15337,
+          "periodGain": 10400
+        },
+        "google-labs-code/stitch-skills": {
+          "stars": 17491,
+          "periodGain": 8707
+        },
+        "backnotprop/plannotator": {
+          "stars": 17010,
+          "periodGain": 7132
         }
       }
     }
