@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-09T11:03:22.2031246+00:00",
+  "generatedAt": "2026-12-09T12:39:59.4596839+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 17137,
-      "totalStars": 168194,
-      "forks": 10806,
+      "totalStars": 168417,
+      "forks": 10814,
       "license": "MIT",
-      "pushedAt": "12/09/2026 11:02:48",
+      "pushedAt": "12/09/2026 12:38:33",
       "tags": [
         "agent",
         "llm"
@@ -72,8 +72,8 @@
       "homepage": "",
       "language": "C++",
       "starsGained": 8036,
-      "totalStars": 58349,
-      "forks": 6755,
+      "totalStars": 58422,
+      "forks": 6762,
       "license": "MIT",
       "pushedAt": "12/08/2026 18:45:13",
       "tags": [
@@ -120,8 +120,8 @@
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 7273,
-      "totalStars": 137870,
-      "forks": 15058,
+      "totalStars": 137910,
+      "forks": 15059,
       "license": "MIT",
       "pushedAt": "12/06/2026 17:23:54",
       "tags": [
@@ -172,10 +172,10 @@
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 5688,
-      "totalStars": 21885,
-      "forks": 1713,
+      "totalStars": 21913,
+      "forks": 1716,
       "license": "MIT",
-      "pushedAt": "12/09/2026 10:58:17",
+      "pushedAt": "12/09/2026 11:38:59",
       "tags": [
         "agent",
         "llm",
@@ -231,8 +231,8 @@
       "homepage": "https://archify.si",
       "language": "JavaScript",
       "starsGained": 4283,
-      "totalStars": 106557,
-      "forks": 7385,
+      "totalStars": 106596,
+      "forks": 7387,
       "license": "Apache-2.0",
       "pushedAt": "12/09/2026 05:55:56",
       "tags": [
@@ -293,8 +293,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 3692,
-      "totalStars": 82606,
-      "forks": 7498,
+      "totalStars": 82626,
+      "forks": 7502,
       "license": "MIT",
       "pushedAt": "12/09/2026 06:35:59",
       "tags": [
@@ -331,8 +331,8 @@
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 3172,
-      "totalStars": 13922,
-      "forks": 1170,
+      "totalStars": 14046,
+      "forks": 1182,
       "license": "Apache-2.0",
       "pushedAt": "12/09/2026 09:48:40",
       "tags": [
@@ -381,10 +381,10 @@
       "homepage": "https://www.crossdesk.cn",
       "language": "C++",
       "starsGained": 2514,
-      "totalStars": 12951,
-      "forks": 1423,
+      "totalStars": 12989,
+      "forks": 1426,
       "license": "GPL-3.0",
-      "pushedAt": "12/09/2026 09:49:19",
+      "pushedAt": "12/09/2026 12:28:35",
       "tags": [
         "agent"
       ],
@@ -440,10 +440,10 @@
       "homepage": "https://infisical.com",
       "language": "TypeScript",
       "starsGained": 2408,
-      "totalStars": 33450,
+      "totalStars": 33458,
       "forks": 2917,
       "license": "NOASSERTION",
-      "pushedAt": "12/09/2026 10:38:15",
+      "pushedAt": "12/09/2026 12:38:16",
       "tags": [
         "agent"
       ],
@@ -476,10 +476,10 @@
       "homepage": "https://basalt.jgulfo.com",
       "language": "C++",
       "starsGained": 1879,
-      "totalStars": 4850,
-      "forks": 949,
+      "totalStars": 4885,
+      "forks": 951,
       "license": "MIT",
-      "pushedAt": "12/09/2026 11:03:14",
+      "pushedAt": "12/09/2026 12:16:58",
       "tags": [
         "ml"
       ],
@@ -512,10 +512,10 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 1782,
-      "totalStars": 22660,
-      "forks": 2655,
+      "totalStars": 22671,
+      "forks": 2656,
       "license": "",
-      "pushedAt": "12/09/2026 10:56:42",
+      "pushedAt": "12/09/2026 11:05:05",
       "tags": [
         "agent"
       ],
@@ -564,10 +564,10 @@
       "homepage": "https://wacrm.tech",
       "language": "TypeScript",
       "starsGained": 1051,
-      "totalStars": 3969,
-      "forks": 7687,
+      "totalStars": 3978,
+      "forks": 7691,
       "license": "MIT",
-      "pushedAt": "12/09/2026 09:46:44",
+      "pushedAt": "12/09/2026 11:49:50",
       "tags": [
         "agent"
       ],
@@ -610,10 +610,10 @@
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 41921,
-      "totalStars": 94060,
-      "forks": 16066,
+      "totalStars": 94164,
+      "forks": 16081,
       "license": "MIT",
-      "pushedAt": "12/09/2026 11:01:22",
+      "pushedAt": "12/09/2026 12:38:26",
       "tags": [
         "agent",
         "llm"
@@ -665,8 +665,8 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 31462,
-      "totalStars": 36872,
-      "forks": 3453,
+      "totalStars": 36887,
+      "forks": 3455,
       "license": "MIT",
       "pushedAt": "12/09/2026 09:16:58",
       "tags": [
@@ -701,31 +701,44 @@
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [],
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
       "homepage": "",
       "language": "Shell",
       "starsGained": 24572,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 335260,
+      "forks": 29937,
+      "license": "MIT",
+      "pushedAt": "12/08/2026 22:02:13",
       "tags": [
+        "agent",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
-        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "source": "readme",
+        "readmeTitle": "Superpowers",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
         "featurePoints": [
-          "核心线索：An agentic skills framework & software development methodology that works."
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "适用线索：using-git-worktrees - Activates after design approval. Creates isolated workspace on new branch, runs project setup, verifies clean test baseline."
         ]
       }
     },
@@ -737,21 +750,21 @@
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
       "description": "An open source design system that's fully customizable and agent ready",
       "topics": [],
-      "homepage": "",
+      "homepage": "http://astryx.atmeta.com",
       "language": "TypeScript",
       "starsGained": 20739,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 35681,
+      "forks": 2788,
+      "license": "MIT",
+      "pushedAt": "12/09/2026 12:32:25",
       "tags": [
         "agent"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Astryx",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
@@ -777,8 +790,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 17301,
-      "totalStars": 206143,
-      "forks": 24144,
+      "totalStars": 206171,
+      "forks": 24145,
       "license": "",
       "pushedAt": "12/04/2026 17:29:03",
       "tags": [
@@ -838,8 +851,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 15596,
-      "totalStars": 82606,
-      "forks": 7498,
+      "totalStars": 82626,
+      "forks": 7502,
       "license": "MIT",
       "pushedAt": "12/09/2026 06:35:59",
       "tags": [
@@ -876,7 +889,7 @@
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 13760,
-      "totalStars": 72117,
+      "totalStars": 72134,
       "forks": 6652,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
@@ -970,7 +983,7 @@
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
       "starsGained": 10400,
-      "totalStars": 15337,
+      "totalStars": 15344,
       "forks": 1167,
       "license": "MIT",
       "pushedAt": "12/07/2026 01:13:54",
@@ -1048,8 +1061,8 @@
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
       "starsGained": 8707,
-      "totalStars": 17491,
-      "forks": 1808,
+      "totalStars": 17502,
+      "forks": 1810,
       "license": "Apache-2.0",
       "pushedAt": "12/07/2026 19:46:03",
       "tags": [
@@ -1099,7 +1112,7 @@
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
       "starsGained": 7132,
-      "totalStars": 17010,
+      "totalStars": 17014,
       "forks": 1390,
       "license": "Apache-2.0",
       "pushedAt": "12/09/2026 03:53:22",
