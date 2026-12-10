@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-10T15:19:24.8278956+00:00",
+  "generatedAt": "2026-12-10T19:33:39.4165593+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 17969,
-      "totalStars": 171984,
-      "forks": 11042,
+      "totalStars": 172399,
+      "forks": 11073,
       "license": "MIT",
-      "pushedAt": "12/10/2026 15:16:14",
+      "pushedAt": "12/10/2026 19:33:09",
       "tags": [
         "agent",
         "llm"
@@ -72,8 +72,8 @@
       "homepage": "",
       "language": "C++",
       "starsGained": 8593,
-      "totalStars": 59551,
-      "forks": 6879,
+      "totalStars": 59675,
+      "forks": 6893,
       "license": "MIT",
       "pushedAt": "12/10/2026 04:19:13",
       "tags": [
@@ -120,8 +120,8 @@
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 7360,
-      "totalStars": 138541,
-      "forks": 15109,
+      "totalStars": 138616,
+      "forks": 15115,
       "license": "MIT",
       "pushedAt": "12/06/2026 17:23:54",
       "tags": [
@@ -172,10 +172,10 @@
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 6157,
-      "totalStars": 22345,
-      "forks": 1744,
+      "totalStars": 22396,
+      "forks": 1745,
       "license": "MIT",
-      "pushedAt": "12/10/2026 13:52:16",
+      "pushedAt": "12/10/2026 19:30:14",
       "tags": [
         "agent",
         "llm",
@@ -210,10 +210,10 @@
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 4609,
-      "totalStars": 15906,
-      "forks": 1314,
+      "totalStars": 16172,
+      "forks": 1343,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 08:00:23",
+      "pushedAt": "12/10/2026 18:38:34",
       "tags": [
         "ml"
       ],
@@ -266,8 +266,8 @@
       "homepage": "https://archify.si",
       "language": "JavaScript",
       "starsGained": 4378,
-      "totalStars": 107288,
-      "forks": 7429,
+      "totalStars": 107362,
+      "forks": 7431,
       "license": "Apache-2.0",
       "pushedAt": "12/10/2026 01:53:08",
       "tags": [
@@ -320,8 +320,8 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 2642,
-      "totalStars": 10456,
-      "forks": 1933,
+      "totalStars": 10541,
+      "forks": 1945,
       "license": "Apache-2.0",
       "pushedAt": "12/09/2026 07:36:23",
       "tags": [
@@ -378,10 +378,10 @@
       "homepage": "https://infisical.com",
       "language": "TypeScript",
       "starsGained": 2562,
-      "totalStars": 33597,
+      "totalStars": 33623,
       "forks": 2928,
       "license": "NOASSERTION",
-      "pushedAt": "12/10/2026 15:16:23",
+      "pushedAt": "12/10/2026 19:29:29",
       "tags": [
         "agent"
       ],
@@ -414,10 +414,10 @@
       "homepage": "https://basalt.jgulfo.com",
       "language": "C++",
       "starsGained": 2308,
-      "totalStars": 5512,
-      "forks": 1029,
+      "totalStars": 5583,
+      "forks": 1038,
       "license": "MIT",
-      "pushedAt": "12/10/2026 15:09:09",
+      "pushedAt": "12/10/2026 19:13:50",
       "tags": [
         "ml"
       ],
@@ -471,10 +471,10 @@
       "homepage": "https://unsloth.ai",
       "language": "Python",
       "starsGained": 2189,
-      "totalStars": 83124,
-      "forks": 7994,
+      "totalStars": 83157,
+      "forks": 7997,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 15:13:39",
+      "pushedAt": "12/10/2026 19:32:42",
       "tags": [
         "agent",
         "llm",
@@ -512,10 +512,10 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 1758,
-      "totalStars": 22988,
-      "forks": 2710,
+      "totalStars": 23038,
+      "forks": 2717,
       "license": "",
-      "pushedAt": "12/10/2026 11:41:56",
+      "pushedAt": "12/10/2026 19:32:39",
       "tags": [
         "agent"
       ],
@@ -542,7 +542,7 @@
       "fullName": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "topics": [
         "agent",
         "coze",
@@ -568,10 +568,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 1119,
-      "totalStars": 21330,
-      "forks": 1994,
+      "totalStars": 21560,
+      "forks": 2014,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 15:10:40",
+      "pushedAt": "12/10/2026 19:27:12",
       "tags": [
         "agent",
         "llm",
@@ -593,7 +593,7 @@
         ],
         "scenarioPoints": [
           "适合企业知识库、资料检索、文档问答和 RAG 原型验证。",
-          "适用线索：Zero deployment, ready to use."
+          "适用线索：Getting started takes three steps: pick a chat app, choose an AI, and send a test message."
         ]
       }
     }
@@ -619,10 +619,10 @@
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 41588,
-      "totalStars": 95485,
-      "forks": 16288,
+      "totalStars": 95687,
+      "forks": 16304,
       "license": "MIT",
-      "pushedAt": "12/10/2026 15:19:32",
+      "pushedAt": "12/10/2026 19:29:20",
       "tags": [
         "agent",
         "llm"
@@ -678,10 +678,10 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 33995,
-      "totalStars": 36214,
-      "forks": 13124,
+      "totalStars": 36353,
+      "forks": 13197,
       "license": "AGPL-3.0",
-      "pushedAt": "12/10/2026 15:03:47",
+      "pushedAt": "12/10/2026 16:25:03",
       "tags": [
         "agent",
         "llm",
@@ -733,8 +733,8 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 31784,
-      "totalStars": 37258,
-      "forks": 3485,
+      "totalStars": 37312,
+      "forks": 3489,
       "license": "MIT",
       "pushedAt": "12/10/2026 07:01:23",
       "tags": [
@@ -769,44 +769,31 @@
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Shell",
       "starsGained": 24598,
-      "totalStars": 335849,
-      "forks": 29991,
-      "license": "MIT",
-      "pushedAt": "12/10/2026 08:17:53",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Superpowers",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "核心线索：An agentic skills framework & software development methodology that works."
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：using-git-worktrees - Activates after design approval. Creates isolated workspace on new branch, runs project setup, verifies clean test baseline."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -823,8 +810,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 16651,
-      "totalStars": 206619,
-      "forks": 24190,
+      "totalStars": 206685,
+      "forks": 24199,
       "license": "",
       "pushedAt": "12/04/2026 17:29:03",
       "tags": [
@@ -835,8 +822,8 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Skills",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -847,8 +834,7 @@
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Example usage 1"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -884,8 +870,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 15941,
-      "totalStars": 83096,
-      "forks": 7545,
+      "totalStars": 83169,
+      "forks": 7549,
       "license": "MIT",
       "pushedAt": "12/10/2026 15:10:02",
       "tags": [
@@ -922,8 +908,8 @@
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 13954,
-      "totalStars": 72424,
-      "forks": 6679,
+      "totalStars": 72466,
+      "forks": 6685,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -980,8 +966,8 @@
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
       "language": "JavaScript",
       "starsGained": 13551,
-      "totalStars": 27752,
-      "forks": 3698,
+      "totalStars": 27847,
+      "forks": 3713,
       "license": "NOASSERTION",
       "pushedAt": "11/26/2026 09:48:06",
       "tags": [
@@ -1018,27 +1004,23 @@
       "url": "https://github.com/jingyaogong/minimind",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "homepage": "https://jingyaogong.github.io/minimind",
+      "topics": [],
+      "homepage": "",
       "language": "Python",
       "starsGained": 11466,
-      "totalStars": 76410,
-      "forks": 9986,
-      "license": "Apache-2.0",
-      "pushedAt": "11/26/2026 08:55:11",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "llm",
-        "ml",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "📌 项目介绍",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -1047,8 +1029,7 @@
           "核心线索：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：cd scripts && streamlit run webdemo.py"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1084,10 +1065,10 @@
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
       "starsGained": 10563,
-      "totalStars": 15679,
-      "forks": 1195,
+      "totalStars": 15718,
+      "forks": 1198,
       "license": "MIT",
-      "pushedAt": "12/10/2026 15:03:04",
+      "pushedAt": "12/10/2026 18:17:08",
       "tags": [
         "agent",
         "llm",
@@ -1126,8 +1107,8 @@
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
       "starsGained": 8912,
-      "totalStars": 17689,
-      "forks": 1821,
+      "totalStars": 17709,
+      "forks": 1823,
       "license": "Apache-2.0",
       "pushedAt": "12/10/2026 13:13:03",
       "tags": [
@@ -1177,10 +1158,10 @@
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
       "starsGained": 7184,
-      "totalStars": 17126,
-      "forks": 1395,
+      "totalStars": 17141,
+      "forks": 1397,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 15:06:41",
+      "pushedAt": "12/10/2026 19:32:54",
       "tags": [
         "agent",
         "llm",
