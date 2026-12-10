@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-09T17:51:46.0853247+00:00",
+  "generatedAt": "2026-12-10T14:16:38.6107770+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -33,11 +33,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 17137,
-      "totalStars": 169019,
-      "forks": 10846,
+      "starsGained": 17969,
+      "totalStars": 171800,
+      "forks": 11027,
       "license": "MIT",
-      "pushedAt": "12/09/2026 17:45:35",
+      "pushedAt": "12/10/2026 14:15:04",
       "tags": [
         "agent",
         "llm"
@@ -71,11 +71,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "C++",
-      "starsGained": 8036,
-      "totalStars": 58660,
-      "forks": 6787,
+      "starsGained": 8593,
+      "totalStars": 59504,
+      "forks": 6872,
       "license": "MIT",
-      "pushedAt": "12/08/2026 18:45:13",
+      "pushedAt": "12/10/2026 04:19:13",
       "tags": [
         "agent",
         "ml"
@@ -119,9 +119,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
-      "starsGained": 7273,
-      "totalStars": 138025,
-      "forks": 15071,
+      "starsGained": 7360,
+      "totalStars": 138524,
+      "forks": 15107,
       "license": "MIT",
       "pushedAt": "12/06/2026 17:23:54",
       "tags": [
@@ -171,11 +171,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
-      "starsGained": 5688,
-      "totalStars": 21993,
-      "forks": 1724,
+      "starsGained": 6157,
+      "totalStars": 22334,
+      "forks": 1743,
       "license": "MIT",
-      "pushedAt": "12/09/2026 14:30:54",
+      "pushedAt": "12/10/2026 13:52:16",
       "tags": [
         "agent",
         "llm",
@@ -196,6 +196,41 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
           "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
+        ]
+      }
+    },
+    {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "topics": [],
+      "homepage": "https://magnitude.dev",
+      "language": "Rust",
+      "starsGained": 4609,
+      "totalStars": 15852,
+      "forks": 1309,
+      "license": "Apache-2.0",
+      "pushedAt": "12/10/2026 08:00:23",
+      "tags": [
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "featurePoints": [
+          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -230,11 +265,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://archify.si",
       "language": "JavaScript",
-      "starsGained": 4283,
-      "totalStars": 106753,
-      "forks": 7390,
+      "starsGained": 4378,
+      "totalStars": 107263,
+      "forks": 7426,
       "license": "Apache-2.0",
-      "pushedAt": "12/09/2026 15:34:55",
+      "pushedAt": "12/10/2026 01:53:08",
       "tags": [
         "agent",
         "llm",
@@ -262,81 +297,37 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "mvanhorn",
-      "repo": "last30days-skill",
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "description": "Autonomous Hacking Agent for Red Team",
       "topics": [
-        "agent-skills",
-        "artificial-intelligence",
-        "automation",
-        "bot",
-        "command-line",
-        "data-science",
-        "dsh",
-        "dsh-plugin",
-        "golang",
-        "instagram",
-        "llms",
-        "nlp",
-        "osint",
-        "polymarket",
-        "python3",
-        "reddit",
-        "terminal",
-        "tiktok",
-        "twitter",
-        "youtube"
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
       ],
-      "homepage": "",
+      "homepage": "https://decepticon.red",
       "language": "Python",
-      "starsGained": 3692,
-      "totalStars": 82742,
-      "forks": 7511,
-      "license": "MIT",
-      "pushedAt": "12/09/2026 06:35:59",
+      "starsGained": 2642,
+      "totalStars": 10435,
+      "forks": 1928,
+      "license": "Apache-2.0",
+      "pushedAt": "12/09/2026 07:36:23",
       "tags": [
         "agent",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "/last30days",
-        "category": "trend-research",
-        "zhTitle": "近 30 天热点研究技能",
-        "zhIntro": "让 AI Agent 围绕一个主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页内容，并整理近期真实讨论与趋势结论。",
-        "projectIntro": "让 AI Agent 围绕一个主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页内容，并整理近期真实讨论与趋势结论。",
-        "featurePoints": [
-          "跨社区和网页搜索近期内容，优先捕捉真实用户讨论、投票、热度和市场信号。",
-          "把过去 30 天的信息汇总成可引用的研究摘要，减少手动翻多个平台的成本。",
-          "以 Agent skill 的形式运行，可接入支持技能机制的 AI 工具。"
-        ],
-        "scenarioPoints": [
-          "适合做产品调研、竞品观察、热点复盘、市场信号收集和会议前背景梳理。"
-        ]
-      }
-    },
-    {
-      "owner": "magnitudedev",
-      "repo": "magnitude",
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "topics": [],
-      "homepage": "https://magnitude.dev",
-      "language": "Rust",
-      "starsGained": 3172,
-      "totalStars": 14464,
-      "forks": 1219,
-      "license": "Apache-2.0",
-      "pushedAt": "12/09/2026 09:48:40",
-      "tags": [
-        "ml"
+        "llm",
+        "generation"
       ],
       "zhSummary": "",
       "summarySource": "pending",
@@ -345,66 +336,13 @@ window.GITHUB_AI_TRENDS = {
         "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "zhIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "projectIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
         "featurePoints": [
-          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+          "核心线索：Autonomous Hacking Agent for Red Team"
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "kunkundi",
-      "repo": "crossdesk",
-      "fullName": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "topics": [
-        "cli",
-        "cplusplus",
-        "dsh-plugin",
-        "libdatachannel",
-        "mcp",
-        "remote-control",
-        "remote-desktop",
-        "rtc",
-        "rtp",
-        "slint",
-        "video-streaming",
-        "web-client",
-        "webrtc",
-        "xmake"
-      ],
-      "homepage": "https://www.crossdesk.cn",
-      "language": "C++",
-      "starsGained": 2514,
-      "totalStars": 13049,
-      "forks": 1431,
-      "license": "GPL-3.0",
-      "pushedAt": "12/09/2026 17:29:10",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Character graphics in a standard terminal",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：Prepare the host. Install and run CrossDesk on the computer to control, select ID mode, and wait for the server-connected status, then find its ID and password under Local Desktop."
         ]
       }
     },
@@ -439,11 +377,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://infisical.com",
       "language": "TypeScript",
-      "starsGained": 2408,
-      "totalStars": 33486,
-      "forks": 2919,
+      "starsGained": 2562,
+      "totalStars": 33593,
+      "forks": 2927,
       "license": "NOASSERTION",
-      "pushedAt": "12/09/2026 17:48:08",
+      "pushedAt": "12/10/2026 14:09:00",
       "tags": [
         "agent"
       ],
@@ -475,11 +413,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://basalt.jgulfo.com",
       "language": "C++",
-      "starsGained": 1879,
-      "totalStars": 5015,
-      "forks": 968,
+      "starsGained": 2308,
+      "totalStars": 5490,
+      "forks": 1020,
       "license": "MIT",
-      "pushedAt": "12/09/2026 17:49:05",
+      "pushedAt": "12/10/2026 13:53:17",
       "tags": [
         "ml"
       ],
@@ -502,6 +440,68 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "unslothai",
+      "repo": "unsloth",
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "homepage": "https://unsloth.ai",
+      "language": "Python",
+      "starsGained": 2189,
+      "totalStars": 83115,
+      "forks": 7991,
+      "license": "Apache-2.0",
+      "pushedAt": "12/10/2026 14:11:20",
+      "tags": [
+        "agent",
+        "llm",
+        "multimodal",
+        "ml",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "for a public Cloudflare HTTPS link: use -e UNSLOTHSTUDIOSECURE=1 instead of -p 8000:8000, and -p 127.0.0.1:8888:8888 instead of -p 8888:8888",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
       "owner": "cursor",
       "repo": "plugins",
       "fullName": "cursor/plugins",
@@ -511,11 +511,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 1782,
-      "totalStars": 22718,
-      "forks": 2665,
+      "starsGained": 1758,
+      "totalStars": 22968,
+      "forks": 2710,
       "license": "",
-      "pushedAt": "12/09/2026 11:05:05",
+      "pushedAt": "12/10/2026 11:41:56",
       "tags": [
         "agent"
       ],
@@ -537,54 +537,63 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "ArnasDon",
-      "repo": "wacrm",
-      "fullName": "ArnasDon/wacrm",
-      "url": "https://github.com/ArnasDon/wacrm",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "topics": [
-        "crm",
-        "crm-template",
-        "mcp-server",
-        "nextjs",
-        "no-code",
-        "open-source-crm",
-        "sales-pipeline",
-        "self-hosted",
-        "shared-inbox",
-        "supabase",
-        "team-inbox",
-        "typescript",
-        "whatsapp",
-        "whatsapp-business-api",
-        "whatsapp-cloud-api",
-        "whatsapp-crm"
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
       ],
-      "homepage": "https://wacrm.tech",
-      "language": "TypeScript",
-      "starsGained": 1051,
-      "totalStars": 4017,
-      "forks": 7712,
-      "license": "MIT",
-      "pushedAt": "12/09/2026 11:49:50",
+      "homepage": "https://space.langbot.app/cloud",
+      "language": "Python",
+      "starsGained": 1119,
+      "totalStars": 21265,
+      "forks": 1988,
+      "license": "Apache-2.0",
+      "pushedAt": "12/10/2026 13:58:47",
       "tags": [
-        "agent"
+        "agent",
+        "llm",
+        "rag"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "wacrm — open-source WhatsApp CRM",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-        "projectIntro": "该项目的 GitHub 简介是：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "readmeTitle": "",
+        "category": "rag-search",
+        "zhTitle": "RAG / 语义检索工具",
+        "zhIntro": "围绕向量索引、语义搜索、知识库或文档问答构建检索能力，让大模型更方便使用外部知识。",
+        "projectIntro": "围绕向量索引、语义搜索、知识库或文档问答构建检索能力，让大模型更方便使用外部知识。",
         "featurePoints": [
-          "核心线索：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+          "支持向量、语义搜索、知识库或文档检索相关能力。",
+          "可作为 RAG 管道中的索引、召回或知识组织组件。",
+          "帮助把外部资料转成大模型可查询的上下文。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合企业知识库、资料检索、文档问答和 RAG 原型验证。",
+          "适用线索：Zero deployment, ready to use."
         ]
       }
     }
@@ -609,11 +618,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 41921,
-      "totalStars": 94450,
-      "forks": 16125,
+      "starsGained": 41588,
+      "totalStars": 95432,
+      "forks": 16272,
       "license": "MIT",
-      "pushedAt": "12/09/2026 17:48:53",
+      "pushedAt": "12/10/2026 14:16:56",
       "tags": [
         "agent",
         "llm"
@@ -634,6 +643,65 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+        ]
+      }
+    },
+    {
+      "owner": "BaaRai",
+      "repo": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "homepage": "",
+      "language": "Go",
+      "starsGained": 33995,
+      "totalStars": 36164,
+      "forks": 13111,
+      "license": "AGPL-3.0",
+      "pushedAt": "12/10/2026 13:53:46",
+      "tags": [
+        "agent",
+        "llm",
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "ARTEX",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "projectIntro": "该项目的 GitHub 简介是：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "featurePoints": [
+          "核心线索：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "适用线索：On Docker Desktop for Windows or macOS, add the Desktop overlay so agent isolation holds:"
         ]
       }
     },
@@ -664,11 +732,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 31462,
-      "totalStars": 36952,
-      "forks": 3459,
+      "starsGained": 31784,
+      "totalStars": 37249,
+      "forks": 3482,
       "license": "MIT",
-      "pushedAt": "12/09/2026 09:16:58",
+      "pushedAt": "12/10/2026 07:01:23",
       "tags": [
         "agent",
         "llm",
@@ -701,76 +769,28 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 24572,
-      "totalStars": 335375,
-      "forks": 29945,
-      "license": "MIT",
-      "pushedAt": "12/08/2026 22:02:13",
+      "starsGained": 24598,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Superpowers",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：using-git-worktrees - Activates after design approval. Creates isolated workspace on new branch, runs project setup, verifies clean test baseline."
-        ]
-      }
-    },
-    {
-      "owner": "meta",
-      "repo": "astryx",
-      "fullName": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "topics": [],
-      "homepage": "http://astryx.atmeta.com",
-      "language": "TypeScript",
-      "starsGained": 20739,
-      "totalStars": 35712,
-      "forks": 2792,
-      "license": "MIT",
-      "pushedAt": "12/09/2026 17:51:46",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Astryx",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
-        "projectIntro": "该项目的 GitHub 简介是：An open source design system that's fully customizable and agent ready",
+        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
         "featurePoints": [
-          "核心线索：An open source design system that's fully customizable and agent ready"
+          "核心线索：An agentic skills framework & software development methodology that works."
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
@@ -789,9 +809,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 17301,
-      "totalStars": 206269,
-      "forks": 24147,
+      "starsGained": 16651,
+      "totalStars": 206607,
+      "forks": 24186,
       "license": "",
       "pushedAt": "12/04/2026 17:29:03",
       "tags": [
@@ -850,11 +870,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 15596,
-      "totalStars": 82742,
-      "forks": 7511,
+      "starsGained": 15941,
+      "totalStars": 83083,
+      "forks": 7543,
       "license": "MIT",
-      "pushedAt": "12/09/2026 06:35:59",
+      "pushedAt": "12/10/2026 06:36:18",
       "tags": [
         "agent",
         "learning"
@@ -888,9 +908,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 13760,
-      "totalStars": 72185,
-      "forks": 6656,
+      "starsGained": 13954,
+      "totalStars": 72414,
+      "forks": 6678,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -916,6 +936,69 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "lemomo-ai",
+      "repo": "lemo-opuscar",
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97503247?s=40&v=4",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
+        "ffmpeg",
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
+      ],
+      "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "language": "JavaScript",
+      "starsGained": 13551,
+      "totalStars": 27726,
+      "forks": 3695,
+      "license": "NOASSERTION",
+      "pushedAt": "11/26/2026 09:48:06",
+      "tags": [
+        "agent",
+        "llm",
+        "multimodal",
+        "ml",
+        "generation",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Lemo-Opuscar",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
       "owner": "jingyaogong",
       "repo": "minimind",
       "fullName": "jingyaogong/minimind",
@@ -925,7 +1008,7 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "Python",
-      "starsGained": 11339,
+      "starsGained": 11466,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -982,11 +1065,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
-      "starsGained": 10400,
-      "totalStars": 15400,
-      "forks": 1174,
+      "starsGained": 10563,
+      "totalStars": 15667,
+      "forks": 1194,
       "license": "MIT",
-      "pushedAt": "12/07/2026 01:13:54",
+      "pushedAt": "12/10/2026 13:18:19",
       "tags": [
         "agent",
         "llm",
@@ -1015,42 +1098,6 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "nightly-labs",
-      "repo": "openbot",
-      "fullName": "nightly-labs/openbot",
-      "url": "https://github.com/nightly-labs/openbot",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-      "topics": [],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 9048,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
-      "tags": [
-        "agent",
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-        "projectIntro": "该项目的 GitHub 简介是：A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-        "featurePoints": [
-          "核心线索：A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
       "owner": "google-labs-code",
       "repo": "stitch-skills",
       "fullName": "google-labs-code/stitch-skills",
@@ -1060,11 +1107,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 8707,
-      "totalStars": 17536,
-      "forks": 1814,
+      "starsGained": 8912,
+      "totalStars": 17681,
+      "forks": 1821,
       "license": "Apache-2.0",
-      "pushedAt": "12/07/2026 19:46:03",
+      "pushedAt": "12/10/2026 13:13:03",
       "tags": [
         "agent",
         "llm",
@@ -1111,11 +1158,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
-      "starsGained": 7132,
-      "totalStars": 17032,
-      "forks": 1392,
+      "starsGained": 7184,
+      "totalStars": 17120,
+      "forks": 1395,
       "license": "Apache-2.0",
-      "pushedAt": "12/09/2026 17:37:10",
+      "pushedAt": "12/10/2026 13:40:37",
       "tags": [
         "agent",
         "llm",
