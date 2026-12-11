@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-10T19:33:39.4165593+00:00",
+  "generatedAt": "2026-12-11T14:53:23.9224529+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -33,11 +33,11 @@
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 17969,
-      "totalStars": 172399,
-      "forks": 11073,
+      "starsGained": 18651,
+      "totalStars": 175106,
+      "forks": 11272,
       "license": "MIT",
-      "pushedAt": "12/10/2026 19:33:09",
+      "pushedAt": "12/11/2026 14:51:08",
       "tags": [
         "agent",
         "llm"
@@ -71,9 +71,9 @@
       "topics": [],
       "homepage": "",
       "language": "C++",
-      "starsGained": 8593,
-      "totalStars": 59675,
-      "forks": 6893,
+      "starsGained": 9398,
+      "totalStars": 60386,
+      "forks": 6968,
       "license": "MIT",
       "pushedAt": "12/10/2026 04:19:13",
       "tags": [
@@ -119,11 +119,11 @@
       ],
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
-      "starsGained": 7360,
-      "totalStars": 138616,
-      "forks": 15115,
+      "starsGained": 6790,
+      "totalStars": 139020,
+      "forks": 15144,
       "license": "MIT",
-      "pushedAt": "12/06/2026 17:23:54",
+      "pushedAt": "12/11/2026 11:18:58",
       "tags": [
         "agent",
         "coding",
@@ -151,55 +151,6 @@
       }
     },
     {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
-      "description": "The Open Standard for Generative UI",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "homepage": "https://www.openui.com",
-      "language": "TypeScript",
-      "starsGained": 6157,
-      "totalStars": 22396,
-      "forks": 1745,
-      "license": "MIT",
-      "pushedAt": "12/10/2026 19:30:14",
-      "tags": [
-        "agent",
-        "llm",
-        "generation"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "featurePoints": [
-          "核心线索：The Open Standard for Generative UI"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
-        ]
-      }
-    },
-    {
       "owner": "magnitudedev",
       "repo": "magnitude",
       "fullName": "magnitudedev/magnitude",
@@ -209,11 +160,11 @@
       "topics": [],
       "homepage": "https://magnitude.dev",
       "language": "Rust",
-      "starsGained": 4609,
-      "totalStars": 16172,
-      "forks": 1343,
+      "starsGained": 6347,
+      "totalStars": 17278,
+      "forks": 1477,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 18:38:34",
+      "pushedAt": "12/11/2026 07:40:03",
       "tags": [
         "ml"
       ],
@@ -235,64 +186,51 @@
       }
     },
     {
-      "owner": "tt-a1i",
-      "repo": "archify",
-      "fullName": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "owner": "thesysdev",
+      "repo": "openui",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+      "description": "The Open Standard for Generative UI",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "code-analysis",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
-        "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
         "llm",
-        "mermaid",
-        "opencode",
-        "software-architecture",
-        "system-design",
-        "visualization"
+        "mastra",
+        "react"
       ],
-      "homepage": "https://archify.si",
-      "language": "JavaScript",
-      "starsGained": 4378,
-      "totalStars": 107362,
-      "forks": 7431,
-      "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 01:53:08",
+      "homepage": "https://www.openui.com",
+      "language": "TypeScript",
+      "starsGained": 5893,
+      "totalStars": 22669,
+      "forks": 1761,
+      "license": "MIT",
+      "pushedAt": "12/11/2026 11:42:51",
       "tags": [
         "agent",
         "llm",
-        "coding",
-        "learning"
+        "generation"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
+        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
         "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
+          "核心线索：The Open Standard for Generative UI"
         ],
         "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。",
-          "适用线索：With an AI agent"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
         ]
       }
     },
@@ -319,9 +257,9 @@
       ],
       "homepage": "https://decepticon.red",
       "language": "Python",
-      "starsGained": 2642,
-      "totalStars": 10541,
-      "forks": 1945,
+      "starsGained": 3337,
+      "totalStars": 10908,
+      "forks": 2001,
       "license": "Apache-2.0",
       "pushedAt": "12/09/2026 07:36:23",
       "tags": [
@@ -343,6 +281,42 @@
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
+      "owner": "jesdga95",
+      "repo": "basalt",
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "topics": [],
+      "homepage": "https://basalt.jgulfo.com",
+      "language": "C++",
+      "starsGained": 2859,
+      "totalStars": 5958,
+      "forks": 1085,
+      "license": "MIT",
+      "pushedAt": "12/11/2026 14:18:00",
+      "tags": [
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "featurePoints": [
+          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "可按 README 示例落地：This example uses one Blackwell card. From the Basalt folder, download the Qwen4 NVFP4 pack:"
         ]
       }
     },
@@ -377,11 +351,11 @@
       ],
       "homepage": "https://infisical.com",
       "language": "TypeScript",
-      "starsGained": 2562,
-      "totalStars": 33623,
-      "forks": 2928,
+      "starsGained": 2610,
+      "totalStars": 33728,
+      "forks": 2934,
       "license": "NOASSERTION",
-      "pushedAt": "12/10/2026 19:29:29",
+      "pushedAt": "12/11/2026 14:48:49",
       "tags": [
         "agent"
       ],
@@ -400,42 +374,6 @@
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
           "可按 README 示例落地：Check out the Quickstart Guides"
-        ]
-      }
-    },
-    {
-      "owner": "jesdga95",
-      "repo": "basalt",
-      "fullName": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "topics": [],
-      "homepage": "https://basalt.jgulfo.com",
-      "language": "C++",
-      "starsGained": 2308,
-      "totalStars": 5583,
-      "forks": 1038,
-      "license": "MIT",
-      "pushedAt": "12/10/2026 19:13:50",
-      "tags": [
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "featurePoints": [
-          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：The server listens on 127.0.0.1. Every setting: configuration. More examples:"
         ]
       }
     },
@@ -470,11 +408,11 @@
       ],
       "homepage": "https://unsloth.ai",
       "language": "Python",
-      "starsGained": 2189,
-      "totalStars": 83157,
-      "forks": 7997,
+      "starsGained": 2496,
+      "totalStars": 83267,
+      "forks": 8016,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 19:32:42",
+      "pushedAt": "12/11/2026 14:51:13",
       "tags": [
         "agent",
         "llm",
@@ -502,37 +440,59 @@
       }
     },
     {
-      "owner": "cursor",
-      "repo": "plugins",
-      "fullName": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-      "description": "Cursor plugin specification and official plugins",
-      "topics": [],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 1758,
-      "totalStars": 23038,
-      "forks": 2717,
-      "license": "",
-      "pushedAt": "12/10/2026 19:32:39",
+      "owner": "ethanplusai",
+      "repo": "sellbird",
+      "fullName": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "homepage": "https://sellbird.ai",
+      "language": "Python",
+      "starsGained": 2255,
+      "totalStars": 10497,
+      "forks": 2099,
+      "license": "AGPL-3.0",
+      "pushedAt": "12/11/2026 07:23:40",
       "tags": [
-        "agent"
+        "agent",
+        "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "Cursor plugins",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
-        "projectIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
+        "readmeTitle": "Install. Use python3.13, not python3: on macOS bare python3 is 3.9.",
+        "category": "academic-research",
+        "zhTitle": "学术研究写作技能集",
+        "zhIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
+        "projectIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
         "featurePoints": [
-          "核心线索：Cursor plugin specification and official plugins"
+          "覆盖研究资料整理、论文写作、审稿式检查和修改迭代。",
+          "把开放式研究任务拆成可重复执行的技能流程。",
+          "强调研究输出质量和可审阅流程，而不是通用聊天问答。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
+          "适用线索：Claude Pro or Max with the CLI signed in (claude login), or a ChatGPT plan with the Codex CLI (Codex setup)."
         ]
       }
     },
@@ -567,11 +527,11 @@
       ],
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
-      "starsGained": 1119,
-      "totalStars": 21560,
-      "forks": 2014,
+      "starsGained": 1916,
+      "totalStars": 22710,
+      "forks": 2175,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 19:27:12",
+      "pushedAt": "12/11/2026 14:36:28",
       "tags": [
         "agent",
         "llm",
@@ -596,6 +556,48 @@
           "适用线索：Getting started takes three steps: pick a chat app, choose an AI, and send a test message."
         ]
       }
+    },
+    {
+      "owner": "dmtrKovalenko",
+      "repo": "fframes",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
+      "description": "programmatic video rendering framework that is actually fast",
+      "topics": [
+        "agentic-ai",
+        "motion-graphics",
+        "remotion",
+        "video"
+      ],
+      "homepage": "https://fframes.studio/",
+      "language": "Rust",
+      "starsGained": 1789,
+      "totalStars": 6703,
+      "forks": 222,
+      "license": "MIT",
+      "pushedAt": "12/11/2026 01:30:03",
+      "tags": [
+        "agent"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "unzip the ffmpeg build somewhere, then point the build to it:",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
     }
   ],
   "monthly": [
@@ -618,11 +620,11 @@
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 41588,
-      "totalStars": 95687,
-      "forks": 16304,
+      "starsGained": 41066,
+      "totalStars": 96638,
+      "forks": 16448,
       "license": "MIT",
-      "pushedAt": "12/10/2026 19:29:20",
+      "pushedAt": "12/11/2026 14:53:11",
       "tags": [
         "agent",
         "llm"
@@ -677,11 +679,11 @@
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 33995,
-      "totalStars": 36353,
-      "forks": 13197,
+      "starsGained": 34521,
+      "totalStars": 37635,
+      "forks": 13608,
       "license": "AGPL-3.0",
-      "pushedAt": "12/10/2026 16:25:03",
+      "pushedAt": "12/11/2026 14:53:14",
       "tags": [
         "agent",
         "llm",
@@ -732,11 +734,11 @@
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 31784,
-      "totalStars": 37312,
-      "forks": 3489,
+      "starsGained": 32111,
+      "totalStars": 37513,
+      "forks": 3514,
       "license": "MIT",
-      "pushedAt": "12/10/2026 07:01:23",
+      "pushedAt": "12/11/2026 04:33:51",
       "tags": [
         "agent",
         "llm",
@@ -772,7 +774,7 @@
       "topics": [],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 24598,
+      "starsGained": 24535,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -794,47 +796,6 @@
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "anthropics",
-      "repo": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
-      "homepage": "",
-      "language": "Python",
-      "starsGained": 16651,
-      "totalStars": 206685,
-      "forks": 24199,
-      "license": "",
-      "pushedAt": "12/04/2026 17:29:03",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -869,11 +830,11 @@
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 15941,
-      "totalStars": 83169,
-      "forks": 7549,
+      "starsGained": 16266,
+      "totalStars": 83449,
+      "forks": 7578,
       "license": "MIT",
-      "pushedAt": "12/10/2026 15:10:02",
+      "pushedAt": "12/11/2026 14:41:32",
       "tags": [
         "agent",
         "learning"
@@ -898,6 +859,48 @@
       }
     },
     {
+      "owner": "anthropics",
+      "repo": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
+      "description": "Public repository for Agent Skills",
+      "topics": [
+        "agent-skills"
+      ],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 15417,
+      "totalStars": 207013,
+      "forks": 24252,
+      "license": "",
+      "pushedAt": "12/04/2026 17:29:03",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Skills",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Example usage 1"
+        ]
+      }
+    },
+    {
       "owner": "HKUDS",
       "repo": "CLI-Anything",
       "fullName": "HKUDS/CLI-Anything",
@@ -907,9 +910,9 @@
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 13954,
-      "totalStars": 72466,
-      "forks": 6685,
+      "starsGained": 14158,
+      "totalStars": 72681,
+      "forks": 6701,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -965,9 +968,9 @@
       ],
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
       "language": "JavaScript",
-      "starsGained": 13551,
-      "totalStars": 27847,
-      "forks": 3713,
+      "starsGained": 13554,
+      "totalStars": 28278,
+      "forks": 3760,
       "license": "NOASSERTION",
       "pushedAt": "11/26/2026 09:48:06",
       "tags": [
@@ -1007,7 +1010,7 @@
       "topics": [],
       "homepage": "",
       "language": "Python",
-      "starsGained": 11466,
+      "starsGained": 11593,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -1064,9 +1067,9 @@
       ],
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
-      "starsGained": 10563,
-      "totalStars": 15718,
-      "forks": 1198,
+      "starsGained": 10809,
+      "totalStars": 15916,
+      "forks": 1216,
       "license": "MIT",
       "pushedAt": "12/10/2026 18:17:08",
       "tags": [
@@ -1106,9 +1109,9 @@
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 8912,
-      "totalStars": 17709,
-      "forks": 1823,
+      "starsGained": 9074,
+      "totalStars": 17815,
+      "forks": 1829,
       "license": "Apache-2.0",
       "pushedAt": "12/10/2026 13:13:03",
       "tags": [
@@ -1157,11 +1160,11 @@
       ],
       "homepage": "https://plannotator.ai",
       "language": "TypeScript",
-      "starsGained": 7184,
-      "totalStars": 17141,
-      "forks": 1397,
+      "starsGained": 7241,
+      "totalStars": 17193,
+      "forks": 1402,
       "license": "Apache-2.0",
-      "pushedAt": "12/10/2026 19:32:54",
+      "pushedAt": "12/11/2026 14:50:27",
       "tags": [
         "agent",
         "llm",
