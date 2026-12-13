@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-12T19:32:09.7133119+00:00",
+  "generatedAt": "2026-12-13T13:11:45.6042582+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -33,11 +33,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 19578,
-      "totalStars": 177535,
-      "forks": 11452,
+      "starsGained": 19818,
+      "totalStars": 178839,
+      "forks": 11539,
       "license": "MIT",
-      "pushedAt": "12/12/2026 19:29:02",
+      "pushedAt": "12/13/2026 13:11:29",
       "tags": [
         "agent",
         "llm"
@@ -71,9 +71,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "C++",
-      "starsGained": 9831,
-      "totalStars": 61408,
-      "forks": 7011,
+      "starsGained": 9798,
+      "totalStars": 62114,
+      "forks": 7002,
       "license": "MIT",
       "pushedAt": "12/12/2026 19:06:05",
       "tags": [
@@ -109,11 +109,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://magnitude.dev",
       "language": "Rust",
-      "starsGained": 7587,
-      "totalStars": 18274,
-      "forks": 1554,
+      "starsGained": 8325,
+      "totalStars": 18716,
+      "forks": 1564,
       "license": "Apache-2.0",
-      "pushedAt": "12/12/2026 19:24:47",
+      "pushedAt": "12/13/2026 05:42:14",
       "tags": [
         "ml"
       ],
@@ -131,6 +131,87 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23314389?s=40&v=4",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "homepage": "https://hindsight.ai/oss",
+      "language": "Python",
+      "starsGained": 7402,
+      "totalStars": 72309,
+      "forks": 9061,
+      "license": "MIT",
+      "pushedAt": "12/12/2026 22:29:35",
+      "tags": [
+        "agent",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Retain: Store information",
+        "category": "agent-memory",
+        "zhTitle": "AI Agent 长期记忆工具",
+        "zhIntro": "为 AI 编程 Agent 或个人助手提供可持续记忆，让模型跨任务保留项目偏好、经验和上下文。",
+        "projectIntro": "为 AI 编程 Agent 或个人助手提供可持续记忆，让模型跨任务保留项目偏好、经验和上下文。",
+        "featurePoints": [
+          "保存 Agent 在真实项目中的经验、约定和历史决策，减少重复说明。",
+          "面向编码 Agent 的长期上下文管理，而不是单次聊天记录。",
+          "强调基准和真实工作流中的记忆效果。"
+        ],
+        "scenarioPoints": [
+          "适合长期维护同一项目、团队规范复杂或希望 AI 助手逐渐熟悉个人工作流的用户。",
+          "适用线索：Oracle AI Database is also supported for enterprise deployments with full feature parity. See the storage documentation for details."
+        ]
+      }
+    },
+    {
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "topics": [],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 6557,
+      "totalStars": 11833,
+      "forks": 1014,
+      "license": "MIT",
+      "pushedAt": "10/24/2026 02:19:43",
+      "tags": [
+        "agent"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "icm-architect",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -154,9 +235,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
-      "starsGained": 6685,
-      "totalStars": 139576,
-      "forks": 15179,
+      "starsGained": 5515,
+      "totalStars": 139929,
+      "forks": 15190,
       "license": "MIT",
       "pushedAt": "12/11/2026 11:18:58",
       "tags": [
@@ -206,11 +287,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
-      "starsGained": 5928,
-      "totalStars": 23067,
-      "forks": 1701,
+      "starsGained": 5302,
+      "totalStars": 23294,
+      "forks": 1641,
       "license": "MIT",
-      "pushedAt": "12/11/2026 11:42:51",
+      "pushedAt": "12/12/2026 21:20:55",
       "tags": [
         "agent",
         "llm",
@@ -235,52 +316,64 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "owner": "tt-a1i",
+      "repo": "archify",
+      "fullName": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
         "llm",
-        "pentest",
-        "pentesting"
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
       ],
-      "homepage": "https://decepticon.red",
-      "language": "Python",
-      "starsGained": 3748,
-      "totalStars": 11247,
-      "forks": 2009,
+      "homepage": "https://archify.si",
+      "language": "JavaScript",
+      "starsGained": 5224,
+      "totalStars": 109321,
+      "forks": 7543,
       "license": "Apache-2.0",
-      "pushedAt": "12/12/2026 18:08:37",
+      "pushedAt": "12/13/2026 06:20:34",
       "tags": [
         "agent",
         "llm",
-        "generation"
+        "coding",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
         "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
-        "projectIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
         "featurePoints": [
-          "核心线索：Autonomous Hacking Agent for Red Team"
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。",
+          "适用线索：With an AI agent"
         ]
       }
     },
@@ -315,11 +408,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
-      "starsGained": 3346,
-      "totalStars": 23797,
-      "forks": 2519,
+      "starsGained": 4248,
+      "totalStars": 24301,
+      "forks": 2535,
       "license": "Apache-2.0",
-      "pushedAt": "12/12/2026 18:45:22",
+      "pushedAt": "12/13/2026 13:06:19",
       "tags": [
         "agent",
         "llm",
@@ -346,6 +439,56 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "homepage": "https://decepticon.red",
+      "language": "Python",
+      "starsGained": 3784,
+      "totalStars": 11422,
+      "forks": 1977,
+      "license": "Apache-2.0",
+      "pushedAt": "12/13/2026 11:12:00",
+      "tags": [
+        "agent",
+        "llm",
+        "generation"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "projectIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "featurePoints": [
+          "核心线索：Autonomous Hacking Agent for Red Team"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "jesdga95",
       "repo": "basalt",
       "fullName": "jesdga95/basalt",
@@ -355,11 +498,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://basaltllm.com",
       "language": "C++",
-      "starsGained": 3232,
-      "totalStars": 6395,
-      "forks": 1122,
+      "starsGained": 3362,
+      "totalStars": 6624,
+      "forks": 1123,
       "license": "MIT",
-      "pushedAt": "12/12/2026 19:28:23",
+      "pushedAt": "12/13/2026 11:58:56",
       "tags": [
         "ml"
       ],
@@ -412,11 +555,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://locallyuncensored.com",
       "language": "TypeScript",
-      "starsGained": 3083,
-      "totalStars": 8165,
-      "forks": 1139,
+      "starsGained": 3177,
+      "totalStars": 8355,
+      "forks": 1145,
       "license": "AGPL-3.0",
-      "pushedAt": "12/12/2026 19:23:07",
+      "pushedAt": "12/13/2026 13:04:21",
       "tags": [
         "agent",
         "llm",
@@ -441,187 +584,6 @@ window.GITHUB_AI_TRENDS = {
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
-    },
-    {
-      "owner": "Infisical",
-      "repo": "infisical",
-      "fullName": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "topics": [
-        "acme",
-        "agents",
-        "ai-agents",
-        "certificate-management",
-        "devsecops",
-        "environment-variables",
-        "kubernetes",
-        "open-source",
-        "pam",
-        "pki",
-        "postgres",
-        "private-ca",
-        "privileged-access-management",
-        "secret-management",
-        "secret-manager",
-        "secrets",
-        "secrets-management",
-        "security",
-        "security-tools",
-        "vault"
-      ],
-      "homepage": "https://infisical.com",
-      "language": "TypeScript",
-      "starsGained": 2684,
-      "totalStars": 33867,
-      "forks": 2877,
-      "license": "NOASSERTION",
-      "pushedAt": "12/12/2026 09:37:08",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "projectIntro": "该项目的 GitHub 简介是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "featurePoints": [
-          "核心线索：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：Check out the Quickstart Guides"
-        ]
-      }
-    },
-    {
-      "owner": "unslothai",
-      "repo": "unsloth",
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "topics": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
-        "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
-      ],
-      "homepage": "https://unsloth.ai",
-      "language": "Python",
-      "starsGained": 2539,
-      "totalStars": 83617,
-      "forks": 7988,
-      "license": "Apache-2.0",
-      "pushedAt": "12/12/2026 19:22:47",
-      "tags": [
-        "agent",
-        "llm",
-        "multimodal",
-        "ml",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "for a public Cloudflare HTTPS link: use -e UNSLOTHSTUDIOSECURE=1 instead of -p 8000:8000, and -p 127.0.0.1:8888:8888 instead of -p 8888:8888",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
-        ],
-        "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
-        ]
-      }
-    },
-    {
-      "owner": "mksglu",
-      "repo": "context-mode",
-      "fullName": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "topics": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "openclaw",
-        "opencode",
-        "pi-agent",
-        "skills",
-        "zed-extension"
-      ],
-      "homepage": "https://contextmode.ai",
-      "language": "JavaScript",
-      "starsGained": 1630,
-      "totalStars": 37735,
-      "forks": 2754,
-      "license": "NOASSERTION",
-      "pushedAt": "12/12/2026 17:44:09",
-      "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Context Mode",
-        "category": "context-compression",
-        "zhTitle": "LLM 上下文压缩工具",
-        "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
-        "projectIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
-        "featurePoints": [
-          "压缩日志、文件内容、RAG 分块和工具调用结果，降低长上下文成本。",
-          "提供库、代理和 MCP Server 等接入方式，方便放进 Claude Code、Codex、Cursor 等 Agent 工作流。",
-          "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
-        ],
-        "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
-          "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
-        ]
-      }
     }
   ],
   "monthly": [
@@ -632,23 +594,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/pingdotgg/t3code",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "code",
-        "vibe-coding"
-      ],
-      "homepage": "https://t3.codes",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
-      "starsGained": 40904,
-      "totalStars": 97962,
-      "forks": 16628,
-      "license": "MIT",
-      "pushedAt": "12/12/2026 19:31:34",
+      "starsGained": 40661,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm"
@@ -656,19 +609,17 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
+        "source": "metadata",
         "readmeTitle": "",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：The best way to control Claude Code, Codex and more from any computer or phone",
+        "projectIntro": "该项目的 GitHub 简介是：The best way to control Claude Code, Codex and more from any computer or phone",
         "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+          "核心线索：The best way to control Claude Code, Codex and more from any computer or phone"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -703,11 +654,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 35721,
-      "totalStars": 38938,
-      "forks": 14265,
+      "starsGained": 36633,
+      "totalStars": 39808,
+      "forks": 14516,
       "license": "AGPL-3.0",
-      "pushedAt": "12/12/2026 19:11:50",
+      "pushedAt": "12/13/2026 12:43:35",
       "tags": [
         "agent",
         "llm",
@@ -758,11 +709,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 32361,
-      "totalStars": 37810,
-      "forks": 3536,
+      "starsGained": 32560,
+      "totalStars": 38016,
+      "forks": 3554,
       "license": "MIT",
-      "pushedAt": "12/12/2026 19:05:16",
+      "pushedAt": "12/13/2026 04:33:13",
       "tags": [
         "agent",
         "llm",
@@ -795,25 +746,15 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 24376,
-      "totalStars": 336798,
-      "forks": 30062,
-      "license": "MIT",
-      "pushedAt": "12/12/2026 00:33:23",
+      "starsGained": 24298,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
         "learning"
       ],
       "zhSummary": "",
@@ -821,17 +762,15 @@ window.GITHUB_AI_TRENDS = {
       "insight": {
         "source": "metadata",
         "readmeTitle": "",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "核心线索：An agentic skills framework & software development methodology that works."
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -866,11 +805,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 16529,
-      "totalStars": 83788,
-      "forks": 7587,
+      "starsGained": 16702,
+      "totalStars": 84002,
+      "forks": 7600,
       "license": "MIT",
-      "pushedAt": "12/12/2026 06:32:51",
+      "pushedAt": "12/13/2026 07:32:20",
       "tags": [
         "agent",
         "learning"
@@ -895,48 +834,6 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "anthropics",
-      "repo": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
-      "homepage": "",
-      "language": "Python",
-      "starsGained": 14784,
-      "totalStars": 207373,
-      "forks": 24288,
-      "license": "",
-      "pushedAt": "12/04/2026 17:29:03",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Skills",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Example usage 1"
-        ]
-      }
-    },
-    {
       "owner": "HKUDS",
       "repo": "CLI-Anything",
       "fullName": "HKUDS/CLI-Anything",
@@ -946,9 +843,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 14377,
-      "totalStars": 72926,
-      "forks": 6731,
+      "starsGained": 14533,
+      "totalStars": 73090,
+      "forks": 6752,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -970,6 +867,45 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+        ]
+      }
+    },
+    {
+      "owner": "anthropics",
+      "repo": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
+      "description": "Public repository for Agent Skills",
+      "topics": [],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 14417,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -1004,9 +940,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
       "language": "JavaScript",
-      "starsGained": 13685,
-      "totalStars": 28883,
-      "forks": 3837,
+      "starsGained": 13775,
+      "totalStars": 29136,
+      "forks": 3870,
       "license": "NOASSERTION",
       "pushedAt": "11/26/2026 09:48:06",
       "tags": [
@@ -1043,27 +979,23 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/jingyaogong/minimind",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "homepage": "https://jingyaogong.github.io/minimind",
+      "topics": [],
+      "homepage": "",
       "language": "Python",
-      "starsGained": 11710,
-      "totalStars": 76704,
-      "forks": 10017,
-      "license": "Apache-2.0",
-      "pushedAt": "11/26/2026 08:55:11",
+      "starsGained": 11809,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "llm",
-        "ml",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "📌 项目介绍",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -1072,8 +1004,7 @@ window.GITHUB_AI_TRENDS = {
           "核心线索：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：cd scripts && streamlit run webdemo.py"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1084,59 +1015,35 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "audio-processing",
-        "captions",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "ffmpeg",
-        "gemini-cli-extension",
-        "loudness-normalization",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "subtitles",
-        "transcoding",
-        "video",
-        "video-editing",
-        "whisper"
-      ],
-      "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+      "topics": [],
+      "homepage": "",
       "language": "Python",
-      "starsGained": 10912,
-      "totalStars": 16187,
-      "forks": 1236,
-      "license": "MIT",
-      "pushedAt": "12/12/2026 12:51:23",
+      "starsGained": 11021,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm",
-        "coding",
-        "multimodal",
-        "ml",
-        "learning"
+        "coding"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "FFmpeg itself, once (Ubuntu/Debian shown; macOS and Windows are in the Install table below)",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -1150,9 +1057,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
-      "starsGained": 9195,
-      "totalStars": 17901,
-      "forks": 1814,
+      "starsGained": 9275,
+      "totalStars": 17961,
+      "forks": 1817,
       "license": "Apache-2.0",
       "pushedAt": "12/12/2026 00:25:22",
       "tags": [
@@ -1191,7 +1098,7 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 7384,
+      "starsGained": 7573,
       "totalStars": 0,
       "forks": 0,
       "license": "",

@@ -1,60 +1,6 @@
 {
-  "generatedAt": "2026-12-12T19:32:32.965Z",
+  "generatedAt": "2026-12-13T13:12:04.644Z",
   "snapshots": [
-    {
-      "date": "2026-10-14",
-      "generatedAt": "2026-10-14T06:05:56.2052203+00:00",
-      "repos": {
-        "mattpocock/skills": {
-          "stars": 290035,
-          "periodGain": 11955
-        },
-        "cathrynlavery/diagram-design": {
-          "stars": 54551,
-          "periodGain": 9867
-        },
-        "heygen-com/hyperframes": {
-          "stars": 63018,
-          "periodGain": 13203
-        },
-        "thedotmack/claude-mem": {
-          "stars": 100517,
-          "periodGain": 3587
-        },
-        "earthtojake/text-to-cad": {
-          "stars": 20074,
-          "periodGain": 2173
-        },
-        "cursor/plugins": {
-          "stars": 11254,
-          "periodGain": 1141
-        },
-        "debpalash/VoiceStudio": {
-          "stars": 64067,
-          "periodGain": 36408
-        },
-        "vectorize-io/hindsight": {
-          "stars": 49369,
-          "periodGain": 25874
-        },
-        "alibaba/open-code-review": {
-          "stars": 46995,
-          "periodGain": 24283
-        },
-        "affaan-m/ECC": {
-          "stars": 278726,
-          "periodGain": 22653
-        },
-        "paperclipai/paperclip": {
-          "stars": 101697,
-          "periodGain": 21106
-        },
-        "Tencent/WeKnora": {
-          "stars": 33844,
-          "periodGain": 11177
-        }
-      }
-    },
     {
       "date": "2026-10-15",
       "generatedAt": "2026-10-15T09:06:29.3818412+00:00",
@@ -5214,6 +5160,84 @@
         "google-labs-code/stitch-skills": {
           "stars": 17901,
           "periodGain": 9195
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T13:11:45.6042582+00:00",
+      "repos": {
+        "stablyai/orca": {
+          "stars": 178839,
+          "periodGain": 19818
+        },
+        "Niko1221/Strata": {
+          "stars": 62114,
+          "periodGain": 9798
+        },
+        "magnitudedev/magnitude": {
+          "stars": 18716,
+          "periodGain": 8325
+        },
+        "hindsightai/hindsight": {
+          "stars": 72309,
+          "periodGain": 7402
+        },
+        "RinDig/icm-architect": {
+          "stars": 11833,
+          "periodGain": 6557
+        },
+        "VoltAgent/awesome-design-md": {
+          "stars": 139929,
+          "periodGain": 5515
+        },
+        "thesysdev/openui": {
+          "stars": 23294,
+          "periodGain": 5302
+        },
+        "tt-a1i/archify": {
+          "stars": 109321,
+          "periodGain": 5224
+        },
+        "langbot-app/LangBot": {
+          "stars": 24301,
+          "periodGain": 4248
+        },
+        "BitterSecurity/Decepticon": {
+          "stars": 11422,
+          "periodGain": 3784
+        },
+        "jesdga95/basalt": {
+          "stars": 6624,
+          "periodGain": 3362
+        },
+        "PurpleDoubleD/locally-uncensored": {
+          "stars": 8355,
+          "periodGain": 3177
+        },
+        "BaaRai/ARTEX": {
+          "stars": 39808,
+          "periodGain": 36633
+        },
+        "elementalsouls/Claude-BugHunter": {
+          "stars": 38016,
+          "periodGain": 32560
+        },
+        "mvanhorn/last30days-skill": {
+          "stars": 84002,
+          "periodGain": 16702
+        },
+        "HKUDS/CLI-Anything": {
+          "stars": 73090,
+          "periodGain": 14533
+        },
+        "lemomo-ai/lemo-opuscar": {
+          "stars": 29136,
+          "periodGain": 13775
+        },
+        "google-labs-code/stitch-skills": {
+          "stars": 17961,
+          "periodGain": 9275
         }
       }
     }
