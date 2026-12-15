@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-15T19:25:21.2598016+00:00",
+  "generatedAt": "2026-12-15T20:15:43.3786332+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 20076,
-      "totalStars": 185661,
-      "forks": 11942,
+      "totalStars": 185735,
+      "forks": 11946,
       "license": "MIT",
-      "pushedAt": "12/15/2026 19:24:40",
+      "pushedAt": "12/15/2026 20:15:37",
       "tags": [
         "agent",
         "llm"
@@ -72,8 +72,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 8440,
-      "totalStars": 20362,
-      "forks": 1680,
+      "totalStars": 20389,
+      "forks": 1681,
       "license": "Apache-2.0",
       "pushedAt": "12/15/2026 19:24:14",
       "tags": [
@@ -112,7 +112,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://hindsight.ai/oss",
       "language": "Python",
       "starsGained": 8313,
-      "totalStars": 73647,
+      "totalStars": 73654,
       "forks": 9133,
       "license": "MIT",
       "pushedAt": "12/15/2026 18:27:20",
@@ -151,8 +151,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "C++",
       "starsGained": 7858,
-      "totalStars": 64131,
-      "forks": 7171,
+      "totalStars": 64152,
+      "forks": 7173,
       "license": "MIT",
       "pushedAt": "12/15/2026 18:27:42",
       "tags": [
@@ -200,8 +200,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://ponytail.dev",
       "language": "JavaScript",
       "starsGained": 6790,
-      "totalStars": 213801,
-      "forks": 12684,
+      "totalStars": 213824,
+      "forks": 12686,
       "license": "MIT",
       "pushedAt": "12/14/2026 17:44:57",
       "tags": [
@@ -261,8 +261,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://archify.si",
       "language": "JavaScript",
       "starsGained": 5274,
-      "totalStars": 110837,
-      "forks": 7606,
+      "totalStars": 110853,
+      "forks": 7610,
       "license": "Apache-2.0",
       "pushedAt": "12/15/2026 17:48:23",
       "tags": [
@@ -323,10 +323,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 5089,
-      "totalStars": 25018,
+      "totalStars": 25020,
       "forks": 2345,
       "license": "Apache-2.0",
-      "pushedAt": "12/15/2026 19:25:13",
+      "pushedAt": "12/15/2026 19:33:18",
       "tags": [
         "agent",
         "llm",
@@ -384,8 +384,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://contextmode.ai",
       "language": "JavaScript",
       "starsGained": 4998,
-      "totalStars": 41049,
-      "forks": 2718,
+      "totalStars": 41070,
+      "forks": 2719,
       "license": "NOASSERTION",
       "pushedAt": "12/15/2026 19:18:14",
       "tags": [
@@ -438,8 +438,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 4770,
-      "totalStars": 15560,
-      "forks": 2792,
+      "totalStars": 15634,
+      "forks": 2802,
       "license": "Apache-2.0",
       "pushedAt": "12/15/2026 18:51:33",
       "tags": [
@@ -475,7 +475,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 4326,
-      "totalStars": 12675,
+      "totalStars": 12688,
       "forks": 1071,
       "license": "MIT",
       "pushedAt": "10/24/2026 02:19:43",
@@ -533,7 +533,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://locallyuncensored.com",
       "language": "TypeScript",
       "starsGained": 3737,
-      "totalStars": 9309,
+      "totalStars": 9318,
       "forks": 1198,
       "license": "AGPL-3.0",
       "pushedAt": "12/15/2026 18:27:23",
@@ -587,10 +587,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://hermesagent.com",
       "language": "Python",
       "starsGained": 3465,
-      "totalStars": 272891,
-      "forks": 62539,
+      "totalStars": 272907,
+      "forks": 62540,
       "license": "NOASSERTION",
-      "pushedAt": "12/15/2026 19:24:47",
+      "pushedAt": "12/15/2026 20:13:36",
       "tags": [
         "agent",
         "llm"
@@ -649,10 +649,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 58260,
-      "totalStars": 185661,
-      "forks": 11942,
+      "totalStars": 185735,
+      "forks": 11946,
       "license": "MIT",
-      "pushedAt": "12/15/2026 19:24:40",
+      "pushedAt": "12/15/2026 20:15:37",
       "tags": [
         "agent",
         "llm"
@@ -683,23 +683,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/pingdotgg/t3code",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "code",
-        "vibe-coding"
-      ],
-      "homepage": "https://t3.codes",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
       "starsGained": 40791,
-      "totalStars": 101660,
-      "forks": 17096,
-      "license": "MIT",
-      "pushedAt": "12/15/2026 19:25:10",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm"
@@ -707,19 +698,17 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
+        "source": "metadata",
         "readmeTitle": "",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：The best way to control Claude Code, Codex and more from any computer or phone",
+        "projectIntro": "该项目的 GitHub 简介是：The best way to control Claude Code, Codex and more from any computer or phone",
         "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+          "核心线索：The best way to control Claude Code, Codex and more from any computer or phone"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -755,10 +744,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Go",
       "starsGained": 38397,
-      "totalStars": 42657,
-      "forks": 15342,
+      "totalStars": 42688,
+      "forks": 15353,
       "license": "AGPL-3.0",
-      "pushedAt": "12/15/2026 18:14:06",
+      "pushedAt": "12/15/2026 20:07:55",
       "tags": [
         "agent",
         "llm",
@@ -810,10 +799,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 32907,
-      "totalStars": 38632,
-      "forks": 3605,
+      "totalStars": 38641,
+      "forks": 3606,
       "license": "MIT",
-      "pushedAt": "12/15/2026 08:36:40",
+      "pushedAt": "12/15/2026 20:15:15",
       "tags": [
         "agent",
         "llm",
@@ -906,8 +895,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 17116,
-      "totalStars": 84721,
-      "forks": 7683,
+      "totalStars": 84736,
+      "forks": 7687,
       "license": "MIT",
       "pushedAt": "12/15/2026 10:56:12",
       "tags": [
@@ -944,8 +933,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 15006,
-      "totalStars": 73838,
-      "forks": 6799,
+      "totalStars": 73851,
+      "forks": 6801,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -954,8 +943,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Browse what is available",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "terminal-coding-agent",
         "zhTitle": "终端 AI 编码 Agent",
         "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
@@ -1135,7 +1124,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
       "starsGained": 9400,
-      "totalStars": 18184,
+      "totalStars": 18186,
       "forks": 1818,
       "license": "Apache-2.0",
       "pushedAt": "12/15/2026 19:23:36",
