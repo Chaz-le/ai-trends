@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-16T11:40:27.2931714+00:00",
+  "generatedAt": "2026-12-16T12:18:59.2861615+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 19879,
-      "totalStars": 187740,
-      "forks": 12098,
+      "totalStars": 187796,
+      "forks": 12103,
       "license": "MIT",
-      "pushedAt": "12/16/2026 11:40:19",
+      "pushedAt": "12/16/2026 12:18:50",
       "tags": [
         "agent",
         "llm"
@@ -77,7 +77,7 @@
       "homepage": "https://hindsight.ai/oss",
       "language": "Python",
       "starsGained": 8856,
-      "totalStars": 73874,
+      "totalStars": 73882,
       "forks": 9154,
       "license": "MIT",
       "pushedAt": "12/16/2026 11:18:37",
@@ -116,7 +116,7 @@
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 7804,
-      "totalStars": 20864,
+      "totalStars": 20879,
       "forks": 1725,
       "license": "Apache-2.0",
       "pushedAt": "12/16/2026 04:39:50",
@@ -162,8 +162,8 @@
       "homepage": "https://ponytail.dev",
       "language": "JavaScript",
       "starsGained": 6805,
-      "totalStars": 214333,
-      "forks": 12731,
+      "totalStars": 214346,
+      "forks": 12733,
       "license": "MIT",
       "pushedAt": "12/14/2026 17:44:57",
       "tags": [
@@ -223,7 +223,7 @@
       "homepage": "https://contextmode.ai",
       "language": "JavaScript",
       "starsGained": 5826,
-      "totalStars": 41555,
+      "totalStars": 41573,
       "forks": 2762,
       "license": "NOASSERTION",
       "pushedAt": "12/16/2026 07:06:36",
@@ -277,10 +277,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 5745,
-      "totalStars": 17157,
-      "forks": 3042,
+      "totalStars": 17190,
+      "forks": 3047,
       "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 11:31:08",
+      "pushedAt": "12/16/2026 12:13:32",
       "tags": [
         "agent",
         "llm",
@@ -335,10 +335,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 5036,
-      "totalStars": 25200,
-      "forks": 2365,
+      "totalStars": 25204,
+      "forks": 2369,
       "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 11:37:56",
+      "pushedAt": "12/16/2026 12:18:51",
       "tags": [
         "agent",
         "llm",
@@ -396,8 +396,8 @@
       "homepage": "https://locallyuncensored.com",
       "language": "TypeScript",
       "starsGained": 3996,
-      "totalStars": 9514,
-      "forks": 1219,
+      "totalStars": 9516,
+      "forks": 1221,
       "license": "AGPL-3.0",
       "pushedAt": "12/15/2026 23:17:18",
       "tags": [
@@ -450,10 +450,10 @@
       "homepage": "https://hermesagent.com",
       "language": "Python",
       "starsGained": 3788,
-      "totalStars": 273366,
-      "forks": 62650,
+      "totalStars": 273375,
+      "forks": 62655,
       "license": "NOASSERTION",
-      "pushedAt": "12/16/2026 11:39:51",
+      "pushedAt": "12/16/2026 12:17:22",
       "tags": [
         "agent",
         "llm"
@@ -503,8 +503,8 @@
       "homepage": "https://www.worldmonitor.app",
       "language": "TypeScript",
       "starsGained": 3337,
-      "totalStars": 95126,
-      "forks": 14785,
+      "totalStars": 95131,
+      "forks": 14788,
       "license": "AGPL-3.0",
       "pushedAt": "12/16/2026 10:19:47",
       "tags": [
@@ -542,8 +542,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 3050,
-      "totalStars": 12876,
-      "forks": 1084,
+      "totalStars": 12880,
+      "forks": 1086,
       "license": "MIT",
       "pushedAt": "10/24/2026 02:19:43",
       "tags": [
@@ -579,10 +579,10 @@
       "homepage": "https://basaltllm.com",
       "language": "C++",
       "starsGained": 2937,
-      "totalStars": 7553,
+      "totalStars": 7557,
       "forks": 1244,
       "license": "MIT",
-      "pushedAt": "12/16/2026 11:30:32",
+      "pushedAt": "12/16/2026 12:14:14",
       "tags": [
         "ml"
       ],
@@ -638,10 +638,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 60391,
-      "totalStars": 187740,
-      "forks": 12098,
+      "totalStars": 187796,
+      "forks": 12103,
       "license": "MIT",
-      "pushedAt": "12/16/2026 11:40:19",
+      "pushedAt": "12/16/2026 12:18:50",
       "tags": [
         "agent",
         "llm"
@@ -685,10 +685,10 @@
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 41116,
-      "totalStars": 102378,
-      "forks": 17207,
+      "totalStars": 102403,
+      "forks": 17212,
       "license": "MIT",
-      "pushedAt": "12/16/2026 11:40:20",
+      "pushedAt": "12/16/2026 12:18:49",
       "tags": [
         "agent",
         "llm"
@@ -744,8 +744,8 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 39085,
-      "totalStars": 43454,
-      "forks": 15636,
+      "totalStars": 43489,
+      "forks": 15650,
       "license": "AGPL-3.0",
       "pushedAt": "12/16/2026 03:24:04",
       "tags": [
@@ -799,7 +799,7 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 33071,
-      "totalStars": 38844,
+      "totalStars": 38849,
       "forks": 3622,
       "license": "MIT",
       "pushedAt": "12/16/2026 04:28:22",
@@ -895,8 +895,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 17325,
-      "totalStars": 84929,
-      "forks": 7706,
+      "totalStars": 84940,
+      "forks": 7707,
       "license": "MIT",
       "pushedAt": "12/16/2026 06:26:29",
       "tags": [
@@ -933,7 +933,7 @@
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 15288,
-      "totalStars": 74033,
+      "totalStars": 74044,
       "forks": 6818,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
@@ -966,14 +966,16 @@
       "url": "https://github.com/anthropics/skills",
       "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
       "description": "Public repository for Agent Skills",
-      "topics": [],
+      "topics": [
+        "agent-skills"
+      ],
       "homepage": "",
       "language": "Python",
       "starsGained": 13920,
-      "totalStars": 0,
-      "forks": 0,
+      "totalStars": 208589,
+      "forks": 24428,
       "license": "",
-      "pushedAt": "",
+      "pushedAt": "12/04/2026 17:29:03",
       "tags": [
         "agent",
         "llm",
@@ -982,8 +984,8 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Skills",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -994,7 +996,8 @@
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Example usage 1"
         ]
       }
     },
@@ -1045,23 +1048,27 @@
       "url": "https://github.com/jingyaogong/minimind",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "homepage": "https://jingyaogong.github.io/minimind",
       "language": "Python",
       "starsGained": 12099,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 77176,
+      "forks": 10064,
+      "license": "Apache-2.0",
+      "pushedAt": "12/15/2026 04:12:02",
       "tags": [
         "llm",
+        "ml",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "📌 项目介绍",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -1070,7 +1077,8 @@
           "核心线索：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "可按 README 示例落地：cd scripts && streamlit run webdemo.py"
         ]
       }
     },
@@ -1124,7 +1132,7 @@
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
       "starsGained": 9279,
-      "totalStars": 18241,
+      "totalStars": 18244,
       "forks": 1822,
       "license": "Apache-2.0",
       "pushedAt": "12/15/2026 19:23:36",
