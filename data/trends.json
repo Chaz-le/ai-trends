@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-16T12:18:59.2861615+00:00",
+  "generatedAt": "2026-12-16T15:19:25.5364420+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 19879,
-      "totalStars": 187796,
-      "forks": 12103,
+      "totalStars": 188153,
+      "forks": 12136,
       "license": "MIT",
-      "pushedAt": "12/16/2026 12:18:50",
+      "pushedAt": "12/16/2026 15:19:01",
       "tags": [
         "agent",
         "llm"
@@ -77,10 +77,10 @@
       "homepage": "https://hindsight.ai/oss",
       "language": "Python",
       "starsGained": 8856,
-      "totalStars": 73882,
-      "forks": 9154,
+      "totalStars": 73928,
+      "forks": 9161,
       "license": "MIT",
-      "pushedAt": "12/16/2026 11:18:37",
+      "pushedAt": "12/16/2026 15:17:29",
       "tags": [
         "agent",
         "learning"
@@ -116,8 +116,8 @@
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 7804,
-      "totalStars": 20879,
-      "forks": 1725,
+      "totalStars": 20963,
+      "forks": 1732,
       "license": "Apache-2.0",
       "pushedAt": "12/16/2026 04:39:50",
       "tags": [
@@ -162,8 +162,8 @@
       "homepage": "https://ponytail.dev",
       "language": "JavaScript",
       "starsGained": 6805,
-      "totalStars": 214346,
-      "forks": 12733,
+      "totalStars": 214441,
+      "forks": 12739,
       "license": "MIT",
       "pushedAt": "12/14/2026 17:44:57",
       "tags": [
@@ -223,10 +223,10 @@
       "homepage": "https://contextmode.ai",
       "language": "JavaScript",
       "starsGained": 5826,
-      "totalStars": 41573,
-      "forks": 2762,
+      "totalStars": 41652,
+      "forks": 2766,
       "license": "NOASSERTION",
-      "pushedAt": "12/16/2026 07:06:36",
+      "pushedAt": "12/16/2026 13:05:44",
       "tags": [
         "agent",
         "llm",
@@ -277,10 +277,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 5745,
-      "totalStars": 17190,
-      "forks": 3047,
+      "totalStars": 17382,
+      "forks": 3075,
       "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 12:13:32",
+      "pushedAt": "12/16/2026 15:19:10",
       "tags": [
         "agent",
         "llm",
@@ -335,10 +335,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 5036,
-      "totalStars": 25204,
-      "forks": 2369,
+      "totalStars": 25227,
+      "forks": 2370,
       "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 12:18:51",
+      "pushedAt": "12/16/2026 15:11:29",
       "tags": [
         "agent",
         "llm",
@@ -396,8 +396,8 @@
       "homepage": "https://locallyuncensored.com",
       "language": "TypeScript",
       "starsGained": 3996,
-      "totalStars": 9516,
-      "forks": 1221,
+      "totalStars": 9547,
+      "forks": 1225,
       "license": "AGPL-3.0",
       "pushedAt": "12/15/2026 23:17:18",
       "tags": [
@@ -450,10 +450,10 @@
       "homepage": "https://hermesagent.com",
       "language": "Python",
       "starsGained": 3788,
-      "totalStars": 273375,
-      "forks": 62655,
+      "totalStars": 273431,
+      "forks": 62662,
       "license": "NOASSERTION",
-      "pushedAt": "12/16/2026 12:17:22",
+      "pushedAt": "12/16/2026 15:15:17",
       "tags": [
         "agent",
         "llm"
@@ -503,10 +503,10 @@
       "homepage": "https://www.worldmonitor.app",
       "language": "TypeScript",
       "starsGained": 3337,
-      "totalStars": 95131,
-      "forks": 14788,
+      "totalStars": 95149,
+      "forks": 14790,
       "license": "AGPL-3.0",
-      "pushedAt": "12/16/2026 10:19:47",
+      "pushedAt": "12/16/2026 15:16:30",
       "tags": [
         "agent",
         "llm"
@@ -542,8 +542,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 3050,
-      "totalStars": 12880,
-      "forks": 1086,
+      "totalStars": 12918,
+      "forks": 1088,
       "license": "MIT",
       "pushedAt": "10/24/2026 02:19:43",
       "tags": [
@@ -579,10 +579,10 @@
       "homepage": "https://basaltllm.com",
       "language": "C++",
       "starsGained": 2937,
-      "totalStars": 7557,
-      "forks": 1244,
+      "totalStars": 7608,
+      "forks": 1249,
       "license": "MIT",
-      "pushedAt": "12/16/2026 12:14:14",
+      "pushedAt": "12/16/2026 14:55:17",
       "tags": [
         "ml"
       ],
@@ -638,10 +638,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 60391,
-      "totalStars": 187796,
-      "forks": 12103,
+      "totalStars": 188153,
+      "forks": 12136,
       "license": "MIT",
-      "pushedAt": "12/16/2026 12:18:50",
+      "pushedAt": "12/16/2026 15:19:01",
       "tags": [
         "agent",
         "llm"
@@ -685,10 +685,10 @@
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 41116,
-      "totalStars": 102403,
-      "forks": 17212,
+      "totalStars": 102582,
+      "forks": 17239,
       "license": "MIT",
-      "pushedAt": "12/16/2026 12:18:49",
+      "pushedAt": "12/16/2026 15:19:52",
       "tags": [
         "agent",
         "llm"
@@ -744,10 +744,10 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 39085,
-      "totalStars": 43489,
-      "forks": 15650,
+      "totalStars": 43632,
+      "forks": 15713,
       "license": "AGPL-3.0",
-      "pushedAt": "12/16/2026 03:24:04",
+      "pushedAt": "12/16/2026 15:19:36",
       "tags": [
         "agent",
         "llm",
@@ -799,8 +799,8 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 33071,
-      "totalStars": 38849,
-      "forks": 3622,
+      "totalStars": 38889,
+      "forks": 3627,
       "license": "MIT",
       "pushedAt": "12/16/2026 04:28:22",
       "tags": [
@@ -835,31 +835,44 @@
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [],
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
       "homepage": "",
       "language": "Shell",
       "starsGained": 24466,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 339027,
+      "forks": 30243,
+      "license": "MIT",
+      "pushedAt": "12/15/2026 23:21:03",
       "tags": [
+        "agent",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
-        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "source": "readme",
+        "readmeTitle": "Superpowers",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
         "featurePoints": [
-          "核心线索：An agentic skills framework & software development methodology that works."
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "适用线索：writing-plans - Activates with approved design. Breaks work into bite-sized tasks. Every task has exact file paths and verification steps."
         ]
       }
     },
@@ -895,8 +908,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 17325,
-      "totalStars": 84940,
-      "forks": 7707,
+      "totalStars": 84984,
+      "forks": 7713,
       "license": "MIT",
       "pushedAt": "12/16/2026 06:26:29",
       "tags": [
@@ -933,8 +946,8 @@
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 15288,
-      "totalStars": 74044,
-      "forks": 6818,
+      "totalStars": 74080,
+      "forks": 6821,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -972,8 +985,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 13920,
-      "totalStars": 208589,
-      "forks": 24428,
+      "totalStars": 208632,
+      "forks": 24429,
       "license": "",
       "pushedAt": "12/04/2026 17:29:03",
       "tags": [
@@ -1055,10 +1068,10 @@
       "homepage": "https://jingyaogong.github.io/minimind",
       "language": "Python",
       "starsGained": 12099,
-      "totalStars": 77176,
-      "forks": 10064,
+      "totalStars": 77192,
+      "forks": 10067,
       "license": "Apache-2.0",
-      "pushedAt": "12/15/2026 04:12:02",
+      "pushedAt": "12/16/2026 13:17:19",
       "tags": [
         "llm",
         "ml",
@@ -1132,8 +1145,8 @@
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "language": "TypeScript",
       "starsGained": 9279,
-      "totalStars": 18244,
-      "forks": 1822,
+      "totalStars": 18254,
+      "forks": 1823,
       "license": "Apache-2.0",
       "pushedAt": "12/15/2026 19:23:36",
       "tags": [
