@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-16T15:19:25.5364420+00:00",
+  "generatedAt": "2026-12-17T05:39:12.6667170+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -33,11 +33,11 @@
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 19879,
-      "totalStars": 188153,
-      "forks": 12136,
+      "starsGained": 19863,
+      "totalStars": 189651,
+      "forks": 12231,
       "license": "MIT",
-      "pushedAt": "12/16/2026 15:19:01",
+      "pushedAt": "12/17/2026 05:37:45",
       "tags": [
         "agent",
         "llm"
@@ -76,11 +76,11 @@
       ],
       "homepage": "https://hindsight.ai/oss",
       "language": "Python",
-      "starsGained": 8856,
-      "totalStars": 73928,
-      "forks": 9161,
+      "starsGained": 7890,
+      "totalStars": 74131,
+      "forks": 9171,
       "license": "MIT",
-      "pushedAt": "12/16/2026 15:17:29",
+      "pushedAt": "12/16/2026 18:01:54",
       "tags": [
         "agent",
         "learning"
@@ -106,22 +106,37 @@
       }
     },
     {
-      "owner": "magnitudedev",
-      "repo": "magnitude",
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "topics": [],
-      "homepage": "https://magnitude.dev",
-      "language": "Rust",
-      "starsGained": 7804,
-      "totalStars": 20963,
-      "forks": 1732,
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "homepage": "https://decepticon.red",
+      "language": "Python",
+      "starsGained": 7756,
+      "totalStars": 18221,
+      "forks": 3130,
       "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 04:39:50",
+      "pushedAt": "12/17/2026 05:29:33",
       "tags": [
-        "ml"
+        "agent",
+        "llm",
+        "generation"
       ],
       "zhSummary": "",
       "summarySource": "pending",
@@ -130,10 +145,10 @@
         "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "zhIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "projectIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
         "featurePoints": [
-          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+          "核心线索：Autonomous Hacking Agent for Red Team"
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
@@ -161,9 +176,9 @@
       ],
       "homepage": "https://ponytail.dev",
       "language": "JavaScript",
-      "starsGained": 6805,
-      "totalStars": 214441,
-      "forks": 12739,
+      "starsGained": 7014,
+      "totalStars": 214875,
+      "forks": 12581,
       "license": "MIT",
       "pushedAt": "12/14/2026 17:44:57",
       "tags": [
@@ -188,6 +203,41 @@
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+        ]
+      }
+    },
+    {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "topics": [],
+      "homepage": "https://magnitude.dev",
+      "language": "Rust",
+      "starsGained": 6972,
+      "totalStars": 21337,
+      "forks": 1747,
+      "license": "Apache-2.0",
+      "pushedAt": "12/17/2026 04:33:55",
+      "tags": [
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "featurePoints": [
+          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -222,11 +272,11 @@
       ],
       "homepage": "https://contextmode.ai",
       "language": "JavaScript",
-      "starsGained": 5826,
-      "totalStars": 41652,
-      "forks": 2766,
+      "starsGained": 6499,
+      "totalStars": 41848,
+      "forks": 2760,
       "license": "NOASSERTION",
-      "pushedAt": "12/16/2026 13:05:44",
+      "pushedAt": "12/17/2026 03:23:46",
       "tags": [
         "agent",
         "llm",
@@ -250,56 +300,6 @@
         "scenarioPoints": [
           "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
           "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
-        ]
-      }
-    },
-    {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "homepage": "https://decepticon.red",
-      "language": "Python",
-      "starsGained": 5745,
-      "totalStars": 17382,
-      "forks": 3075,
-      "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 15:19:10",
-      "tags": [
-        "agent",
-        "llm",
-        "generation"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
-        "projectIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
-        "featurePoints": [
-          "核心线索：Autonomous Hacking Agent for Red Team"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -334,11 +334,11 @@
       ],
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
-      "starsGained": 5036,
-      "totalStars": 25227,
-      "forks": 2370,
+      "starsGained": 5035,
+      "totalStars": 25378,
+      "forks": 2350,
       "license": "Apache-2.0",
-      "pushedAt": "12/16/2026 15:11:29",
+      "pushedAt": "12/17/2026 04:37:09",
       "tags": [
         "agent",
         "llm",
@@ -361,6 +361,59 @@
         "scenarioPoints": [
           "适合企业知识库、资料检索、文档问答和 RAG 原型验证。",
           "适用线索：Getting started takes three steps: pick a chat app, choose an AI, and send a test message."
+        ]
+      }
+    },
+    {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
+      "description": "The agent that grows with you",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "homepage": "https://hermesagent.com",
+      "language": "Python",
+      "starsGained": 4237,
+      "totalStars": 273632,
+      "forks": 62447,
+      "license": "NOASSERTION",
+      "pushedAt": "12/17/2026 05:36:29",
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Hermes Agent ☤",
+        "category": "academic-research",
+        "zhTitle": "学术研究写作技能集",
+        "zhIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
+        "projectIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
+        "featurePoints": [
+          "覆盖研究资料整理、论文写作、审稿式检查和修改迭代。",
+          "把开放式研究任务拆成可重复执行的技能流程。",
+          "强调研究输出质量和可审阅流程，而不是通用聊天问答。"
+        ],
+        "scenarioPoints": [
+          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
+          "适用线索：📖 Full documentation →"
         ]
       }
     },
@@ -395,9 +448,9 @@
       ],
       "homepage": "https://locallyuncensored.com",
       "language": "TypeScript",
-      "starsGained": 3996,
-      "totalStars": 9547,
-      "forks": 1225,
+      "starsGained": 3813,
+      "totalStars": 9677,
+      "forks": 1239,
       "license": "AGPL-3.0",
       "pushedAt": "12/15/2026 23:17:18",
       "tags": [
@@ -426,59 +479,6 @@
       }
     },
     {
-      "owner": "NousResearch",
-      "repo": "hermes-agent",
-      "fullName": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
-      "description": "The agent that grows with you",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "homepage": "https://hermesagent.com",
-      "language": "Python",
-      "starsGained": 3788,
-      "totalStars": 273431,
-      "forks": 62662,
-      "license": "NOASSERTION",
-      "pushedAt": "12/16/2026 15:15:17",
-      "tags": [
-        "agent",
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Hermes Agent ☤",
-        "category": "academic-research",
-        "zhTitle": "学术研究写作技能集",
-        "zhIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
-        "projectIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
-        "featurePoints": [
-          "覆盖研究资料整理、论文写作、审稿式检查和修改迭代。",
-          "把开放式研究任务拆成可重复执行的技能流程。",
-          "强调研究输出质量和可审阅流程，而不是通用聊天问答。"
-        ],
-        "scenarioPoints": [
-          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
-          "适用线索：📖 Full documentation →"
-        ]
-      }
-    },
-    {
       "owner": "koala73",
       "repo": "worldmonitor",
       "fullName": "koala73/worldmonitor",
@@ -502,11 +502,11 @@
       ],
       "homepage": "https://www.worldmonitor.app",
       "language": "TypeScript",
-      "starsGained": 3337,
-      "totalStars": 95149,
-      "forks": 14790,
+      "starsGained": 3507,
+      "totalStars": 95267,
+      "forks": 14603,
       "license": "AGPL-3.0",
-      "pushedAt": "12/16/2026 15:16:30",
+      "pushedAt": "12/17/2026 05:32:53",
       "tags": [
         "agent",
         "llm"
@@ -532,6 +532,42 @@
       }
     },
     {
+      "owner": "jesdga95",
+      "repo": "basalt",
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "topics": [],
+      "homepage": "https://basaltllm.com",
+      "language": "C++",
+      "starsGained": 2714,
+      "totalStars": 7784,
+      "forks": 1250,
+      "license": "MIT",
+      "pushedAt": "12/17/2026 05:17:42",
+      "tags": [
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "featurePoints": [
+          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "适用线索：The preset builds with Ninja on Linux and with Visual Studio on Windows, so no Developer prompt is needed. A build of"
+        ]
+      }
+    },
+    {
       "owner": "RinDig",
       "repo": "icm-architect",
       "fullName": "RinDig/icm-architect",
@@ -541,9 +577,9 @@
       "topics": [],
       "homepage": "",
       "language": "Python",
-      "starsGained": 3050,
-      "totalStars": 12918,
-      "forks": 1088,
+      "starsGained": 2534,
+      "totalStars": 13078,
+      "forks": 1060,
       "license": "MIT",
       "pushedAt": "10/24/2026 02:19:43",
       "tags": [
@@ -565,42 +601,6 @@
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
-        ]
-      }
-    },
-    {
-      "owner": "jesdga95",
-      "repo": "basalt",
-      "fullName": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "topics": [],
-      "homepage": "https://basaltllm.com",
-      "language": "C++",
-      "starsGained": 2937,
-      "totalStars": 7608,
-      "forks": 1249,
-      "license": "MIT",
-      "pushedAt": "12/16/2026 14:55:17",
-      "tags": [
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "featurePoints": [
-          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：The preset builds with Ninja on Linux and with Visual Studio on Windows, so no Developer prompt is needed. A build of"
         ]
       }
     }
@@ -637,11 +637,11 @@
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 60391,
-      "totalStars": 188153,
-      "forks": 12136,
+      "starsGained": 62548,
+      "totalStars": 189651,
+      "forks": 12231,
       "license": "MIT",
-      "pushedAt": "12/16/2026 15:19:01",
+      "pushedAt": "12/17/2026 05:37:45",
       "tags": [
         "agent",
         "llm"
@@ -684,11 +684,11 @@
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 41116,
-      "totalStars": 102582,
-      "forks": 17239,
+      "starsGained": 41063,
+      "totalStars": 103160,
+      "forks": 17323,
       "license": "MIT",
-      "pushedAt": "12/16/2026 15:19:52",
+      "pushedAt": "12/17/2026 05:36:40",
       "tags": [
         "agent",
         "llm"
@@ -743,11 +743,11 @@
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 39085,
-      "totalStars": 43632,
-      "forks": 15713,
+      "starsGained": 39545,
+      "totalStars": 44272,
+      "forks": 15889,
       "license": "AGPL-3.0",
-      "pushedAt": "12/16/2026 15:19:36",
+      "pushedAt": "12/17/2026 04:30:35",
       "tags": [
         "agent",
         "llm",
@@ -798,11 +798,11 @@
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 33071,
-      "totalStars": 38889,
-      "forks": 3627,
+      "starsGained": 32234,
+      "totalStars": 39042,
+      "forks": 3621,
       "license": "MIT",
-      "pushedAt": "12/16/2026 04:28:22",
+      "pushedAt": "12/17/2026 04:29:10",
       "tags": [
         "agent",
         "llm",
@@ -835,44 +835,31 @@
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 24466,
-      "totalStars": 339027,
-      "forks": 30243,
-      "license": "MIT",
-      "pushedAt": "12/15/2026 23:21:03",
+      "starsGained": 24808,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Superpowers",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "核心线索：An agentic skills framework & software development methodology that works."
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：writing-plans - Activates with approved design. Breaks work into bite-sized tasks. Every task has exact file paths and verification steps."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -907,9 +894,9 @@
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 17325,
-      "totalStars": 84984,
-      "forks": 7713,
+      "starsGained": 17534,
+      "totalStars": 85160,
+      "forks": 7702,
       "license": "MIT",
       "pushedAt": "12/16/2026 06:26:29",
       "tags": [
@@ -945,9 +932,9 @@
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 15288,
-      "totalStars": 74080,
-      "forks": 6821,
+      "starsGained": 15566,
+      "totalStars": 74208,
+      "forks": 6812,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -973,32 +960,31 @@
       }
     },
     {
-      "owner": "anthropics",
-      "repo": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "topics": [],
       "homepage": "",
-      "language": "Python",
-      "starsGained": 13920,
-      "totalStars": 208632,
-      "forks": 24429,
+      "language": "",
+      "starsGained": 14076,
+      "totalStars": 0,
+      "forks": 0,
       "license": "",
-      "pushedAt": "12/04/2026 17:29:03",
+      "pushedAt": "",
       "tags": [
         "agent",
-        "llm",
+        "coding",
+        "generation",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Skills",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -1009,30 +995,28 @@
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Example usage 1"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
     {
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "fullName": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "owner": "anthropics",
+      "repo": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
+      "description": "Public repository for Agent Skills",
       "topics": [],
       "homepage": "",
-      "language": "",
-      "starsGained": 13667,
+      "language": "Python",
+      "starsGained": 13539,
       "totalStars": 0,
       "forks": 0,
       "license": "",
       "pushedAt": "",
       "tags": [
         "agent",
-        "coding",
-        "generation",
+        "llm",
         "learning"
       ],
       "zhSummary": "",
@@ -1067,9 +1051,9 @@
       ],
       "homepage": "https://jingyaogong.github.io/minimind",
       "language": "Python",
-      "starsGained": 12099,
-      "totalStars": 77192,
-      "forks": 10067,
+      "starsGained": 12011,
+      "totalStars": 77247,
+      "forks": 10052,
       "license": "Apache-2.0",
       "pushedAt": "12/16/2026 13:17:19",
       "tags": [
@@ -1080,8 +1064,8 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "📌 项目介绍",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -1090,8 +1074,7 @@
           "核心线索：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：cd scripts && streamlit run webdemo.py"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1105,7 +1088,7 @@
       "topics": [],
       "homepage": "",
       "language": "Python",
-      "starsGained": 11193,
+      "starsGained": 11066,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -1135,43 +1118,37 @@
       }
     },
     {
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "fullName": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "owner": "cursor",
+      "repo": "plugins",
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+      "description": "Cursor plugin specification and official plugins",
       "topics": [],
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "homepage": "",
       "language": "TypeScript",
-      "starsGained": 9279,
-      "totalStars": 18254,
-      "forks": 1823,
-      "license": "Apache-2.0",
-      "pushedAt": "12/15/2026 19:23:36",
+      "starsGained": 9125,
+      "totalStars": 25734,
+      "forks": 2947,
+      "license": "",
+      "pushedAt": "12/16/2026 23:48:39",
       "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
+        "agent"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "Stitch Design Skills",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "readmeTitle": "Cursor plugins",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
+        "projectIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "核心线索：Cursor plugin specification and official plugins"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：Paste this prompt into your coding agent (Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, etc.):"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     }

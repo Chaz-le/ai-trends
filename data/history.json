@@ -1,76 +1,6 @@
 {
-  "generatedAt": "2026-12-16T15:19:59.610Z",
+  "generatedAt": "2026-12-17T05:39:32.379Z",
   "snapshots": [
-    {
-      "date": "2026-10-18",
-      "generatedAt": "2026-10-18T08:48:57.3191304+00:00",
-      "repos": {
-        "morluto/rea": {
-          "stars": 312940,
-          "periodGain": 239923
-        },
-        "storytold/artcraft": {
-          "stars": 32094,
-          "periodGain": 18479
-        },
-        "mattpocock/skills": {
-          "stars": 295467,
-          "periodGain": 11272
-        },
-        "cathrynlavery/diagram-design": {
-          "stars": 57259,
-          "periodGain": 8382
-        },
-        "heygen-com/hyperframes": {
-          "stars": 66188,
-          "periodGain": 15041
-        },
-        "mksglu/context-mode": {
-          "stars": 30576,
-          "periodGain": 4438
-        },
-        "anthropics/claude-plugins-official": {
-          "stars": 42130,
-          "periodGain": 3581
-        },
-        "debpalash/VoiceStudio": {
-          "stars": 73966,
-          "periodGain": 40333
-        },
-        "vectorize-io/hindsight": {
-          "stars": 50978,
-          "periodGain": 27228
-        },
-        "affaan-m/ECC": {
-          "stars": 282820,
-          "periodGain": 23023
-        },
-        "paperclipai/paperclip": {
-          "stars": 103801,
-          "periodGain": 22891
-        },
-        "cloudflare/security-audit-skill": {
-          "stars": 30840,
-          "periodGain": 22054
-        },
-        "rohitg00/ai-engineering-from-scratch": {
-          "stars": 70789,
-          "periodGain": 16014
-        },
-        "tashfeenahmed/freellmapi": {
-          "stars": 36773,
-          "periodGain": 9863
-        },
-        "NVIDIA/OpenShell": {
-          "stars": 16576,
-          "periodGain": 7956
-        },
-        "trycua/cua": {
-          "stars": 30064,
-          "periodGain": 7435
-        }
-      }
-    },
     {
       "date": "2026-10-19",
       "generatedAt": "2026-10-19T09:49:47.0212779+00:00",
@@ -5230,6 +5160,88 @@
         "google-labs-code/stitch-skills": {
           "stars": 18254,
           "periodGain": 9279
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T05:39:12.6667170+00:00",
+      "repos": {
+        "stablyai/orca": {
+          "stars": 189651,
+          "periodGain": 62548
+        },
+        "hindsightai/hindsight": {
+          "stars": 74131,
+          "periodGain": 7890
+        },
+        "BitterSecurity/Decepticon": {
+          "stars": 18221,
+          "periodGain": 7756
+        },
+        "DietrichGebert/ponytail": {
+          "stars": 214875,
+          "periodGain": 7014
+        },
+        "magnitudedev/magnitude": {
+          "stars": 21337,
+          "periodGain": 6972
+        },
+        "mksglu/context-mode": {
+          "stars": 41848,
+          "periodGain": 6499
+        },
+        "langbot-app/LangBot": {
+          "stars": 25378,
+          "periodGain": 5035
+        },
+        "NousResearch/hermes-agent": {
+          "stars": 273632,
+          "periodGain": 4237
+        },
+        "PurpleDoubleD/locally-uncensored": {
+          "stars": 9677,
+          "periodGain": 3813
+        },
+        "koala73/worldmonitor": {
+          "stars": 95267,
+          "periodGain": 3507
+        },
+        "jesdga95/basalt": {
+          "stars": 7784,
+          "periodGain": 2714
+        },
+        "RinDig/icm-architect": {
+          "stars": 13078,
+          "periodGain": 2534
+        },
+        "pingdotgg/t3code": {
+          "stars": 103160,
+          "periodGain": 41063
+        },
+        "BaaRai/ARTEX": {
+          "stars": 44272,
+          "periodGain": 39545
+        },
+        "elementalsouls/Claude-BugHunter": {
+          "stars": 39042,
+          "periodGain": 32234
+        },
+        "mvanhorn/last30days-skill": {
+          "stars": 85160,
+          "periodGain": 17534
+        },
+        "HKUDS/CLI-Anything": {
+          "stars": 74208,
+          "periodGain": 15566
+        },
+        "jingyaogong/minimind": {
+          "stars": 77247,
+          "periodGain": 12011
+        },
+        "cursor/plugins": {
+          "stars": 25734,
+          "periodGain": 9125
         }
       }
     }
