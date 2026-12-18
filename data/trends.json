@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-18T05:04:14.8938630+00:00",
+  "generatedAt": "2026-12-18T06:29:44.9710263+00:00",
   "weekly": [
     {
       "owner": "BitterSecurity",
@@ -26,8 +26,8 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 8324,
-      "totalStars": 19361,
-      "forks": 3261,
+      "totalStars": 19418,
+      "forks": 3273,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 03:17:55",
       "tags": [
@@ -74,8 +74,8 @@
       "homepage": "https://ponytail.dev",
       "language": "JavaScript",
       "starsGained": 7133,
-      "totalStars": 215546,
-      "forks": 12638,
+      "totalStars": 215580,
+      "forks": 12644,
       "license": "MIT",
       "pushedAt": "12/14/2026 17:44:57",
       "tags": [
@@ -135,8 +135,8 @@
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 6461,
-      "totalStars": 42208,
-      "forks": 2782,
+      "totalStars": 42228,
+      "forks": 2783,
       "license": "NOASSERTION",
       "pushedAt": "12/18/2026 03:25:08",
       "tags": [
@@ -181,8 +181,8 @@
       "homepage": "https://hindsight.ai/oss",
       "language": "Python",
       "starsGained": 6103,
-      "totalStars": 74594,
-      "forks": 9226,
+      "totalStars": 74612,
+      "forks": 9225,
       "license": "MIT",
       "pushedAt": "12/17/2026 23:14:30",
       "tags": [
@@ -220,10 +220,10 @@
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 5835,
-      "totalStars": 21865,
-      "forks": 1799,
+      "totalStars": 21900,
+      "forks": 1801,
       "license": "Apache-2.0",
-      "pushedAt": "12/18/2026 04:42:30",
+      "pushedAt": "12/18/2026 05:33:26",
       "tags": [
         "ml"
       ],
@@ -276,7 +276,7 @@
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 4378,
-      "totalStars": 25637,
+      "totalStars": 25660,
       "forks": 2383,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 04:27:48",
@@ -330,10 +330,10 @@
       "homepage": "https://hermesagent.com",
       "language": "Python",
       "starsGained": 4257,
-      "totalStars": 273993,
-      "forks": 62567,
+      "totalStars": 274012,
+      "forks": 62568,
       "license": "NOASSERTION",
-      "pushedAt": "12/18/2026 04:16:37",
+      "pushedAt": "12/18/2026 06:28:06",
       "tags": [
         "agent",
         "llm"
@@ -383,10 +383,10 @@
       "homepage": "https://www.worldmonitor.app",
       "language": "TypeScript",
       "starsGained": 3418,
-      "totalStars": 95462,
+      "totalStars": 95472,
       "forks": 14625,
       "license": "AGPL-3.0",
-      "pushedAt": "12/17/2026 19:16:06",
+      "pushedAt": "12/18/2026 05:54:59",
       "tags": [
         "agent",
         "llm"
@@ -422,10 +422,10 @@
       "homepage": "https://basaltllm.com",
       "language": "C++",
       "starsGained": 2461,
-      "totalStars": 8082,
-      "forks": 1295,
+      "totalStars": 8097,
+      "forks": 1301,
       "license": "MIT",
-      "pushedAt": "12/18/2026 04:39:18",
+      "pushedAt": "12/18/2026 05:45:58",
       "tags": [
         "ml"
       ],
@@ -479,10 +479,10 @@
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
       "starsGained": 2256,
-      "totalStars": 72740,
-      "forks": 7109,
+      "totalStars": 72802,
+      "forks": 7114,
       "license": "MIT",
-      "pushedAt": "12/18/2026 04:44:39",
+      "pushedAt": "12/18/2026 06:04:55",
       "tags": [
         "agent",
         "llm",
@@ -520,8 +520,8 @@
       "homepage": "",
       "language": "JavaScript",
       "starsGained": 2209,
-      "totalStars": 11463,
-      "forks": 1349,
+      "totalStars": 11539,
+      "forks": 1356,
       "license": "",
       "pushedAt": "12/18/2026 00:03:26",
       "tags": [
@@ -565,7 +565,7 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 952,
-      "totalStars": 24146,
+      "totalStars": 24158,
       "forks": 2505,
       "license": "MIT",
       "pushedAt": "12/09/2026 21:52:01",
@@ -627,10 +627,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 64558,
-      "totalStars": 192533,
-      "forks": 12440,
+      "totalStars": 192749,
+      "forks": 12458,
       "license": "MIT",
-      "pushedAt": "12/18/2026 05:03:18",
+      "pushedAt": "12/18/2026 06:28:05",
       "tags": [
         "agent",
         "llm"
@@ -674,10 +674,10 @@
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 40810,
-      "totalStars": 104161,
-      "forks": 17467,
+      "totalStars": 104207,
+      "forks": 17476,
       "license": "MIT",
-      "pushedAt": "12/18/2026 04:59:50",
+      "pushedAt": "12/18/2026 06:29:01",
       "tags": [
         "agent",
         "llm"
@@ -733,8 +733,8 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 39703,
-      "totalStars": 45306,
-      "forks": 16287,
+      "totalStars": 45374,
+      "forks": 16316,
       "license": "AGPL-3.0",
       "pushedAt": "12/17/2026 22:08:39",
       "tags": [
@@ -788,8 +788,8 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 31430,
-      "totalStars": 39274,
-      "forks": 3629,
+      "totalStars": 39289,
+      "forks": 3630,
       "license": "MIT",
       "pushedAt": "12/18/2026 04:28:32",
       "tags": [
@@ -837,8 +837,8 @@
       "homepage": "",
       "language": "Shell",
       "starsGained": 23443,
-      "totalStars": 339910,
-      "forks": 30263,
+      "totalStars": 339955,
+      "forks": 30268,
       "license": "MIT",
       "pushedAt": "12/18/2026 01:26:20",
       "tags": [
@@ -897,10 +897,10 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 17109,
-      "totalStars": 85435,
-      "forks": 7731,
+      "totalStars": 85458,
+      "forks": 7733,
       "license": "MIT",
-      "pushedAt": "12/18/2026 05:03:10",
+      "pushedAt": "12/18/2026 06:26:23",
       "tags": [
         "agent",
         "learning"
@@ -935,8 +935,8 @@
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 15649,
-      "totalStars": 74459,
-      "forks": 6831,
+      "totalStars": 74472,
+      "forks": 6832,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -982,8 +982,8 @@
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 14427,
-      "totalStars": 142121,
-      "forks": 15355,
+      "totalStars": 142156,
+      "forks": 15359,
       "license": "MIT",
       "pushedAt": "12/11/2026 11:18:58",
       "tags": [
@@ -1025,8 +1025,8 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 13113,
-      "totalStars": 209148,
-      "forks": 24479,
+      "totalStars": 209169,
+      "forks": 24485,
       "license": "",
       "pushedAt": "12/17/2026 21:38:31",
       "tags": [
@@ -1068,8 +1068,8 @@
       "homepage": "https://jingyaogong.github.io/minimind",
       "language": "Python",
       "starsGained": 11949,
-      "totalStars": 77363,
-      "forks": 10065,
+      "totalStars": 77368,
+      "forks": 10066,
       "license": "Apache-2.0",
       "pushedAt": "12/17/2026 13:10:40",
       "tags": [
@@ -1127,8 +1127,8 @@
       "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
       "starsGained": 9967,
-      "totalStars": 17524,
-      "forks": 1334,
+      "totalStars": 17542,
+      "forks": 1335,
       "license": "MIT",
       "pushedAt": "12/18/2026 01:57:31",
       "tags": [
@@ -1169,10 +1169,10 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 9261,
-      "totalStars": 26023,
+      "totalStars": 26052,
       "forks": 2962,
       "license": "",
-      "pushedAt": "12/18/2026 03:25:58",
+      "pushedAt": "12/18/2026 06:29:15",
       "tags": [
         "agent"
       ],
