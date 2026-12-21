@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-21T05:18:25.4560327+00:00",
+  "generatedAt": "2026-12-21T07:11:31.4124307+00:00",
   "weekly": [
     {
       "owner": "stablyai",
@@ -34,10 +34,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 19558,
-      "totalStars": 199764,
-      "forks": 12944,
+      "totalStars": 200121,
+      "forks": 12967,
       "license": "MIT",
-      "pushedAt": "12/21/2026 05:17:40",
+      "pushedAt": "12/21/2026 07:11:23",
       "tags": [
         "agent",
         "llm"
@@ -86,10 +86,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 9491,
-      "totalStars": 21230,
-      "forks": 3574,
+      "totalStars": 21283,
+      "forks": 3582,
       "license": "Apache-2.0",
-      "pushedAt": "12/21/2026 05:00:30",
+      "pushedAt": "12/21/2026 07:10:08",
       "tags": [
         "agent",
         "llm",
@@ -123,8 +123,8 @@
       "homepage": "https://aihero.dev/skills",
       "language": "Shell",
       "starsGained": 7773,
-      "totalStars": 353995,
-      "forks": 30004,
+      "totalStars": 354062,
+      "forks": 30009,
       "license": "MIT",
       "pushedAt": "12/19/2026 13:36:11",
       "tags": [
@@ -182,8 +182,8 @@
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 4725,
-      "totalStars": 43348,
-      "forks": 2855,
+      "totalStars": 43406,
+      "forks": 2862,
       "license": "NOASSERTION",
       "pushedAt": "12/21/2026 04:55:54",
       "tags": [
@@ -223,10 +223,10 @@
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 4510,
-      "totalStars": 23480,
-      "forks": 1977,
+      "totalStars": 23519,
+      "forks": 1980,
       "license": "Apache-2.0",
-      "pushedAt": "12/21/2026 04:52:57",
+      "pushedAt": "12/21/2026 06:55:53",
       "tags": [
         "ml"
       ],
@@ -279,10 +279,10 @@
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
       "starsGained": 4495,
-      "totalStars": 74517,
-      "forks": 7218,
+      "totalStars": 74560,
+      "forks": 7220,
       "license": "MIT",
-      "pushedAt": "12/21/2026 05:03:35",
+      "pushedAt": "12/21/2026 06:33:45",
       "tags": [
         "agent",
         "llm",
@@ -327,8 +327,8 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 4287,
-      "totalStars": 7294,
-      "forks": 478,
+      "totalStars": 7477,
+      "forks": 487,
       "license": "MIT",
       "pushedAt": "12/19/2026 21:40:49",
       "tags": [
@@ -367,8 +367,8 @@
       "homepage": "",
       "language": "JavaScript",
       "starsGained": 3746,
-      "totalStars": 12485,
-      "forks": 1462,
+      "totalStars": 12511,
+      "forks": 1463,
       "license": "",
       "pushedAt": "12/18/2026 00:03:26",
       "tags": [
@@ -416,10 +416,10 @@
       "homepage": "https://hermesagent.com",
       "language": "Python",
       "starsGained": 3706,
-      "totalStars": 274949,
-      "forks": 62855,
+      "totalStars": 274982,
+      "forks": 62870,
       "license": "NOASSERTION",
-      "pushedAt": "12/21/2026 05:17:11",
+      "pushedAt": "12/21/2026 07:11:30",
       "tags": [
         "agent",
         "llm"
@@ -459,8 +459,8 @@
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
       "starsGained": 2090,
-      "totalStars": 7487,
-      "forks": 742,
+      "totalStars": 7503,
+      "forks": 743,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -518,10 +518,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 1952,
-      "totalStars": 26395,
-      "forks": 2471,
+      "totalStars": 26433,
+      "forks": 2472,
       "license": "Apache-2.0",
-      "pushedAt": "12/20/2026 18:59:05",
+      "pushedAt": "12/21/2026 07:10:35",
       "tags": [
         "agent",
         "llm",
@@ -577,8 +577,8 @@
       "homepage": "https://libredesk.io",
       "language": "Go",
       "starsGained": 1662,
-      "totalStars": 5633,
-      "forks": 521,
+      "totalStars": 5645,
+      "forks": 522,
       "license": "AGPL-3.0",
       "pushedAt": "12/20/2026 10:04:24",
       "tags": [
@@ -636,10 +636,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 68391,
-      "totalStars": 199764,
-      "forks": 12944,
+      "totalStars": 200121,
+      "forks": 12967,
       "license": "MIT",
-      "pushedAt": "12/21/2026 05:17:40",
+      "pushedAt": "12/21/2026 07:11:23",
       "tags": [
         "agent",
         "llm"
@@ -683,10 +683,10 @@
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 40056,
-      "totalStars": 106824,
-      "forks": 17834,
+      "totalStars": 106916,
+      "forks": 17844,
       "license": "MIT",
-      "pushedAt": "12/21/2026 05:18:20",
+      "pushedAt": "12/21/2026 07:10:48",
       "tags": [
         "agent",
         "llm"
@@ -742,10 +742,10 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 34850,
-      "totalStars": 47916,
-      "forks": 17283,
+      "totalStars": 48004,
+      "forks": 17320,
       "license": "AGPL-3.0",
-      "pushedAt": "12/21/2026 01:19:10",
+      "pushedAt": "12/21/2026 07:07:41",
       "tags": [
         "agent",
         "llm",
@@ -797,8 +797,8 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 26947,
-      "totalStars": 39995,
-      "forks": 3670,
+      "totalStars": 40018,
+      "forks": 3671,
       "license": "MIT",
       "pushedAt": "12/21/2026 04:29:51",
       "tags": [
@@ -833,31 +833,44 @@
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
       "description": "An agentic skills framework & software development methodology that works.",
-      "topics": [],
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
       "homepage": "",
       "language": "Shell",
       "starsGained": 21489,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 341453,
+      "forks": 30376,
+      "license": "MIT",
+      "pushedAt": "12/18/2026 17:52:18",
       "tags": [
+        "agent",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
-        "projectIntro": "该项目的 GitHub 简介是：An agentic skills framework & software development methodology that works.",
+        "source": "readme",
+        "readmeTitle": "Superpowers",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
         "featurePoints": [
-          "核心线索：An agentic skills framework & software development methodology that works."
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "适用线索：writing-plans - Activates with approved design. Breaks work into bite-sized tasks. Every task has exact file paths and verification steps."
         ]
       }
     },
@@ -893,10 +906,10 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 15273,
-      "totalStars": 86240,
-      "forks": 7825,
+      "totalStars": 86272,
+      "forks": 7827,
       "license": "MIT",
-      "pushedAt": "12/20/2026 18:42:02",
+      "pushedAt": "12/21/2026 06:34:52",
       "tags": [
         "agent",
         "llm",
@@ -928,14 +941,24 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 15222,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 143437,
+      "forks": 15443,
+      "license": "MIT",
+      "pushedAt": "12/11/2026 11:18:58",
       "tags": [
         "agent",
         "coding",
@@ -945,8 +968,8 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Awesome DESIGN.md",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -957,7 +980,8 @@
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：Copy a site's DESIGN.md into your project root"
         ]
       }
     },
@@ -972,8 +996,8 @@
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 14224,
-      "totalStars": 75038,
-      "forks": 6884,
+      "totalStars": 75050,
+      "forks": 6885,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -1005,14 +1029,16 @@
       "url": "https://github.com/anthropics/skills",
       "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
       "description": "Public repository for Agent Skills",
-      "topics": [],
+      "topics": [
+        "agent-skills"
+      ],
       "homepage": "",
       "language": "Python",
       "starsGained": 12753,
-      "totalStars": 0,
-      "forks": 0,
+      "totalStars": 210336,
+      "forks": 24617,
       "license": "",
-      "pushedAt": "",
+      "pushedAt": "12/17/2026 21:38:31",
       "tags": [
         "agent",
         "llm",
@@ -1021,8 +1047,8 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Skills",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -1033,7 +1059,8 @@
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Example usage 1"
         ]
       }
     },
@@ -1044,35 +1071,59 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "loudness-normalization",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "subtitles",
+        "transcoding",
+        "video",
+        "video-editing",
+        "whisper"
+      ],
+      "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
       "language": "Python",
       "starsGained": 9511,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 18209,
+      "forks": 1384,
+      "license": "MIT",
+      "pushedAt": "12/19/2026 14:31:18",
       "tags": [
         "agent",
         "llm",
-        "coding"
+        "coding",
+        "multimodal",
+        "ml",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "source": "readme",
+        "readmeTitle": "FFmpeg itself, once (Ubuntu/Debian shown; macOS and Windows are in the Install table below)",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
         "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
     },
@@ -1087,8 +1138,8 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 8997,
-      "totalStars": 26722,
-      "forks": 3065,
+      "totalStars": 26754,
+      "forks": 3068,
       "license": "",
       "pushedAt": "12/20/2026 18:55:37",
       "tags": [
@@ -1143,8 +1194,8 @@
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 8968,
-      "totalStars": 43348,
-      "forks": 2855,
+      "totalStars": 43406,
+      "forks": 2862,
       "license": "NOASSERTION",
       "pushedAt": "12/21/2026 04:55:54",
       "tags": [
