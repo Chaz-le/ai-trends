@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-22T06:32:51.4652022+00:00",
+  "generatedAt": "2026-12-22T07:29:37.5598545+00:00",
   "weekly": [
     {
       "owner": "BitterSecurity",
@@ -27,8 +27,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 8514,
-      "totalStars": 22073,
-      "forks": 3721,
+      "totalStars": 22108,
+      "forks": 3725,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 06:17:58",
       "tags": [
@@ -64,8 +64,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://aihero.dev/skills",
       "language": "Shell",
       "starsGained": 7815,
-      "totalStars": 354869,
-      "forks": 30045,
+      "totalStars": 354902,
+      "forks": 30046,
       "license": "MIT",
       "pushedAt": "12/21/2026 11:32:25",
       "tags": [
@@ -109,8 +109,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 6203,
-      "totalStars": 9371,
-      "forks": 595,
+      "totalStars": 9473,
+      "forks": 596,
       "license": "MIT",
       "pushedAt": "12/19/2026 21:40:49",
       "tags": [
@@ -170,8 +170,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
       "starsGained": 4857,
-      "totalStars": 74916,
-      "forks": 7248,
+      "totalStars": 74927,
+      "forks": 7251,
       "license": "MIT",
       "pushedAt": "12/22/2026 06:32:15",
       "tags": [
@@ -211,8 +211,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://magnitude.dev",
       "language": "Rust",
       "starsGained": 4335,
-      "totalStars": 23985,
-      "forks": 2009,
+      "totalStars": 24010,
+      "forks": 2011,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 04:55:13",
       "tags": [
@@ -246,8 +246,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "JavaScript",
       "starsGained": 3891,
-      "totalStars": 12662,
-      "forks": 1484,
+      "totalStars": 12672,
+      "forks": 1485,
       "license": "",
       "pushedAt": "12/21/2026 21:32:11",
       "tags": [
@@ -295,10 +295,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://hermesagent.com",
       "language": "Python",
       "starsGained": 3412,
-      "totalStars": 275292,
-      "forks": 62975,
+      "totalStars": 275311,
+      "forks": 62982,
       "license": "NOASSERTION",
-      "pushedAt": "12/22/2026 06:27:19",
+      "pushedAt": "12/22/2026 07:18:19",
       "tags": [
         "agent",
         "llm"
@@ -338,8 +338,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
       "starsGained": 2247,
-      "totalStars": 7652,
-      "forks": 761,
+      "totalStars": 7655,
+      "forks": 762,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -390,10 +390,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://anarlog.so",
       "language": "Rust",
       "starsGained": 2079,
-      "totalStars": 12759,
-      "forks": 982,
+      "totalStars": 12793,
+      "forks": 983,
       "license": "MIT",
-      "pushedAt": "12/22/2026 06:32:13",
+      "pushedAt": "12/22/2026 07:27:52",
       "tags": [
         "agent",
         "multimodal"
@@ -434,8 +434,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "C++",
       "starsGained": 830,
-      "totalStars": 11779,
-      "forks": 1271,
+      "totalStars": 11809,
+      "forks": 1273,
       "license": "MIT",
       "pushedAt": "12/21/2026 10:01:44",
       "tags": [
@@ -493,10 +493,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 70792,
-      "totalStars": 203013,
-      "forks": 13168,
+      "totalStars": 203187,
+      "forks": 13180,
       "license": "MIT",
-      "pushedAt": "12/22/2026 06:31:45",
+      "pushedAt": "12/22/2026 07:28:27",
       "tags": [
         "agent",
         "llm"
@@ -540,10 +540,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 39454,
-      "totalStars": 108008,
-      "forks": 17977,
+      "totalStars": 108068,
+      "forks": 17978,
       "license": "MIT",
-      "pushedAt": "12/22/2026 06:30:43",
+      "pushedAt": "12/22/2026 07:28:04",
       "tags": [
         "agent",
         "llm"
@@ -599,10 +599,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Go",
       "starsGained": 34294,
-      "totalStars": 49011,
-      "forks": 17657,
+      "totalStars": 49059,
+      "forks": 17673,
       "license": "AGPL-3.0",
-      "pushedAt": "12/22/2026 06:17:05",
+      "pushedAt": "12/22/2026 07:21:31",
       "tags": [
         "agent",
         "llm",
@@ -654,7 +654,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 25257,
-      "totalStars": 40228,
+      "totalStars": 40244,
       "forks": 3503,
       "license": "MIT",
       "pushedAt": "12/22/2026 04:29:36",
@@ -703,8 +703,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Shell",
       "starsGained": 21084,
-      "totalStars": 341971,
-      "forks": 30308,
+      "totalStars": 341994,
+      "forks": 30311,
       "license": "MIT",
       "pushedAt": "12/18/2026 17:52:18",
       "tags": [
@@ -714,8 +714,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Superpowers",
         "category": "terminal-coding-agent",
         "zhTitle": "终端 AI 编码 Agent",
         "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
@@ -726,7 +726,8 @@ window.GITHUB_AI_TRENDS = {
           "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
+          "适用线索：writing-plans - Activates with approved design. Breaks work into bite-sized tasks. Every task has exact file paths and verification steps."
         ]
       }
     },
@@ -751,8 +752,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 15657,
-      "totalStars": 143968,
-      "forks": 15478,
+      "totalStars": 144000,
+      "forks": 15480,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -813,8 +814,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 15040,
-      "totalStars": 86578,
-      "forks": 7705,
+      "totalStars": 86592,
+      "forks": 7706,
       "license": "MIT",
       "pushedAt": "12/22/2026 06:28:06",
       "tags": [
@@ -852,7 +853,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 13616,
-      "totalStars": 75241,
+      "totalStars": 75250,
       "forks": 6796,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
@@ -891,8 +892,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 12731,
-      "totalStars": 210654,
-      "forks": 24596,
+      "totalStars": 210672,
+      "forks": 24597,
       "license": "",
       "pushedAt": "12/17/2026 21:38:31",
       "tags": [
@@ -952,8 +953,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
       "language": "JavaScript",
       "starsGained": 12331,
-      "totalStars": 31766,
-      "forks": 4249,
+      "totalStars": 31792,
+      "forks": 4254,
       "license": "NOASSERTION",
       "pushedAt": "11/26/2026 09:48:06",
       "tags": [
@@ -1015,8 +1016,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 9475,
-      "totalStars": 43758,
-      "forks": 2882,
+      "totalStars": 43775,
+      "forks": 2883,
       "license": "NOASSERTION",
       "pushedAt": "12/22/2026 03:26:47",
       "tags": [
