@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-21T11:43:18.1757552+00:00",
+  "generatedAt": "2026-12-22T06:32:51.4652022+00:00",
   "weekly": [
     {
       "owner": "BitterSecurity",
@@ -26,11 +26,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://decepticon.red",
       "language": "Python",
-      "starsGained": 9491,
-      "totalStars": 21418,
-      "forks": 3605,
+      "starsGained": 8514,
+      "totalStars": 22073,
+      "forks": 3721,
       "license": "Apache-2.0",
-      "pushedAt": "12/21/2026 10:48:05",
+      "pushedAt": "12/22/2026 06:17:58",
       "tags": [
         "agent",
         "llm",
@@ -63,9 +63,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://aihero.dev/skills",
       "language": "Shell",
-      "starsGained": 7773,
-      "totalStars": 354258,
-      "forks": 30022,
+      "starsGained": 7815,
+      "totalStars": 354869,
+      "forks": 30045,
       "license": "MIT",
       "pushedAt": "12/21/2026 11:32:25",
       "tags": [
@@ -92,37 +92,49 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "magnitudedev",
-      "repo": "magnitude",
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "topics": [],
-      "homepage": "https://magnitude.dev",
-      "language": "Rust",
-      "starsGained": 4510,
-      "totalStars": 23599,
-      "forks": 1989,
-      "license": "Apache-2.0",
-      "pushedAt": "12/21/2026 08:45:04",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "homepage": "",
+      "language": "TypeScript",
+      "starsGained": 6203,
+      "totalStars": 9371,
+      "forks": 595,
+      "license": "MIT",
+      "pushedAt": "12/19/2026 21:40:49",
       "tags": [
-        "ml"
+        "agent",
+        "llm",
+        "coding",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
         "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
         "featurePoints": [
-          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -157,11 +169,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
-      "starsGained": 4495,
-      "totalStars": 74612,
-      "forks": 7223,
+      "starsGained": 4857,
+      "totalStars": 74916,
+      "forks": 7248,
       "license": "MIT",
-      "pushedAt": "12/21/2026 06:33:45",
+      "pushedAt": "12/22/2026 06:32:15",
       "tags": [
         "agent",
         "llm",
@@ -189,49 +201,37 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "Leonxlnx",
-      "repo": "cinetic",
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
-      ],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 4287,
-      "totalStars": 7886,
-      "forks": 513,
-      "license": "MIT",
-      "pushedAt": "12/19/2026 21:40:49",
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "topics": [],
+      "homepage": "https://magnitude.dev",
+      "language": "Rust",
+      "starsGained": 4335,
+      "totalStars": 23985,
+      "forks": 2009,
+      "license": "Apache-2.0",
+      "pushedAt": "12/22/2026 04:55:13",
       "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
+        "ml"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
         "readmeTitle": "",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
+          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
         ],
         "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -245,11 +245,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "JavaScript",
-      "starsGained": 3746,
-      "totalStars": 12547,
-      "forks": 1469,
+      "starsGained": 3891,
+      "totalStars": 12662,
+      "forks": 1484,
       "license": "",
-      "pushedAt": "12/18/2026 00:03:26",
+      "pushedAt": "12/21/2026 21:32:11",
       "tags": [
         "llm"
       ],
@@ -294,11 +294,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://hermesagent.com",
       "language": "Python",
-      "starsGained": 3706,
-      "totalStars": 275057,
-      "forks": 62883,
+      "starsGained": 3412,
+      "totalStars": 275292,
+      "forks": 62975,
       "license": "NOASSERTION",
-      "pushedAt": "12/21/2026 11:36:53",
+      "pushedAt": "12/22/2026 06:27:19",
       "tags": [
         "agent",
         "llm"
@@ -337,9 +337,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
-      "starsGained": 2090,
-      "totalStars": 7536,
-      "forks": 747,
+      "starsGained": 2247,
+      "totalStars": 7652,
+      "forks": 761,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -389,11 +389,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://anarlog.so",
       "language": "Rust",
-      "starsGained": 1326,
-      "totalStars": 12128,
-      "forks": 952,
+      "starsGained": 2079,
+      "totalStars": 12759,
+      "forks": 982,
       "license": "MIT",
-      "pushedAt": "12/21/2026 11:35:40",
+      "pushedAt": "12/22/2026 06:32:13",
       "tags": [
         "agent",
         "multimodal"
@@ -433,9 +433,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "C++",
-      "starsGained": 419,
-      "totalStars": 11338,
-      "forks": 1247,
+      "starsGained": 830,
+      "totalStars": 11779,
+      "forks": 1271,
       "license": "MIT",
       "pushedAt": "12/21/2026 10:01:44",
       "tags": [
@@ -492,11 +492,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 68391,
-      "totalStars": 200944,
-      "forks": 13031,
+      "starsGained": 70792,
+      "totalStars": 203013,
+      "forks": 13168,
       "license": "MIT",
-      "pushedAt": "12/21/2026 11:42:38",
+      "pushedAt": "12/22/2026 06:31:45",
       "tags": [
         "agent",
         "llm"
@@ -539,11 +539,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://t3.codes",
       "language": "TypeScript",
-      "starsGained": 40056,
-      "totalStars": 107136,
-      "forks": 17873,
+      "starsGained": 39454,
+      "totalStars": 108008,
+      "forks": 17977,
       "license": "MIT",
-      "pushedAt": "12/21/2026 11:43:13",
+      "pushedAt": "12/22/2026 06:30:43",
       "tags": [
         "agent",
         "llm"
@@ -598,11 +598,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 34850,
-      "totalStars": 48239,
-      "forks": 17403,
+      "starsGained": 34294,
+      "totalStars": 49011,
+      "forks": 17657,
       "license": "AGPL-3.0",
-      "pushedAt": "12/21/2026 09:08:46",
+      "pushedAt": "12/22/2026 06:17:05",
       "tags": [
         "agent",
         "llm",
@@ -653,11 +653,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 26947,
-      "totalStars": 40070,
-      "forks": 3676,
+      "starsGained": 25257,
+      "totalStars": 40228,
+      "forks": 3503,
       "license": "MIT",
-      "pushedAt": "12/21/2026 04:29:51",
+      "pushedAt": "12/22/2026 04:29:36",
       "tags": [
         "agent",
         "llm",
@@ -702,9 +702,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Shell",
-      "starsGained": 21489,
-      "totalStars": 341563,
-      "forks": 30389,
+      "starsGained": 21084,
+      "totalStars": 341971,
+      "forks": 30308,
       "license": "MIT",
       "pushedAt": "12/18/2026 17:52:18",
       "tags": [
@@ -714,8 +714,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Superpowers",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "terminal-coding-agent",
         "zhTitle": "终端 AI 编码 Agent",
         "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
@@ -726,8 +726,58 @@ window.GITHUB_AI_TRENDS = {
           "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：writing-plans - Activates with approved design. Breaks work into bite-sized tasks. Every task has exact file paths and verification steps."
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+        ]
+      }
+    },
+    {
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "homepage": "https://getdesign.md/design-md-pro",
+      "language": "",
+      "starsGained": 15657,
+      "totalStars": 143968,
+      "forks": 15478,
+      "license": "MIT",
+      "pushedAt": "12/21/2026 15:13:32",
+      "tags": [
+        "agent",
+        "coding",
+        "generation",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Awesome DESIGN.md",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：Copy a site's DESIGN.md into your project root"
         ]
       }
     },
@@ -762,11 +812,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 15273,
-      "totalStars": 86344,
-      "forks": 7830,
+      "starsGained": 15040,
+      "totalStars": 86578,
+      "forks": 7705,
       "license": "MIT",
-      "pushedAt": "12/21/2026 09:39:45",
+      "pushedAt": "12/22/2026 06:28:06",
       "tags": [
         "agent",
         "llm",
@@ -792,57 +842,6 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "fullName": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "topics": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "homepage": "https://getdesign.md/design-md-pro",
-      "language": "",
-      "starsGained": 15222,
-      "totalStars": 143547,
-      "forks": 15453,
-      "license": "MIT",
-      "pushedAt": "12/11/2026 11:18:58",
-      "tags": [
-        "agent",
-        "coding",
-        "generation",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Awesome DESIGN.md",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：Copy a site's DESIGN.md into your project root"
-        ]
-      }
-    },
-    {
       "owner": "HKUDS",
       "repo": "CLI-Anything",
       "fullName": "HKUDS/CLI-Anything",
@@ -852,9 +851,9 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://clianything.cc/",
       "language": "Python",
-      "starsGained": 14224,
-      "totalStars": 75103,
-      "forks": 6890,
+      "starsGained": 13616,
+      "totalStars": 75241,
+      "forks": 6796,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
       "tags": [
@@ -891,9 +890,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 12753,
-      "totalStars": 210405,
-      "forks": 24629,
+      "starsGained": 12731,
+      "totalStars": 210654,
+      "forks": 24596,
       "license": "",
       "pushedAt": "12/17/2026 21:38:31",
       "tags": [
@@ -922,100 +921,65 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "kajisho5",
-      "repo": "ffmpeg-skill",
-      "fullName": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "owner": "lemomo-ai",
+      "repo": "lemo-opuscar",
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97503247?s=40&v=4",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "topics": [
         "agent-skills",
         "ai-agents",
-        "audio-processing",
-        "captions",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
         "claude-code",
-        "codex",
-        "coding-agent",
-        "cursor",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
         "ffmpeg",
-        "gemini-cli-extension",
-        "loudness-normalization",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "subtitles",
-        "transcoding",
-        "video",
-        "video-editing",
-        "whisper"
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
       ],
-      "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-      "language": "Python",
-      "starsGained": 9511,
-      "totalStars": 18261,
-      "forks": 1385,
-      "license": "MIT",
-      "pushedAt": "12/19/2026 14:31:18",
+      "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "language": "JavaScript",
+      "starsGained": 12331,
+      "totalStars": 31766,
+      "forks": 4249,
+      "license": "NOASSERTION",
+      "pushedAt": "11/26/2026 09:48:06",
       "tags": [
         "agent",
         "llm",
-        "coding",
         "multimodal",
         "ml",
+        "generation",
         "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "FFmpeg itself, once (Ubuntu/Debian shown; macOS and Windows are in the Install table below)",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "readmeTitle": "Lemo-Opuscar",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
-        ]
-      }
-    },
-    {
-      "owner": "cursor",
-      "repo": "plugins",
-      "fullName": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-      "description": "Cursor plugin specification and official plugins",
-      "topics": [],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 8997,
-      "totalStars": 26811,
-      "forks": 3073,
-      "license": "",
-      "pushedAt": "12/20/2026 18:55:37",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Cursor plugins",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
-        "projectIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
-        "featurePoints": [
-          "核心线索：Cursor plugin specification and official plugins"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -1050,11 +1014,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
-      "starsGained": 8968,
-      "totalStars": 43516,
-      "forks": 2870,
+      "starsGained": 9475,
+      "totalStars": 43758,
+      "forks": 2882,
       "license": "NOASSERTION",
-      "pushedAt": "12/21/2026 10:00:29",
+      "pushedAt": "12/22/2026 03:26:47",
       "tags": [
         "agent",
         "llm",
@@ -1078,6 +1042,45 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
           "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
+        ]
+      }
+    },
+    {
+      "owner": "kajisho5",
+      "repo": "ffmpeg-skill",
+      "fullName": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "topics": [],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 9265,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
+      "tags": [
+        "agent",
+        "llm",
+        "coding"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     }
