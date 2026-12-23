@@ -1,72 +1,6 @@
 {
-  "generatedAt": "2026-12-22T11:28:04.973Z",
+  "generatedAt": "2026-12-23T05:49:46.521Z",
   "snapshots": [
-    {
-      "date": "2026-10-24",
-      "generatedAt": "2026-10-24T08:50:08.7139553+00:00",
-      "repos": {
-        "morluto/rea": {
-          "stars": 374906,
-          "periodGain": 88243
-        },
-        "debpalash/VoiceStudio": {
-          "stars": 83873,
-          "periodGain": 48343
-        },
-        "stablyai/orca": {
-          "stars": 104247,
-          "periodGain": 9545
-        },
-        "anomalyco/opencode": {
-          "stars": 220860,
-          "periodGain": 6765
-        },
-        "heygen-com/hyperframes": {
-          "stars": 71021,
-          "periodGain": 18268
-        },
-        "Comfy-Org/ComfyUI": {
-          "stars": 142449,
-          "periodGain": 4531
-        },
-        "anthropics/claude-plugins-official": {
-          "stars": 44213,
-          "periodGain": 4250
-        },
-        "akitaonrails/ai-memory": {
-          "stars": 13132,
-          "periodGain": 3449
-        },
-        "ruvnet/ruflo": {
-          "stars": 78863,
-          "periodGain": 3349
-        },
-        "HKUDS/CLI-Anything": {
-          "stars": 56702,
-          "periodGain": 3303
-        },
-        "K-Dense-AI/scientific-agent-skills": {
-          "stars": 54324,
-          "periodGain": 3077
-        },
-        "cursor/plugins": {
-          "stars": 13835,
-          "periodGain": 1946
-        },
-        "vectorize-io/hindsight": {
-          "stars": 53252,
-          "periodGain": 28115
-        },
-        "paperclipai/paperclip": {
-          "stars": 106702,
-          "periodGain": 25543
-        },
-        "cloudflare/security-audit-skill": {
-          "stars": 42728,
-          "periodGain": 20554
-        }
-      }
-    },
     {
       "date": "2026-10-25",
       "generatedAt": "2026-10-25T09:06:46.8961684+00:00",
@@ -5294,6 +5228,100 @@
         "mksglu/context-mode": {
           "stars": 43815,
           "periodGain": 9475
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T05:49:29.3326286+00:00",
+      "repos": {
+        "Leonxlnx/cinetic": {
+          "stars": 10731,
+          "periodGain": 8028
+        },
+        "mattpocock/skills": {
+          "stars": 355622,
+          "periodGain": 7707
+        },
+        "shanraisshan/claude-code-best-practice": {
+          "stars": 75236,
+          "periodGain": 5211
+        },
+        "openai/plugins": {
+          "stars": 12832,
+          "periodGain": 3920
+        },
+        "fastrepl/anarlog": {
+          "stars": 13385,
+          "periodGain": 2823
+        },
+        "sickn33/agentic-awesome-skills": {
+          "stars": 54317,
+          "periodGain": 2515
+        },
+        "google-gemini/gemini-skills": {
+          "stars": 7798,
+          "periodGain": 2379
+        },
+        "HKUDS/Vibe-Trading": {
+          "stars": 42611,
+          "periodGain": 2103
+        },
+        "0x4m4/hexstrike-ai": {
+          "stars": 16462,
+          "periodGain": 1867
+        },
+        "deepseek-ai/3FS": {
+          "stars": 12252,
+          "periodGain": 1383
+        },
+        "stablyai/orca": {
+          "stars": 205729,
+          "periodGain": 72467
+        },
+        "pingdotgg/t3code": {
+          "stars": 109045,
+          "periodGain": 38900
+        },
+        "BaaRai/ARTEX": {
+          "stars": 50044,
+          "periodGain": 34089
+        },
+        "heygen-com/hyperframes": {
+          "stars": 112366,
+          "periodGain": 24312
+        },
+        "elementalsouls/Claude-BugHunter": {
+          "stars": 40454,
+          "periodGain": 23986
+        },
+        "obra/superpowers": {
+          "stars": 342489,
+          "periodGain": 20925
+        },
+        "VoltAgent/awesome-design-md": {
+          "stars": 144536,
+          "periodGain": 16063
+        },
+        "mvanhorn/last30days-skill": {
+          "stars": 86890,
+          "periodGain": 14720
+        },
+        "HKUDS/CLI-Anything": {
+          "stars": 75408,
+          "periodGain": 13189
+        },
+        "anthropics/skills": {
+          "stars": 211022,
+          "periodGain": 12610
+        },
+        "lemomo-ai/lemo-opuscar": {
+          "stars": 32210,
+          "periodGain": 12372
+        },
+        "mksglu/context-mode": {
+          "stars": 43989,
+          "periodGain": 9706
         }
       }
     }
