@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-24T05:53:51.2000013+00:00",
+  "generatedAt": "2026-12-24T07:20:53.4978023+00:00",
   "weekly": [
     {
       "owner": "Leonxlnx",
@@ -20,8 +20,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 9219,
-      "totalStars": 11808,
-      "forks": 730,
+      "totalStars": 11875,
+      "forks": 734,
       "license": "MIT",
       "pushedAt": "12/19/2026 21:40:49",
       "tags": [
@@ -60,8 +60,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://aihero.dev/skills",
       "language": "Shell",
       "starsGained": 7195,
-      "totalStars": 356395,
-      "forks": 30179,
+      "totalStars": 356453,
+      "forks": 30184,
       "license": "MIT",
       "pushedAt": "12/23/2026 14:30:54",
       "tags": [
@@ -112,8 +112,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 5794,
-      "totalStars": 23267,
-      "forks": 3952,
+      "totalStars": 23293,
+      "forks": 3956,
       "license": "Apache-2.0",
       "pushedAt": "12/23/2026 23:43:37",
       "tags": [
@@ -170,10 +170,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
       "starsGained": 4733,
-      "totalStars": 75507,
-      "forks": 7304,
+      "totalStars": 75528,
+      "forks": 7305,
       "license": "MIT",
-      "pushedAt": "12/24/2026 05:37:18",
+      "pushedAt": "12/24/2026 06:32:19",
       "tags": [
         "agent",
         "llm",
@@ -211,7 +211,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "JavaScript",
       "starsGained": 3459,
-      "totalStars": 12974,
+      "totalStars": 12988,
       "forks": 1508,
       "license": "",
       "pushedAt": "12/23/2026 20:18:15",
@@ -260,10 +260,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://anarlog.so",
       "language": "Rust",
       "starsGained": 3416,
-      "totalStars": 13848,
-      "forks": 1035,
+      "totalStars": 13863,
+      "forks": 1037,
       "license": "MIT",
-      "pushedAt": "12/24/2026 05:37:08",
+      "pushedAt": "12/24/2026 07:19:45",
       "tags": [
         "agent",
         "multimodal"
@@ -319,8 +319,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://aaskills.tech/",
       "language": "Python",
       "starsGained": 2983,
-      "totalStars": 54751,
-      "forks": 7825,
+      "totalStars": 54765,
+      "forks": 7826,
       "license": "MIT",
       "pushedAt": "12/23/2026 16:57:50",
       "tags": [
@@ -370,8 +370,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://vibetrading.wiki/",
       "language": "Python",
       "starsGained": 2785,
-      "totalStars": 43211,
-      "forks": 6805,
+      "totalStars": 43231,
+      "forks": 6808,
       "license": "MIT",
       "pushedAt": "12/23/2026 16:32:58",
       "tags": [
@@ -407,8 +407,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 2748,
-      "totalStars": 8897,
-      "forks": 874,
+      "totalStars": 8999,
+      "forks": 879,
       "license": "MIT",
       "pushedAt": "12/23/2026 04:26:08",
       "tags": [
@@ -449,8 +449,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
       "starsGained": 2498,
-      "totalStars": 7931,
-      "forks": 781,
+      "totalStars": 7946,
+      "forks": 783,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -508,7 +508,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.hexstrike.com/",
       "language": "Python",
       "starsGained": 2008,
-      "totalStars": 16592,
+      "totalStars": 16601,
       "forks": 3379,
       "license": "MIT",
       "pushedAt": "08/03/2026 14:33:09",
@@ -555,7 +555,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "C++",
       "starsGained": 1847,
-      "totalStars": 12598,
+      "totalStars": 12608,
       "forks": 1322,
       "license": "MIT",
       "pushedAt": "12/23/2026 07:09:17",
@@ -614,10 +614,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 74100,
-      "totalStars": 208663,
-      "forks": 13545,
+      "totalStars": 208944,
+      "forks": 13567,
       "license": "MIT",
-      "pushedAt": "12/24/2026 05:51:19",
+      "pushedAt": "12/24/2026 07:19:15",
       "tags": [
         "agent",
         "llm"
@@ -661,10 +661,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 37026,
-      "totalStars": 110086,
-      "forks": 18228,
+      "totalStars": 110142,
+      "forks": 18237,
       "license": "MIT",
-      "pushedAt": "12/24/2026 05:49:53",
+      "pushedAt": "12/24/2026 07:19:52",
       "tags": [
         "agent",
         "llm"
@@ -720,10 +720,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Go",
       "starsGained": 33801,
-      "totalStars": 50990,
-      "forks": 18370,
+      "totalStars": 51047,
+      "forks": 18392,
       "license": "AGPL-3.0",
-      "pushedAt": "12/24/2026 05:47:04",
+      "pushedAt": "12/24/2026 05:59:20",
       "tags": [
         "agent",
         "llm",
@@ -754,23 +754,45 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/heygen-com/hyperframes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "homepage": "https://hyperframes.studio",
       "language": "TypeScript",
       "starsGained": 24469,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 113057,
+      "forks": 10646,
+      "license": "Apache-2.0",
+      "pushedAt": "12/24/2026 07:19:08",
       "tags": [
         "agent",
-        "llm"
+        "llm",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "or, with no picker (scripts, CI):",
         "category": "academic-research",
         "zhTitle": "学术研究写作技能集",
         "zhIntro": "把学术研究中的调研、写作、审阅、修改和定稿流程拆成 Claude Code 可调用的技能。",
@@ -781,7 +803,8 @@ window.GITHUB_AI_TRENDS = {
           "强调研究输出质量和可审阅流程，而不是通用聊天问答。"
         ],
         "scenarioPoints": [
-          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。"
+          "适合科研写作、文献综述、论文初稿打磨和研究项目管理。",
+          "适用线索：Using Claude Code, Codex, Cursor, or another coding agent? Install the skills once, then ask your agent to make a video."
         ]
       }
     },
@@ -813,8 +836,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 22094,
-      "totalStars": 40634,
-      "forks": 3525,
+      "totalStars": 40654,
+      "forks": 3526,
       "license": "MIT",
       "pushedAt": "12/24/2026 04:29:46",
       "tags": [
@@ -863,8 +886,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 16540,
-      "totalStars": 145257,
-      "forks": 15562,
+      "totalStars": 145319,
+      "forks": 15566,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -925,10 +948,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 14246,
-      "totalStars": 87164,
-      "forks": 7760,
+      "totalStars": 87184,
+      "forks": 7754,
       "license": "MIT",
-      "pushedAt": "12/23/2026 06:28:18",
+      "pushedAt": "12/24/2026 06:27:57",
       "tags": [
         "agent",
         "llm",
@@ -964,7 +987,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://clianything.cc/",
       "language": "Python",
       "starsGained": 12567,
-      "totalStars": 75627,
+      "totalStars": 75648,
       "forks": 6830,
       "license": "Apache-2.0",
       "pushedAt": "11/20/2026 10:05:15",
@@ -997,14 +1020,16 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/anthropics/skills",
       "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
       "description": "Public repository for Agent Skills",
-      "topics": [],
+      "topics": [
+        "agent-skills"
+      ],
       "homepage": "",
       "language": "Python",
       "starsGained": 12468,
-      "totalStars": 0,
-      "forks": 0,
+      "totalStars": 211423,
+      "forks": 24675,
       "license": "",
-      "pushedAt": "",
+      "pushedAt": "12/22/2026 19:50:01",
       "tags": [
         "agent",
         "llm",
@@ -1013,8 +1038,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Skills",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -1025,7 +1050,8 @@ window.GITHUB_AI_TRENDS = {
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "可按 README 示例落地：Example usage 1"
         ]
       }
     },
@@ -1061,8 +1087,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
       "language": "JavaScript",
       "starsGained": 12417,
-      "totalStars": 32649,
-      "forks": 4337,
+      "totalStars": 32687,
+      "forks": 4343,
       "license": "NOASSERTION",
       "pushedAt": "11/26/2026 09:48:06",
       "tags": [
@@ -1124,8 +1150,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 9936,
-      "totalStars": 44193,
-      "forks": 2911,
+      "totalStars": 44207,
+      "forks": 2912,
       "license": "NOASSERTION",
       "pushedAt": "12/24/2026 03:26:40",
       "tags": [
@@ -1161,22 +1187,35 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
       "description": "The Open Standard for Generative UI",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 9639,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 25093,
+      "forks": 1655,
+      "license": "MIT",
+      "pushedAt": "12/24/2026 07:00:31",
       "tags": [
+        "agent",
+        "llm",
         "generation"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
@@ -1185,7 +1224,8 @@ window.GITHUB_AI_TRENDS = {
           "核心线索：The Open Standard for Generative UI"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
         ]
       }
     }
