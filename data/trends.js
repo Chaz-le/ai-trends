@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-25T05:45:34.2305455+00:00",
+  "generatedAt": "2026-12-25T07:37:42.0178644+00:00",
   "weekly": [
     {
       "owner": "Leonxlnx",
@@ -20,8 +20,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 9476,
-      "totalStars": 12469,
-      "forks": 778,
+      "totalStars": 12517,
+      "forks": 780,
       "license": "MIT",
       "pushedAt": "12/19/2026 21:40:49",
       "tags": [
@@ -81,10 +81,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
       "starsGained": 3798,
-      "totalStars": 75732,
-      "forks": 7329,
+      "totalStars": 75753,
+      "forks": 7331,
       "license": "MIT",
-      "pushedAt": "12/25/2026 05:37:40",
+      "pushedAt": "12/25/2026 06:32:25",
       "tags": [
         "agent",
         "llm",
@@ -136,10 +136,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://anarlog.so",
       "language": "Rust",
       "starsGained": 3757,
-      "totalStars": 14276,
-      "forks": 1055,
+      "totalStars": 14316,
+      "forks": 1056,
       "license": "MIT",
-      "pushedAt": "12/25/2026 05:28:19",
+      "pushedAt": "12/25/2026 07:25:47",
       "tags": [
         "agent",
         "multimodal"
@@ -174,8 +174,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 3416,
-      "totalStars": 10374,
-      "forks": 964,
+      "totalStars": 10503,
+      "forks": 978,
       "license": "MIT",
       "pushedAt": "12/24/2026 21:03:44",
       "tags": [
@@ -233,10 +233,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://aaskills.tech/",
       "language": "Python",
       "starsGained": 3231,
-      "totalStars": 54949,
-      "forks": 7861,
+      "totalStars": 54972,
+      "forks": 7864,
       "license": "MIT",
-      "pushedAt": "12/24/2026 19:20:31",
+      "pushedAt": "12/25/2026 07:30:05",
       "tags": [
         "agent",
         "llm",
@@ -284,8 +284,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://vibetrading.wiki/",
       "language": "Python",
       "starsGained": 3183,
-      "totalStars": 43521,
-      "forks": 6849,
+      "totalStars": 43557,
+      "forks": 6852,
       "license": "MIT",
       "pushedAt": "12/24/2026 16:55:41",
       "tags": [
@@ -327,8 +327,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://discord.gg/uVch4puUCs",
       "language": "Python",
       "starsGained": 2487,
-      "totalStars": 13053,
-      "forks": 1929,
+      "totalStars": 13071,
+      "forks": 1931,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 20:49:28",
       "tags": [
@@ -366,8 +366,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "JavaScript",
       "starsGained": 2416,
-      "totalStars": 13092,
-      "forks": 1519,
+      "totalStars": 13104,
+      "forks": 1521,
       "license": "",
       "pushedAt": "12/23/2026 20:18:15",
       "tags": [
@@ -405,8 +405,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
       "starsGained": 2406,
-      "totalStars": 8087,
-      "forks": 799,
+      "totalStars": 8096,
+      "forks": 800,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -464,7 +464,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.hexstrike.com/",
       "language": "Python",
       "starsGained": 2115,
-      "totalStars": 16754,
+      "totalStars": 16765,
       "forks": 3398,
       "license": "MIT",
       "pushedAt": "08/03/2026 14:33:09",
@@ -511,10 +511,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "C++",
       "starsGained": 2094,
-      "totalStars": 12728,
-      "forks": 1334,
+      "totalStars": 12736,
+      "forks": 1335,
       "license": "MIT",
-      "pushedAt": "12/23/2026 07:09:17",
+      "pushedAt": "12/25/2026 06:24:54",
       "tags": [
         "agent",
         "ml"
@@ -570,10 +570,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 75633,
-      "totalStars": 211565,
-      "forks": 13743,
+      "totalStars": 211904,
+      "forks": 13766,
       "license": "MIT",
-      "pushedAt": "12/25/2026 05:45:30",
+      "pushedAt": "12/25/2026 07:37:30",
       "tags": [
         "agent",
         "llm"
@@ -617,10 +617,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://t3.codes",
       "language": "TypeScript",
       "starsGained": 35219,
-      "totalStars": 111257,
-      "forks": 18386,
+      "totalStars": 111366,
+      "forks": 18402,
       "license": "MIT",
-      "pushedAt": "12/25/2026 05:43:14",
+      "pushedAt": "12/25/2026 07:37:37",
       "tags": [
         "agent",
         "llm"
@@ -676,8 +676,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Go",
       "starsGained": 33170,
-      "totalStars": 51850,
-      "forks": 18702,
+      "totalStars": 51907,
+      "forks": 18722,
       "license": "AGPL-3.0",
       "pushedAt": "12/25/2026 00:11:59",
       "tags": [
@@ -731,8 +731,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
       "starsGained": 20419,
-      "totalStars": 40792,
-      "forks": 3533,
+      "totalStars": 40807,
+      "forks": 3534,
       "license": "MIT",
       "pushedAt": "12/25/2026 04:29:40",
       "tags": [
@@ -781,8 +781,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 17222,
-      "totalStars": 145920,
-      "forks": 15610,
+      "totalStars": 145973,
+      "forks": 15614,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -843,10 +843,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 13821,
-      "totalStars": 87419,
-      "forks": 7781,
+      "totalStars": 87441,
+      "forks": 7780,
       "license": "MIT",
-      "pushedAt": "12/24/2026 06:27:57",
+      "pushedAt": "12/25/2026 06:28:21",
       "tags": [
         "agent",
         "llm",
@@ -918,16 +918,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/anthropics/skills",
       "avatarUrl": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
       "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Python",
       "starsGained": 12436,
-      "totalStars": 211995,
-      "forks": 24711,
+      "totalStars": 0,
+      "forks": 0,
       "license": "",
-      "pushedAt": "12/22/2026 19:50:01",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm",
@@ -936,8 +934,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Skills",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -948,8 +946,7 @@ window.GITHUB_AI_TRENDS = {
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "可按 README 示例落地：Example usage 1"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -985,10 +982,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 10117,
-      "totalStars": 44370,
-      "forks": 2923,
+      "totalStars": 44385,
+      "forks": 2924,
       "license": "NOASSERTION",
-      "pushedAt": "12/25/2026 03:27:14",
+      "pushedAt": "12/25/2026 07:25:53",
       "tags": [
         "agent",
         "llm",
@@ -1037,8 +1034,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 9800,
-      "totalStars": 25358,
-      "forks": 1670,
+      "totalStars": 25378,
+      "forks": 1674,
       "license": "MIT",
       "pushedAt": "12/24/2026 13:21:15",
       "tags": [
@@ -1075,8 +1072,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 8651,
-      "totalStars": 27615,
-      "forks": 3033,
+      "totalStars": 27643,
+      "forks": 3034,
       "license": "",
       "pushedAt": "12/25/2026 04:01:56",
       "tags": [
@@ -1131,10 +1128,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 7830,
-      "totalStars": 26967,
-      "forks": 2546,
+      "totalStars": 26990,
+      "forks": 2548,
       "license": "Apache-2.0",
-      "pushedAt": "12/25/2026 05:10:34",
+      "pushedAt": "12/25/2026 06:59:47",
       "tags": [
         "agent",
         "llm",

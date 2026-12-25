@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:45:59.326Z",
+  "generatedAt": "2026-12-25T07:38:11.157Z",
   "snapshots": [
     {
       "date": "2026-10-27",
@@ -5245,94 +5245,90 @@
     },
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T05:45:34.2305455+00:00",
+      "generatedAt": "2026-12-25T07:37:42.0178644+00:00",
       "repos": {
         "Leonxlnx/cinetic": {
-          "stars": 12469,
+          "stars": 12517,
           "periodGain": 9476
         },
         "shanraisshan/claude-code-best-practice": {
-          "stars": 75732,
+          "stars": 75753,
           "periodGain": 3798
         },
         "fastrepl/anarlog": {
-          "stars": 14276,
+          "stars": 14316,
           "periodGain": 3757
         },
         "kalil0321/reverse-api-engineer": {
-          "stars": 10374,
+          "stars": 10503,
           "periodGain": 3416
         },
         "sickn33/agentic-awesome-skills": {
-          "stars": 54949,
+          "stars": 54972,
           "periodGain": 3231
         },
         "HKUDS/Vibe-Trading": {
-          "stars": 43521,
+          "stars": 43557,
           "periodGain": 3183
         },
         "NVIDIA/garak": {
-          "stars": 13053,
+          "stars": 13071,
           "periodGain": 2487
         },
         "openai/plugins": {
-          "stars": 13092,
+          "stars": 13104,
           "periodGain": 2416
         },
         "google-gemini/gemini-skills": {
-          "stars": 8087,
+          "stars": 8096,
           "periodGain": 2406
         },
         "0x4m4/hexstrike-ai": {
-          "stars": 16754,
+          "stars": 16765,
           "periodGain": 2115
         },
         "deepseek-ai/3FS": {
-          "stars": 12728,
+          "stars": 12736,
           "periodGain": 2094
         },
         "stablyai/orca": {
-          "stars": 211565,
+          "stars": 211904,
           "periodGain": 75633
         },
         "pingdotgg/t3code": {
-          "stars": 111257,
+          "stars": 111366,
           "periodGain": 35219
         },
         "BaaRai/ARTEX": {
-          "stars": 51850,
+          "stars": 51907,
           "periodGain": 33170
         },
         "elementalsouls/Claude-BugHunter": {
-          "stars": 40792,
+          "stars": 40807,
           "periodGain": 20419
         },
         "VoltAgent/awesome-design-md": {
-          "stars": 145920,
+          "stars": 145973,
           "periodGain": 17222
         },
         "mvanhorn/last30days-skill": {
-          "stars": 87419,
+          "stars": 87441,
           "periodGain": 13821
         },
-        "anthropics/skills": {
-          "stars": 211995,
-          "periodGain": 12436
-        },
         "mksglu/context-mode": {
-          "stars": 44370,
+          "stars": 44385,
           "periodGain": 10117
         },
         "thesysdev/openui": {
-          "stars": 25358,
+          "stars": 25378,
           "periodGain": 9800
         },
         "cursor/plugins": {
-          "stars": 27615,
+          "stars": 27643,
           "periodGain": 8651
         },
         "langbot-app/LangBot": {
-          "stars": 26967,
+          "stars": 26990,
           "periodGain": 7830
         }
       }
