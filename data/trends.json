@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-25T11:28:12.9384784+00:00",
+  "generatedAt": "2026-12-26T05:39:48.3253102+00:00",
   "weekly": [
     {
       "owner": "Leonxlnx",
@@ -19,9 +19,9 @@
       ],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 9476,
-      "totalStars": 12610,
-      "forks": 784,
+      "starsGained": 9306,
+      "totalStars": 13106,
+      "forks": 815,
       "license": "MIT",
       "pushedAt": "12/19/2026 21:40:49",
       "tags": [
@@ -46,6 +46,205 @@
         ],
         "scenarioPoints": [
           "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "topics": [],
+      "homepage": "https://reverseapi.dev",
+      "language": "Python",
+      "starsGained": 4978,
+      "totalStars": 11808,
+      "forks": 1092,
+      "license": "MIT",
+      "pushedAt": "12/25/2026 23:09:28",
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Reverse API Engineer",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "featurePoints": [
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+        ],
+        "scenarioPoints": [
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+        ]
+      }
+    },
+    {
+      "owner": "fastrepl",
+      "repo": "anarlog",
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "homepage": "https://anarlog.so",
+      "language": "Rust",
+      "starsGained": 4169,
+      "totalStars": 14515,
+      "forks": 1068,
+      "license": "MIT",
+      "pushedAt": "12/26/2026 05:38:36",
+      "tags": [
+        "agent",
+        "multimodal"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "or",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "fullName": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "homepage": "https://vibetrading.wiki/",
+      "language": "Python",
+      "starsGained": 3482,
+      "totalStars": 43768,
+      "forks": 6870,
+      "license": "MIT",
+      "pushedAt": "12/24/2026 16:55:41",
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Set your provider and API key in agent/.env.",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：\"Vibe-Trading: Your Personal Trading Agent\"",
+        "projectIntro": "该项目的 GitHub 简介是：\"Vibe-Trading: Your Personal Trading Agent\"",
+        "featurePoints": [
+          "核心线索：\"Vibe-Trading: Your Personal Trading Agent\""
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "适用线索：The same drawdown.episodes data is saved in artifacts/riskxray.json, summarized in artifacts/riskxray.md, and returned by the portfolioriskxray Agent/MCP tool."
+        ]
+      }
+    },
+    {
+      "owner": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "homepage": "https://aaskills.tech/",
+      "language": "Python",
+      "starsGained": 3351,
+      "totalStars": 55087,
+      "forks": 7884,
+      "license": "MIT",
+      "pushedAt": "12/25/2026 19:39:56",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Agentic Awesome Skills | AI Skills & AAS Core",
+        "category": "context-compression",
+        "zhTitle": "LLM 上下文压缩工具",
+        "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
+        "projectIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
+        "featurePoints": [
+          "压缩日志、文件内容、RAG 分块和工具调用结果，降低长上下文成本。",
+          "提供库、代理和 MCP Server 等接入方式，方便放进 Claude Code、Codex、Cursor 等 Agent 工作流。",
+          "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
+        ],
+        "scenarioPoints": [
+          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
+          "可按 README 示例落地：Bundles suggest related skills; workflows describe the order to use them. They are guidance for selecting and running skills, not additional packages to install."
         ]
       }
     },
@@ -80,11 +279,11 @@
       ],
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
-      "starsGained": 3798,
-      "totalStars": 75797,
-      "forks": 7331,
+      "starsGained": 2788,
+      "totalStars": 75952,
+      "forks": 7339,
       "license": "MIT",
-      "pushedAt": "12/25/2026 06:32:25",
+      "pushedAt": "12/26/2026 05:38:51",
       "tags": [
         "agent",
         "llm",
@@ -112,205 +311,6 @@
       }
     },
     {
-      "owner": "fastrepl",
-      "repo": "anarlog",
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
-      ],
-      "homepage": "https://anarlog.so",
-      "language": "Rust",
-      "starsGained": 3757,
-      "totalStars": 14383,
-      "forks": 1058,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 11:21:50",
-      "tags": [
-        "agent",
-        "multimodal"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "or",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
-        ],
-        "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
-        ]
-      }
-    },
-    {
-      "owner": "kalil0321",
-      "repo": "reverse-api-engineer",
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "topics": [],
-      "homepage": "https://reverseapi.dev",
-      "language": "Python",
-      "starsGained": 3416,
-      "totalStars": 10751,
-      "forks": 1003,
-      "license": "MIT",
-      "pushedAt": "12/24/2026 21:03:44",
-      "tags": [
-        "agent",
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Reverse API Engineer",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
-        ]
-      }
-    },
-    {
-      "owner": "sickn33",
-      "repo": "agentic-awesome-skills",
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "topics": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
-        "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
-        "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
-      ],
-      "homepage": "https://aaskills.tech/",
-      "language": "Python",
-      "starsGained": 3231,
-      "totalStars": 54999,
-      "forks": 7866,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 08:29:48",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Agentic Awesome Skills | AI Skills & AAS Core",
-        "category": "context-compression",
-        "zhTitle": "LLM 上下文压缩工具",
-        "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
-        "projectIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
-        "featurePoints": [
-          "压缩日志、文件内容、RAG 分块和工具调用结果，降低长上下文成本。",
-          "提供库、代理和 MCP Server 等接入方式，方便放进 Claude Code、Codex、Cursor 等 Agent 工作流。",
-          "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
-        ],
-        "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
-          "可按 README 示例落地：Bundles suggest related skills; workflows describe the order to use them. They are guidance for selecting and running skills, not additional packages to install."
-        ]
-      }
-    },
-    {
-      "owner": "HKUDS",
-      "repo": "Vibe-Trading",
-      "fullName": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "topics": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
-      ],
-      "homepage": "https://vibetrading.wiki/",
-      "language": "Python",
-      "starsGained": 3183,
-      "totalStars": 43613,
-      "forks": 6858,
-      "license": "MIT",
-      "pushedAt": "12/24/2026 16:55:41",
-      "tags": [
-        "agent",
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Set your provider and API key in agent/.env.",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：\"Vibe-Trading: Your Personal Trading Agent\"",
-        "projectIntro": "该项目的 GitHub 简介是：\"Vibe-Trading: Your Personal Trading Agent\"",
-        "featurePoints": [
-          "核心线索：\"Vibe-Trading: Your Personal Trading Agent\""
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：The same drawdown.episodes data is saved in artifacts/riskxray.json, summarized in artifacts/riskxray.md, and returned by the portfolioriskxray Agent/MCP tool."
-        ]
-      }
-    },
-    {
       "owner": "NVIDIA",
       "repo": "garak",
       "fullName": "NVIDIA/garak",
@@ -326,9 +326,9 @@
       ],
       "homepage": "https://discord.gg/uVch4puUCs",
       "language": "Python",
-      "starsGained": 2487,
-      "totalStars": 13126,
-      "forks": 1935,
+      "starsGained": 2675,
+      "totalStars": 13269,
+      "forks": 1944,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 20:49:28",
       "tags": [
@@ -356,6 +356,48 @@
       }
     },
     {
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "fullName": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "homepage": "",
+      "language": "C++",
+      "starsGained": 2137,
+      "totalStars": 12823,
+      "forks": 1344,
+      "license": "MIT",
+      "pushedAt": "12/25/2026 06:24:54",
+      "tags": [
+        "agent",
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Fire-Flyer File System (3FS)",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "projectIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "featurePoints": [
+          "核心线索： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "google-gemini",
       "repo": "gemini-skills",
       "fullName": "google-gemini/gemini-skills",
@@ -369,9 +411,9 @@
       ],
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
-      "starsGained": 2406,
-      "totalStars": 8125,
-      "forks": 804,
+      "starsGained": 1810,
+      "totalStars": 8240,
+      "forks": 812,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -428,9 +470,9 @@
       ],
       "homepage": "https://www.hexstrike.com/",
       "language": "Python",
-      "starsGained": 2115,
-      "totalStars": 16786,
-      "forks": 3402,
+      "starsGained": 1690,
+      "totalStars": 16889,
+      "forks": 3417,
       "license": "MIT",
       "pushedAt": "08/03/2026 14:33:09",
       "tags": [
@@ -460,48 +502,6 @@
       }
     },
     {
-      "owner": "deepseek-ai",
-      "repo": "3FS",
-      "fullName": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "topics": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
-      ],
-      "homepage": "",
-      "language": "C++",
-      "starsGained": 2094,
-      "totalStars": 12751,
-      "forks": 1338,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 06:24:54",
-      "tags": [
-        "agent",
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Fire-Flyer File System (3FS)",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "projectIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "featurePoints": [
-          "核心线索： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
       "owner": "1jehuang",
       "repo": "jcode",
       "fullName": "1jehuang/jcode",
@@ -524,11 +524,11 @@
       ],
       "homepage": "https://jcode.sh",
       "language": "Rust",
-      "starsGained": 1402,
-      "totalStars": 24037,
-      "forks": 2802,
+      "starsGained": 1435,
+      "totalStars": 24110,
+      "forks": 2815,
       "license": "MIT",
-      "pushedAt": "12/25/2026 03:24:42",
+      "pushedAt": "12/26/2026 03:22:43",
       "tags": [
         "agent",
         "llm",
@@ -572,9 +572,9 @@
       ],
       "homepage": "https://transitions.dev/",
       "language": "HTML",
-      "starsGained": 1036,
-      "totalStars": 7971,
-      "forks": 372,
+      "starsGained": 1047,
+      "totalStars": 8074,
+      "forks": 375,
       "license": "NOASSERTION",
       "pushedAt": "12/24/2026 17:08:15",
       "tags": [
@@ -631,11 +631,11 @@
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 75633,
-      "totalStars": 212506,
-      "forks": 13798,
+      "starsGained": 76589,
+      "totalStars": 213797,
+      "forks": 13922,
       "license": "MIT",
-      "pushedAt": "12/25/2026 11:27:06",
+      "pushedAt": "12/26/2026 05:39:44",
       "tags": [
         "agent",
         "llm"
@@ -681,9 +681,9 @@
       ],
       "homepage": "go.chimneys.ai",
       "language": "Dart",
-      "starsGained": 46586,
-      "totalStars": 76407,
-      "forks": 3158,
+      "starsGained": 47045,
+      "totalStars": 78212,
+      "forks": 3259,
       "license": "AGPL-3.0",
       "pushedAt": "12/24/2026 19:10:15",
       "tags": [
@@ -693,7 +693,7 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
+        "source": "metadata",
         "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
@@ -719,7 +719,7 @@
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 35219,
+      "starsGained": 34030,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -776,11 +776,11 @@
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 33170,
-      "totalStars": 52037,
-      "forks": 18780,
+      "starsGained": 32473,
+      "totalStars": 53017,
+      "forks": 19076,
       "license": "AGPL-3.0",
-      "pushedAt": "12/25/2026 10:30:56",
+      "pushedAt": "12/26/2026 04:34:30",
       "tags": [
         "agent",
         "llm",
@@ -831,11 +831,11 @@
       ],
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "language": "Python",
-      "starsGained": 20419,
-      "totalStars": 40836,
-      "forks": 3536,
+      "starsGained": 18972,
+      "totalStars": 40972,
+      "forks": 3540,
       "license": "MIT",
-      "pushedAt": "12/25/2026 04:29:40",
+      "pushedAt": "12/26/2026 04:28:48",
       "tags": [
         "agent",
         "llm",
@@ -881,9 +881,9 @@
       ],
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
-      "starsGained": 17222,
-      "totalStars": 146062,
-      "forks": 15618,
+      "starsGained": 17655,
+      "totalStars": 146424,
+      "forks": 15630,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -943,9 +943,9 @@
       ],
       "homepage": "",
       "language": "Python",
-      "starsGained": 13821,
-      "totalStars": 87478,
-      "forks": 7781,
+      "starsGained": 13118,
+      "totalStars": 87666,
+      "forks": 7794,
       "license": "MIT",
       "pushedAt": "12/25/2026 06:28:21",
       "tags": [
@@ -1003,11 +1003,11 @@
       ],
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
-      "starsGained": 10117,
-      "totalStars": 44414,
-      "forks": 2923,
+      "starsGained": 10252,
+      "totalStars": 44524,
+      "forks": 2929,
       "license": "NOASSERTION",
-      "pushedAt": "12/25/2026 07:42:37",
+      "pushedAt": "12/26/2026 03:25:16",
       "tags": [
         "agent",
         "llm",
@@ -1041,35 +1041,22 @@
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
       "description": "The Open Standard for Generative UI",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "homepage": "https://www.openui.com",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
-      "starsGained": 9800,
-      "totalStars": 25473,
-      "forks": 1675,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 11:21:53",
+      "starsGained": 10163,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
-        "llm",
         "generation"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
@@ -1078,8 +1065,7 @@
           "核心线索：The Open Standard for Generative UI"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1093,19 +1079,19 @@
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 8651,
-      "totalStars": 27685,
-      "forks": 3041,
+      "starsGained": 8439,
+      "totalStars": 0,
+      "forks": 0,
       "license": "",
-      "pushedAt": "12/25/2026 04:01:56",
+      "pushedAt": "",
       "tags": [
         "agent"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Cursor plugins",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
@@ -1115,50 +1101,6 @@
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "jesdga95",
-      "repo": "basalt",
-      "fullName": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "topics": [
-        "blackwell",
-        "cuda",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "nvidia"
-      ],
-      "homepage": "https://basaltllm.com",
-      "language": "C++",
-      "starsGained": 7833,
-      "totalStars": 9887,
-      "forks": 1712,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 08:38:23",
-      "tags": [
-        "llm",
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "featurePoints": [
-          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：Qwen3.6-35B-A3B is deprecated and requires -DBASALTMODELS=qwen35moe. The following example builds only its successor’s architecture, qwen4exp."
         ]
       }
     },
@@ -1193,11 +1135,11 @@
       ],
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
-      "starsGained": 7830,
-      "totalStars": 27030,
-      "forks": 2550,
+      "starsGained": 7999,
+      "totalStars": 27170,
+      "forks": 2561,
       "license": "Apache-2.0",
-      "pushedAt": "12/25/2026 10:37:50",
+      "pushedAt": "12/26/2026 05:14:49",
       "tags": [
         "agent",
         "llm",
@@ -1220,6 +1162,50 @@
         "scenarioPoints": [
           "适合企业知识库、资料检索、文档问答和 RAG 原型验证。",
           "适用线索：Getting started takes three steps: pick a chat app, choose an AI, and send a test message."
+        ]
+      }
+    },
+    {
+      "owner": "jesdga95",
+      "repo": "basalt",
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "homepage": "https://basaltllm.com",
+      "language": "C++",
+      "starsGained": 7891,
+      "totalStars": 10067,
+      "forks": 1743,
+      "license": "MIT",
+      "pushedAt": "12/26/2026 05:39:34",
+      "tags": [
+        "llm",
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "featurePoints": [
+          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "可按 README 示例落地：Qwen3.6-35B-A3B is deprecated and requires -DBASALTMODELS=qwen35moe. The following example builds only its successor’s architecture, qwen4exp."
         ]
       }
     }
