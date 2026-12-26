@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-26T05:39:48.3253102+00:00",
+  "generatedAt": "2026-12-26T07:12:07.4317400+00:00",
   "weekly": [
     {
       "owner": "Leonxlnx",
@@ -20,8 +20,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 9306,
-      "totalStars": 13106,
-      "forks": 815,
+      "totalStars": 13168,
+      "forks": 818,
       "license": "MIT",
       "pushedAt": "12/19/2026 21:40:49",
       "tags": [
@@ -60,8 +60,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 4978,
-      "totalStars": 11808,
-      "forks": 1092,
+      "totalStars": 11880,
+      "forks": 1096,
       "license": "MIT",
       "pushedAt": "12/25/2026 23:09:28",
       "tags": [
@@ -112,10 +112,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://anarlog.so",
       "language": "Rust",
       "starsGained": 4169,
-      "totalStars": 14515,
+      "totalStars": 14530,
       "forks": 1068,
       "license": "MIT",
-      "pushedAt": "12/26/2026 05:38:36",
+      "pushedAt": "12/26/2026 06:45:46",
       "tags": [
         "agent",
         "multimodal"
@@ -161,8 +161,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://vibetrading.wiki/",
       "language": "Python",
       "starsGained": 3482,
-      "totalStars": 43768,
-      "forks": 6870,
+      "totalStars": 43782,
+      "forks": 6876,
       "license": "MIT",
       "pushedAt": "12/24/2026 16:55:41",
       "tags": [
@@ -219,8 +219,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://aaskills.tech/",
       "language": "Python",
       "starsGained": 3351,
-      "totalStars": 55087,
-      "forks": 7884,
+      "totalStars": 55099,
+      "forks": 7886,
       "license": "MIT",
       "pushedAt": "12/25/2026 19:39:56",
       "tags": [
@@ -280,10 +280,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://linkedin.com/in/shanraisshan",
       "language": "HTML",
       "starsGained": 2788,
-      "totalStars": 75952,
+      "totalStars": 75962,
       "forks": 7339,
       "license": "MIT",
-      "pushedAt": "12/26/2026 05:38:51",
+      "pushedAt": "12/26/2026 06:32:13",
       "tags": [
         "agent",
         "llm",
@@ -327,8 +327,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://discord.gg/uVch4puUCs",
       "language": "Python",
       "starsGained": 2675,
-      "totalStars": 13269,
-      "forks": 1944,
+      "totalStars": 13277,
+      "forks": 1945,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 20:49:28",
       "tags": [
@@ -372,8 +372,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "C++",
       "starsGained": 2137,
-      "totalStars": 12823,
-      "forks": 1344,
+      "totalStars": 12829,
+      "forks": 1345,
       "license": "MIT",
       "pushedAt": "12/25/2026 06:24:54",
       "tags": [
@@ -412,8 +412,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "language": "Python",
       "starsGained": 1810,
-      "totalStars": 8240,
-      "forks": 812,
+      "totalStars": 8246,
+      "forks": 813,
       "license": "Apache-2.0",
       "pushedAt": "12/18/2026 16:38:38",
       "tags": [
@@ -471,7 +471,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.hexstrike.com/",
       "language": "Python",
       "starsGained": 1690,
-      "totalStars": 16889,
+      "totalStars": 16899,
       "forks": 3417,
       "license": "MIT",
       "pushedAt": "08/03/2026 14:33:09",
@@ -526,7 +526,7 @@ window.GITHUB_AI_TRENDS = {
       "language": "Rust",
       "starsGained": 1435,
       "totalStars": 24110,
-      "forks": 2815,
+      "forks": 2814,
       "license": "MIT",
       "pushedAt": "12/26/2026 03:22:43",
       "tags": [
@@ -573,8 +573,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://transitions.dev/",
       "language": "HTML",
       "starsGained": 1047,
-      "totalStars": 8074,
-      "forks": 375,
+      "totalStars": 8087,
+      "forks": 376,
       "license": "NOASSERTION",
       "pushedAt": "12/24/2026 17:08:15",
       "tags": [
@@ -607,35 +607,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/stablyai/orca",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "topics": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
-      ],
-      "homepage": "https://orca.dev",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
       "starsGained": 76589,
-      "totalStars": 213797,
-      "forks": 13922,
-      "license": "MIT",
-      "pushedAt": "12/26/2026 05:39:44",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm"
@@ -643,19 +622,17 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "macOS (Homebrew)",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "projectIntro": "该项目的 GitHub 简介是：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+          "核心线索：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
         ],
         "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -666,26 +643,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "homepage": "go.chimneys.ai",
+      "topics": [],
+      "homepage": "",
       "language": "Dart",
       "starsGained": 47045,
-      "totalStars": 78212,
-      "forks": 3259,
-      "license": "AGPL-3.0",
-      "pushedAt": "12/24/2026 19:10:15",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm"
@@ -752,45 +717,23 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/BaaRai/ARTEX",
       "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Go",
       "starsGained": 32473,
-      "totalStars": 53017,
-      "forks": 19076,
-      "license": "AGPL-3.0",
-      "pushedAt": "12/26/2026 04:34:30",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
-        "llm",
         "ml"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "ARTEX",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -799,8 +742,7 @@ window.GITHUB_AI_TRENDS = {
           "核心线索：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：On Docker Desktop for Windows or macOS, add the Desktop overlay so agent isolation holds:"
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -811,31 +753,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "avatarUrl": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "topics": [],
+      "homepage": "",
       "language": "Python",
       "starsGained": 18972,
-      "totalStars": 40972,
-      "forks": 3540,
-      "license": "MIT",
-      "pushedAt": "12/26/2026 04:28:48",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm",
@@ -844,8 +769,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "claude-bughunter",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "security-scanner",
         "zhTitle": "AI Agent 技能安全扫描器",
         "zhIntro": "用于扫描 AI Agent 技能中的漏洞、恶意模式和安全风险，帮助判断第三方技能是否值得安装和执行。",
@@ -856,8 +781,7 @@ window.GITHUB_AI_TRENDS = {
           "可查询漏洞数据源，帮助发现依赖或代码中的已知安全问题。"
         ],
         "scenarioPoints": [
-          "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。",
-          "适用线索：Option A — install as a Claude Code plugin (recommended). From inside Claude Code:"
+          "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。"
         ]
       }
     },
@@ -868,24 +792,14 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "topics": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "homepage": "https://getdesign.md/design-md-pro",
+      "topics": [],
+      "homepage": "",
       "language": "",
       "starsGained": 17655,
-      "totalStars": 146424,
-      "forks": 15630,
-      "license": "MIT",
-      "pushedAt": "12/21/2026 15:13:32",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "coding",
@@ -895,8 +809,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Awesome DESIGN.md",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -907,8 +821,7 @@ window.GITHUB_AI_TRENDS = {
           "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
         ],
         "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：Copy a site's DESIGN.md into your project root"
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
         ]
       }
     },
@@ -919,45 +832,22 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/mvanhorn/last30days-skill",
       "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "artificial-intelligence",
-        "automation",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "dsh-plugin",
-        "instagram",
-        "llms",
-        "mcp-server",
-        "openclaw",
-        "osint",
-        "python3",
-        "reddit",
-        "tiktok",
-        "twitter",
-        "youtube"
-      ],
+      "topics": [],
       "homepage": "",
       "language": "Python",
       "starsGained": 13118,
-      "totalStars": 87666,
-      "forks": 7794,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 06:28:21",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
-        "llm",
-        "learning"
+        "agent"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "/last30days",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "trend-research",
         "zhTitle": "近 30 天热点研究技能",
         "zhIntro": "让 AI Agent 围绕一个主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页内容，并整理近期真实讨论与趋势结论。",
@@ -979,46 +869,24 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/mksglu/context-mode",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "topics": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "openclaw",
-        "opencode",
-        "pi-agent",
-        "skills",
-        "zed-extension"
-      ],
-      "homepage": "https://contextmode.ai/engine",
+      "topics": [],
+      "homepage": "",
       "language": "JavaScript",
       "starsGained": 10252,
-      "totalStars": 44524,
-      "forks": 2929,
-      "license": "NOASSERTION",
-      "pushedAt": "12/26/2026 03:25:16",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
         "llm",
-        "coding",
-        "learning"
+        "coding"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Context Mode",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "context-compression",
         "zhTitle": "LLM 上下文压缩工具",
         "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
@@ -1029,8 +897,7 @@ window.GITHUB_AI_TRENDS = {
           "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
         ],
         "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
-          "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
+          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。"
         ]
       }
     },
@@ -1111,57 +978,32 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/langbot-app/LangBot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "homepage": "https://space.langbot.app/cloud",
+      "topics": [],
+      "homepage": "",
       "language": "Python",
       "starsGained": 7999,
-      "totalStars": 27170,
-      "forks": 2561,
-      "license": "Apache-2.0",
-      "pushedAt": "12/26/2026 05:14:49",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
         "agent",
-        "llm",
-        "rag"
+        "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
+        "source": "metadata",
         "readmeTitle": "",
-        "category": "rag-search",
-        "zhTitle": "RAG / 语义检索工具",
-        "zhIntro": "围绕向量索引、语义搜索、知识库或文档问答构建检索能力，让大模型更方便使用外部知识。",
-        "projectIntro": "围绕向量索引、语义搜索、知识库或文档问答构建检索能力，让大模型更方便使用外部知识。",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "projectIntro": "该项目的 GitHub 简介是：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "featurePoints": [
-          "支持向量、语义搜索、知识库或文档检索相关能力。",
-          "可作为 RAG 管道中的索引、召回或知识组织组件。",
-          "帮助把外部资料转成大模型可查询的上下文。"
+          "核心线索：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
         ],
         "scenarioPoints": [
-          "适合企业知识库、资料检索、文档问答和 RAG 原型验证。",
-          "适用线索：Getting started takes three steps: pick a chat app, choose an AI, and send a test message."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1172,29 +1014,21 @@ window.GITHUB_AI_TRENDS = {
       "url": "https://github.com/jesdga95/basalt",
       "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "topics": [
-        "blackwell",
-        "cuda",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "nvidia"
-      ],
-      "homepage": "https://basaltllm.com",
+      "topics": [],
+      "homepage": "",
       "language": "C++",
       "starsGained": 7891,
-      "totalStars": 10067,
-      "forks": 1743,
-      "license": "MIT",
-      "pushedAt": "12/26/2026 05:39:34",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "llm",
         "ml"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
+        "source": "metadata",
         "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
@@ -1204,8 +1038,7 @@ window.GITHUB_AI_TRENDS = {
           "核心线索：Local inference engine optimized for NVIDIA Blackwell"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：Qwen3.6-35B-A3B is deprecated and requires -DBASALTMODELS=qwen35moe. The following example builds only its successor’s architecture, qwen4exp."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     }
