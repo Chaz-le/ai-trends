@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-28T07:59:33.6920744+00:00",
+  "generatedAt": "2026-12-28T12:58:28.0551813+00:00",
   "weekly": [
     {
       "owner": "Leonxlnx",
@@ -20,8 +20,8 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 8024,
-      "totalStars": 14737,
-      "forks": 933,
+      "totalStars": 14920,
+      "forks": 941,
       "license": "MIT",
       "pushedAt": "12/26/2026 18:28:23",
       "tags": [
@@ -50,6 +50,67 @@
       }
     },
     {
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "homepage": "https://www.uupm.cc/",
+      "language": "Python",
+      "starsGained": 7935,
+      "totalStars": 174329,
+      "forks": 18070,
+      "license": "MIT",
+      "pushedAt": "12/27/2026 22:07:15",
+      "tags": [
+        "agent",
+        "llm",
+        "coding",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "UI UX Pro Max",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：GitHub Copilot: Discovers Agent Skills from .github/skills//SKILL.md (or /.copilot/skills/ globally). Workspace-level guidance is provided via .github/copilot-instructions.md."
+        ]
+      }
+    },
+    {
       "owner": "kalil0321",
       "repo": "reverse-api-engineer",
       "fullName": "kalil0321/reverse-api-engineer",
@@ -60,10 +121,10 @@
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 7331,
-      "totalStars": 14202,
-      "forks": 1324,
+      "totalStars": 14373,
+      "forks": 1341,
       "license": "MIT",
-      "pushedAt": "12/28/2026 01:07:34",
+      "pushedAt": "12/28/2026 10:44:30",
       "tags": [
         "agent",
         "llm"
@@ -103,8 +164,8 @@
       "homepage": "https://google.github.io/GNM/",
       "language": "Python",
       "starsGained": 6797,
-      "totalStars": 10801,
-      "forks": 997,
+      "totalStars": 10899,
+      "forks": 1013,
       "license": "Apache-2.0",
       "pushedAt": "12/21/2026 22:18:10",
       "tags": [
@@ -148,8 +209,8 @@
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 4365,
-      "totalStars": 21775,
-      "forks": 2894,
+      "totalStars": 22162,
+      "forks": 2928,
       "license": "MIT",
       "pushedAt": "12/28/2026 03:37:45",
       "tags": [
@@ -194,10 +255,10 @@
       "homepage": "https://openhack.com",
       "language": "TypeScript",
       "starsGained": 3707,
-      "totalStars": 6329,
-      "forks": 951,
+      "totalStars": 6374,
+      "forks": 955,
       "license": "AGPL-3.0",
-      "pushedAt": "12/27/2026 16:37:11",
+      "pushedAt": "12/28/2026 10:07:32",
       "tags": [
         "agent",
         "llm"
@@ -244,10 +305,10 @@
       "homepage": "https://anarlog.so",
       "language": "Rust",
       "starsGained": 3474,
-      "totalStars": 15011,
+      "totalStars": 15044,
       "forks": 1103,
       "license": "MIT",
-      "pushedAt": "12/28/2026 07:57:42",
+      "pushedAt": "12/28/2026 12:54:53",
       "tags": [
         "agent",
         "multimodal"
@@ -293,8 +354,8 @@
       "homepage": "https://vibetrading.wiki/",
       "language": "Python",
       "starsGained": 3217,
-      "totalStars": 44413,
-      "forks": 6960,
+      "totalStars": 44481,
+      "forks": 6970,
       "license": "MIT",
       "pushedAt": "12/27/2026 17:29:53",
       "tags": [
@@ -349,8 +410,8 @@
       "homepage": "https://deeplivecam.net/",
       "language": "Python",
       "starsGained": 2940,
-      "totalStars": 102768,
-      "forks": 14925,
+      "totalStars": 102821,
+      "forks": 14929,
       "license": "AGPL-3.0",
       "pushedAt": "12/27/2026 06:15:11",
       "tags": [
@@ -408,10 +469,10 @@
       "homepage": "https://aaskills.tech/",
       "language": "Python",
       "starsGained": 2930,
-      "totalStars": 55553,
-      "forks": 7957,
+      "totalStars": 55635,
+      "forks": 7966,
       "license": "MIT",
-      "pushedAt": "12/27/2026 22:24:52",
+      "pushedAt": "12/28/2026 10:02:03",
       "tags": [
         "agent",
         "llm",
@@ -454,8 +515,8 @@
       "homepage": "https://discord.gg/uVch4puUCs",
       "language": "Python",
       "starsGained": 2921,
-      "totalStars": 13541,
-      "forks": 1974,
+      "totalStars": 13573,
+      "forks": 1977,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 20:49:28",
       "tags": [
@@ -499,8 +560,8 @@
       "homepage": "",
       "language": "C++",
       "starsGained": 2004,
-      "totalStars": 13002,
-      "forks": 1361,
+      "totalStars": 13020,
+      "forks": 1365,
       "license": "MIT",
       "pushedAt": "12/25/2026 06:24:54",
       "tags": [
@@ -518,51 +579,6 @@
         "projectIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
         "featurePoints": [
           "核心线索： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "Jakubantalik",
-      "repo": "transitions.dev",
-      "fullName": "Jakubantalik/transitions.dev",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14873517?s=40&v=4",
-      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-      "topics": [
-        "design",
-        "motion",
-        "motionskill",
-        "product",
-        "skill",
-        "ui-design",
-        "ux",
-        "ux-design"
-      ],
-      "homepage": "https://transitions.dev/",
-      "language": "HTML",
-      "starsGained": 1326,
-      "totalStars": 8437,
-      "forks": 397,
-      "license": "NOASSERTION",
-      "pushedAt": "12/27/2026 10:01:49",
-      "tags": [
-        "agent",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Transitions.dev",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-        "projectIntro": "该项目的 GitHub 简介是：UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-        "featurePoints": [
-          "核心线索：UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow."
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
@@ -603,10 +619,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 75708,
-      "totalStars": 218319,
-      "forks": 14248,
+      "totalStars": 219030,
+      "forks": 14285,
       "license": "MIT",
-      "pushedAt": "12/28/2026 07:56:43",
+      "pushedAt": "12/28/2026 12:55:52",
       "tags": [
         "agent",
         "llm"
@@ -637,14 +653,26 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "go.chimneys.ai",
       "language": "Dart",
       "starsGained": 50250,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 82801,
+      "forks": 3443,
+      "license": "AGPL-3.0",
+      "pushedAt": "12/28/2026 08:03:07",
       "tags": [
         "agent",
         "llm"
@@ -652,7 +680,7 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
+        "source": "readme",
         "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
@@ -700,8 +728,8 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 31941,
-      "totalStars": 55495,
-      "forks": 19849,
+      "totalStars": 55816,
+      "forks": 19958,
       "license": "AGPL-3.0",
       "pushedAt": "12/28/2026 05:47:31",
       "tags": [
@@ -728,6 +756,57 @@
       }
     },
     {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "homepage": "https://decepticon.red",
+      "language": "Python",
+      "starsGained": 19962,
+      "totalStars": 26907,
+      "forks": 4702,
+      "license": "Apache-2.0",
+      "pushedAt": "12/28/2026 12:44:25",
+      "tags": [
+        "agent",
+        "llm",
+        "generation"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "projectIntro": "该项目的 GitHub 简介是：Autonomous Hacking Agent for Red Team",
+        "featurePoints": [
+          "核心线索：Autonomous Hacking Agent for Red Team"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "VoltAgent",
       "repo": "awesome-design-md",
       "fullName": "VoltAgent/awesome-design-md",
@@ -748,8 +827,8 @@
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 18300,
-      "totalStars": 147456,
-      "forks": 15694,
+      "totalStars": 147581,
+      "forks": 15698,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -822,15 +901,28 @@
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
       "description": "The Open Standard for Generative UI",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 11767,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 27856,
+      "forks": 1814,
+      "license": "MIT",
+      "pushedAt": "12/28/2026 03:39:16",
       "tags": [
+        "agent",
+        "llm",
         "generation"
       ],
       "zhSummary": "",
@@ -882,8 +974,8 @@
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 10519,
-      "totalStars": 44923,
-      "forks": 2959,
+      "totalStars": 44953,
+      "forks": 2960,
       "license": "NOASSERTION",
       "pushedAt": "12/28/2026 03:29:00",
       "tags": [
@@ -944,10 +1036,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
       "starsGained": 8307,
-      "totalStars": 27560,
-      "forks": 2598,
+      "totalStars": 27617,
+      "forks": 2602,
       "license": "Apache-2.0",
-      "pushedAt": "12/28/2026 07:36:03",
+      "pushedAt": "12/28/2026 12:57:30",
       "tags": [
         "agent",
         "llm",
@@ -1026,10 +1118,10 @@
       "homepage": "https://basaltllm.com",
       "language": "C++",
       "starsGained": 8194,
-      "totalStars": 10586,
-      "forks": 1835,
+      "totalStars": 10640,
+      "forks": 1842,
       "license": "MIT",
-      "pushedAt": "12/28/2026 06:57:24",
+      "pushedAt": "12/28/2026 12:35:01",
       "tags": [
         "llm",
         "ml"
@@ -1086,50 +1178,6 @@
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
-        ]
-      }
-    },
-    {
-      "owner": "p-e-w",
-      "repo": "heretic",
-      "fullName": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "topics": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "homepage": "https://heretic-project.org",
-      "language": "Python",
-      "starsGained": 6906,
-      "totalStars": 50134,
-      "forks": 11465,
-      "license": "AGPL-3.0",
-      "pushedAt": "11/28/2026 10:32:25",
-      "tags": [
-        "llm",
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information.",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "projectIntro": "该项目的 GitHub 简介是：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "featurePoints": [
-          "核心线索：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     }
