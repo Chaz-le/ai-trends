@@ -1,54 +1,7 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-28T12:58:28.0551813+00:00",
+  "generatedAt": "2026-12-29T06:56:03.1201673+00:00",
   "weekly": [
-    {
-      "owner": "Leonxlnx",
-      "repo": "cinetic",
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
-      ],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 8024,
-      "totalStars": 14920,
-      "forks": 941,
-      "license": "MIT",
-      "pushedAt": "12/26/2026 18:28:23",
-      "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
-        ],
-        "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
-        ]
-      }
-    },
     {
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
@@ -79,11 +32,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.uupm.cc/",
       "language": "Python",
-      "starsGained": 7935,
-      "totalStars": 174329,
-      "forks": 18070,
+      "starsGained": 8272,
+      "totalStars": 175087,
+      "forks": 18126,
       "license": "MIT",
-      "pushedAt": "12/27/2026 22:07:15",
+      "pushedAt": "12/29/2026 04:06:52",
       "tags": [
         "agent",
         "llm",
@@ -120,11 +73,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://reverseapi.dev",
       "language": "Python",
-      "starsGained": 7331,
-      "totalStars": 14373,
-      "forks": 1341,
+      "starsGained": 7825,
+      "totalStars": 14889,
+      "forks": 1401,
       "license": "MIT",
-      "pushedAt": "12/28/2026 10:44:30",
+      "pushedAt": "12/28/2026 15:27:28",
       "tags": [
         "agent",
         "llm"
@@ -149,42 +102,49 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "google",
-      "repo": "GNM",
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "topics": [
-        "3dmm",
-        "digital-human",
-        "gnm",
-        "parametric-model"
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
       ],
-      "homepage": "https://google.github.io/GNM/",
-      "language": "Python",
-      "starsGained": 6797,
-      "totalStars": 10899,
-      "forks": 1013,
-      "license": "Apache-2.0",
-      "pushedAt": "12/21/2026 22:18:10",
+      "homepage": "",
+      "language": "TypeScript",
+      "starsGained": 6968,
+      "totalStars": 15375,
+      "forks": 971,
+      "license": "MIT",
+      "pushedAt": "12/26/2026 18:28:23",
       "tags": [
-        "ml"
+        "agent",
+        "llm",
+        "coding",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
         "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "projectIntro": "该项目的 GitHub 简介是：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
         "featurePoints": [
-          "核心线索：An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -208,11 +168,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
-      "starsGained": 4365,
-      "totalStars": 22162,
-      "forks": 2928,
+      "starsGained": 6163,
+      "totalStars": 23008,
+      "forks": 2993,
       "license": "MIT",
-      "pushedAt": "12/28/2026 03:37:45",
+      "pushedAt": "12/29/2026 00:02:40",
       "tags": [
         "agent",
         "llm"
@@ -236,99 +196,42 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "openhackai",
-      "repo": "OpenHack",
-      "fullName": "openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
-      "description": "The #1 Open Source Pentest Harness",
+      "owner": "google",
+      "repo": "GNM",
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "topics": [
-        "agents",
-        "ai",
-        "cybersecurity",
-        "hacking",
-        "llm",
-        "pentest",
-        "sast",
-        "security"
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
       ],
-      "homepage": "https://openhack.com",
-      "language": "TypeScript",
-      "starsGained": 3707,
-      "totalStars": 6374,
-      "forks": 955,
-      "license": "AGPL-3.0",
-      "pushedAt": "12/28/2026 10:07:32",
+      "homepage": "https://google.github.io/GNM/",
+      "language": "Python",
+      "starsGained": 5340,
+      "totalStars": 11174,
+      "forks": 1030,
+      "license": "Apache-2.0",
+      "pushedAt": "12/21/2026 22:18:10",
       "tags": [
-        "agent",
-        "llm"
+        "ml"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "OpenHack",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：The #1 Open Source Pentest Harness",
-        "projectIntro": "该项目的 GitHub 简介是：The #1 Open Source Pentest Harness",
+        "zhIntro": "该项目的 GitHub 简介是：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "projectIntro": "该项目的 GitHub 简介是：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "featurePoints": [
-          "核心线索：The #1 Open Source Pentest Harness"
+          "核心线索：An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
-      "owner": "fastrepl",
-      "repo": "anarlog",
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
-      ],
-      "homepage": "https://anarlog.so",
-      "language": "Rust",
-      "starsGained": 3474,
-      "totalStars": 15044,
-      "forks": 1103,
-      "license": "MIT",
-      "pushedAt": "12/28/2026 12:54:53",
-      "tags": [
-        "agent",
-        "multimodal"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "or",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
-        ],
-        "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -353,11 +256,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://vibetrading.wiki/",
       "language": "Python",
-      "starsGained": 3217,
-      "totalStars": 44481,
-      "forks": 6970,
+      "starsGained": 3228,
+      "totalStars": 44692,
+      "forks": 6984,
       "license": "MIT",
-      "pushedAt": "12/27/2026 17:29:53",
+      "pushedAt": "12/29/2026 05:57:44",
       "tags": [
         "agent",
         "llm"
@@ -377,6 +280,56 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
           "适用线索：The same drawdown.episodes data is saved in artifacts/riskxray.json, summarized in artifacts/riskxray.md, and returned by the portfolioriskxray Agent/MCP tool."
+        ]
+      }
+    },
+    {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "gemini",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-generator"
+      ],
+      "homepage": "",
+      "language": "Python",
+      "starsGained": 3153,
+      "totalStars": 11479,
+      "forks": 958,
+      "license": "MIT",
+      "pushedAt": "12/28/2026 13:38:02",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Agent Sprite Forge",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：1. Install. In Claude Code, as a plugin:"
         ]
       }
     },
@@ -409,9 +362,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://deeplivecam.net/",
       "language": "Python",
-      "starsGained": 2940,
-      "totalStars": 102821,
-      "forks": 14929,
+      "starsGained": 2978,
+      "totalStars": 103041,
+      "forks": 14942,
       "license": "AGPL-3.0",
       "pushedAt": "12/27/2026 06:15:11",
       "tags": [
@@ -438,12 +391,109 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "fastrepl",
+      "repo": "anarlog",
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "homepage": "https://anarlog.so",
+      "language": "Rust",
+      "starsGained": 2923,
+      "totalStars": 15218,
+      "forks": 1108,
+      "license": "MIT",
+      "pushedAt": "12/29/2026 06:53:39",
+      "tags": [
+        "agent",
+        "multimodal"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "or",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "fullName": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
+      "description": "The #1 Open Source Pentest Harness",
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "homepage": "https://openhack.com",
+      "language": "TypeScript",
+      "starsGained": 2828,
+      "totalStars": 6533,
+      "forks": 979,
+      "license": "AGPL-3.0",
+      "pushedAt": "12/28/2026 13:21:50",
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "OpenHack",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：The #1 Open Source Pentest Harness",
+        "projectIntro": "该项目的 GitHub 简介是：The #1 Open Source Pentest Harness",
+        "featurePoints": [
+          "核心线索：The #1 Open Source Pentest Harness"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "sickn33",
       "repo": "agentic-awesome-skills",
       "fullName": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "topics": [
         "agent-skills",
         "agentic-skills",
@@ -468,11 +518,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://aaskills.tech/",
       "language": "Python",
-      "starsGained": 2930,
-      "totalStars": 55635,
-      "forks": 7966,
+      "starsGained": 2473,
+      "totalStars": 55824,
+      "forks": 7987,
       "license": "MIT",
-      "pushedAt": "12/28/2026 10:02:03",
+      "pushedAt": "12/29/2026 00:46:03",
       "tags": [
         "agent",
         "llm",
@@ -514,9 +564,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://discord.gg/uVch4puUCs",
       "language": "Python",
-      "starsGained": 2921,
-      "totalStars": 13573,
-      "forks": 1977,
+      "starsGained": 2314,
+      "totalStars": 13678,
+      "forks": 1990,
       "license": "Apache-2.0",
       "pushedAt": "12/22/2026 20:49:28",
       "tags": [
@@ -540,48 +590,6 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合在安装第三方 Claude Code、Codex 或其他 Agent 技能前做安全检查。",
           "可按 README 示例落地：-spec probes.promptinject will use only the PromptInject framework's methods, for example."
-        ]
-      }
-    },
-    {
-      "owner": "deepseek-ai",
-      "repo": "3FS",
-      "fullName": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "topics": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
-      ],
-      "homepage": "",
-      "language": "C++",
-      "starsGained": 2004,
-      "totalStars": 13020,
-      "forks": 1365,
-      "license": "MIT",
-      "pushedAt": "12/25/2026 06:24:54",
-      "tags": [
-        "agent",
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Fire-Flyer File System (3FS)",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "projectIntro": "该项目的 GitHub 简介是： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "featurePoints": [
-          "核心线索： A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     }
@@ -618,11 +626,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 75708,
-      "totalStars": 219030,
-      "forks": 14285,
+      "starsGained": 76969,
+      "totalStars": 221067,
+      "forks": 14408,
       "license": "MIT",
-      "pushedAt": "12/28/2026 12:55:52",
+      "pushedAt": "12/29/2026 06:56:14",
       "tags": [
         "agent",
         "llm"
@@ -668,11 +676,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "go.chimneys.ai",
       "language": "Dart",
-      "starsGained": 50250,
-      "totalStars": 82801,
-      "forks": 3443,
+      "starsGained": 51425,
+      "totalStars": 83832,
+      "forks": 3482,
       "license": "AGPL-3.0",
-      "pushedAt": "12/28/2026 08:03:07",
+      "pushedAt": "12/29/2026 04:09:02",
       "tags": [
         "agent",
         "llm"
@@ -727,11 +735,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 31941,
-      "totalStars": 55816,
-      "forks": 19958,
+      "starsGained": 32080,
+      "totalStars": 56868,
+      "forks": 20373,
       "license": "AGPL-3.0",
-      "pushedAt": "12/28/2026 05:47:31",
+      "pushedAt": "12/29/2026 06:32:50",
       "tags": [
         "agent",
         "llm",
@@ -779,11 +787,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://decepticon.red",
       "language": "Python",
-      "starsGained": 19962,
-      "totalStars": 26907,
-      "forks": 4702,
+      "starsGained": 20027,
+      "totalStars": 28781,
+      "forks": 5065,
       "license": "Apache-2.0",
-      "pushedAt": "12/28/2026 12:44:25",
+      "pushedAt": "12/29/2026 06:32:41",
       "tags": [
         "agent",
         "llm",
@@ -826,9 +834,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
-      "starsGained": 18300,
-      "totalStars": 147581,
-      "forks": 15698,
+      "starsGained": 18612,
+      "totalStars": 148161,
+      "forks": 15730,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -858,6 +866,41 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+      "description": "The Open Standard for Generative UI",
+      "topics": [],
+      "homepage": "",
+      "language": "TypeScript",
+      "starsGained": 12373,
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
+      "tags": [
+        "generation"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "metadata",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
+        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
+        "featurePoints": [
+          "核心线索：The Open Standard for Generative UI"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "mvanhorn",
       "repo": "last30days-skill",
       "fullName": "mvanhorn/last30days-skill",
@@ -867,7 +910,7 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "Python",
-      "starsGained": 12262,
+      "starsGained": 12086,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -891,54 +934,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合做产品调研、竞品观察、热点复盘、市场信号收集和会议前背景梳理。"
-        ]
-      }
-    },
-    {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
-      "description": "The Open Standard for Generative UI",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "homepage": "https://www.openui.com",
-      "language": "TypeScript",
-      "starsGained": 11767,
-      "totalStars": 27856,
-      "forks": 1814,
-      "license": "MIT",
-      "pushedAt": "12/28/2026 03:39:16",
-      "tags": [
-        "agent",
-        "llm",
-        "generation"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "featurePoints": [
-          "核心线索：The Open Standard for Generative UI"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -973,11 +968,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
-      "starsGained": 10519,
-      "totalStars": 44953,
-      "forks": 2960,
+      "starsGained": 10685,
+      "totalStars": 45079,
+      "forks": 2964,
       "license": "NOASSERTION",
-      "pushedAt": "12/28/2026 03:29:00",
+      "pushedAt": "12/29/2026 03:33:18",
       "tags": [
         "agent",
         "llm",
@@ -1035,11 +1030,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://space.langbot.app/cloud",
       "language": "Python",
-      "starsGained": 8307,
-      "totalStars": 27617,
-      "forks": 2602,
+      "starsGained": 8515,
+      "totalStars": 27762,
+      "forks": 2616,
       "license": "Apache-2.0",
-      "pushedAt": "12/28/2026 12:57:30",
+      "pushedAt": "12/29/2026 06:48:39",
       "tags": [
         "agent",
         "llm",
@@ -1066,6 +1061,50 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
+      "owner": "jesdga95",
+      "repo": "basalt",
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "homepage": "https://basaltllm.com",
+      "language": "C++",
+      "starsGained": 8430,
+      "totalStars": 10837,
+      "forks": 1883,
+      "license": "MIT",
+      "pushedAt": "12/29/2026 02:42:31",
+      "tags": [
+        "llm",
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
+        "featurePoints": [
+          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
+          "可按 README 示例落地：This README follows main. For example, Hy4.1-flash support arrived after v0.11.0."
+        ]
+      }
+    },
+    {
       "owner": "cursor",
       "repo": "plugins",
       "fullName": "cursor/plugins",
@@ -1075,7 +1114,7 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 8280,
+      "starsGained": 8325,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -1101,50 +1140,6 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "jesdga95",
-      "repo": "basalt",
-      "fullName": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "topics": [
-        "blackwell",
-        "cuda",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "nvidia"
-      ],
-      "homepage": "https://basaltllm.com",
-      "language": "C++",
-      "starsGained": 8194,
-      "totalStars": 10640,
-      "forks": 1842,
-      "license": "MIT",
-      "pushedAt": "12/28/2026 12:35:01",
-      "tags": [
-        "llm",
-        "ml"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "projectIntro": "该项目的 GitHub 简介是：Local inference engine optimized for NVIDIA Blackwell",
-        "featurePoints": [
-          "核心线索：Local inference engine optimized for NVIDIA Blackwell"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "可按 README 示例落地：This README follows main. For example, Hy4.1-flash support arrived after v0.11.0."
-        ]
-      }
-    },
-    {
       "owner": "shanraisshan",
       "repo": "claude-code-best-practice",
       "fullName": "shanraisshan/claude-code-best-practice",
@@ -1154,7 +1149,7 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "HTML",
-      "starsGained": 7088,
+      "starsGained": 7323,
       "totalStars": 0,
       "forks": 0,
       "license": "",
