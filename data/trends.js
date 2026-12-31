@@ -1,7 +1,57 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2026-12-31T07:54:21.6681160+00:00",
+  "generatedAt": "2026-12-31T12:13:00.2003177+00:00",
   "weekly": [
+    {
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "go.chimneys.ai",
+      "language": "Dart",
+      "starsGained": 15456,
+      "totalStars": 86806,
+      "forks": 3578,
+      "license": "AGPL-3.0",
+      "pushedAt": "12/30/2026 18:43:01",
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
+        ]
+      }
+    },
     {
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
@@ -33,8 +83,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.uupm.cc/",
       "language": "Python",
       "starsGained": 8594,
-      "totalStars": 176906,
-      "forks": 18272,
+      "totalStars": 177060,
+      "forks": 18284,
       "license": "MIT",
       "pushedAt": "12/29/2026 04:06:52",
       "tags": [
@@ -88,10 +138,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 8483,
-      "totalStars": 32515,
-      "forks": 5716,
+      "totalStars": 32757,
+      "forks": 5752,
       "license": "Apache-2.0",
-      "pushedAt": "12/31/2026 07:52:41",
+      "pushedAt": "12/31/2026 12:11:23",
       "tags": [
         "agent",
         "llm",
@@ -135,8 +185,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 8288,
-      "totalStars": 24719,
-      "forks": 3181,
+      "totalStars": 24809,
+      "forks": 3191,
       "license": "MIT",
       "pushedAt": "12/31/2026 00:02:23",
       "tags": [
@@ -190,8 +240,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://agent-reach.ai",
       "language": "Python",
       "starsGained": 8092,
-      "totalStars": 131466,
-      "forks": 11788,
+      "totalStars": 131579,
+      "forks": 11798,
       "license": "MIT",
       "pushedAt": "12/28/2026 09:25:09",
       "tags": [
@@ -228,8 +278,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 7506,
-      "totalStars": 16352,
-      "forks": 1509,
+      "totalStars": 16667,
+      "forks": 1547,
       "license": "MIT",
       "pushedAt": "12/28/2026 15:27:28",
       "tags": [
@@ -276,8 +326,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Python",
       "starsGained": 7338,
-      "totalStars": 15222,
-      "forks": 1221,
+      "totalStars": 15498,
+      "forks": 1247,
       "license": "MIT",
       "pushedAt": "12/29/2026 21:19:52",
       "tags": [
@@ -323,8 +373,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 5078,
-      "totalStars": 16569,
-      "forks": 1064,
+      "totalStars": 16678,
+      "forks": 1074,
       "license": "MIT",
       "pushedAt": "12/26/2026 18:28:23",
       "tags": [
@@ -349,44 +399,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
-        ]
-      }
-    },
-    {
-      "owner": "NVIDIA",
-      "repo": "NOCA",
-      "fullName": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/145064993?s=40&v=4",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "topics": [],
-      "homepage": "https://docs.nvidia.com/noca/docs/overview",
-      "language": "Python",
-      "starsGained": 4788,
-      "totalStars": 15081,
-      "forks": 1372,
-      "license": "Apache-2.0",
-      "pushedAt": "12/31/2026 02:30:06",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：At prediction 7, the trajectory records a terminal action that saves the edited photo and checks the file. Selected output from that action, which returned code 0:"
         ]
       }
     },
@@ -420,10 +432,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://opendatalab.github.io/MinerU/",
       "language": "Python",
       "starsGained": 3770,
-      "totalStars": 90060,
-      "forks": 7243,
+      "totalStars": 90224,
+      "forks": 7249,
       "license": "NOASSERTION",
-      "pushedAt": "12/31/2026 06:28:53",
+      "pushedAt": "12/31/2026 09:20:21",
       "tags": [
         "agent",
         "llm",
@@ -481,7 +493,7 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://cccrafts.ai",
       "language": "Python",
       "starsGained": 2790,
-      "totalStars": 9667,
+      "totalStars": 9699,
       "forks": 1233,
       "license": "MIT",
       "pushedAt": "12/29/2026 11:04:26",
@@ -507,63 +519,6 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
-        ]
-      }
-    },
-    {
-      "owner": "hacksider",
-      "repo": "Deep-Live-Cam",
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "topics": [
-        "ai",
-        "ai-deep-fake",
-        "ai-face",
-        "ai-webcam",
-        "artificial-intelligence",
-        "deep-fake",
-        "deepfake",
-        "deepfake-webcam",
-        "faceswap",
-        "fake-webcam",
-        "gan",
-        "real-time-deepfake",
-        "realtime",
-        "realtime-deepfake",
-        "realtime-face-changer",
-        "video-deepfake",
-        "webcam",
-        "webcamera"
-      ],
-      "homepage": "https://deeplivecam.net/",
-      "language": "Python",
-      "starsGained": 2399,
-      "totalStars": 103635,
-      "forks": 14993,
-      "license": "AGPL-3.0",
-      "pushedAt": "12/31/2026 02:57:04",
-      "tags": [
-        "agent"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Ensure you use the installed Python 3.14",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。",
-          "适用线索：Execute python run.py."
         ]
       }
     },
@@ -597,8 +552,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://ai-pose-gallery.anhao.app",
       "language": "TypeScript",
       "starsGained": 2377,
-      "totalStars": 13504,
-      "forks": 3417,
+      "totalStars": 13584,
+      "forks": 3431,
       "license": "MIT",
       "pushedAt": "12/29/2026 09:32:45",
       "tags": [
@@ -610,6 +565,65 @@ window.GITHUB_AI_TRENDS = {
       "insight": {
         "source": "readme",
         "readmeTitle": "AI 角色参考与合成工作台 · 中文版（4合1）",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "fullName": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
+      ],
+      "homepage": "https://renderanything.ai",
+      "language": "TypeScript",
+      "starsGained": 2202,
+      "totalStars": 8986,
+      "forks": 658,
+      "license": "NOASSERTION",
+      "pushedAt": "12/31/2026 12:04:11",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
         "category": "multimodal-generation",
         "zhTitle": "AI 多模态内容生成工具",
         "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
@@ -658,10 +672,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 81784,
-      "totalStars": 227001,
-      "forks": 14826,
+      "totalStars": 227544,
+      "forks": 14874,
       "license": "MIT",
-      "pushedAt": "12/31/2026 07:52:09",
+      "pushedAt": "12/31/2026 12:12:55",
       "tags": [
         "agent",
         "llm"
@@ -708,8 +722,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "go.chimneys.ai",
       "language": "Dart",
       "starsGained": 53636,
-      "totalStars": 86514,
-      "forks": 3574,
+      "totalStars": 86806,
+      "forks": 3578,
       "license": "AGPL-3.0",
       "pushedAt": "12/30/2026 18:43:01",
       "tags": [
@@ -767,10 +781,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "Go",
       "starsGained": 34314,
-      "totalStars": 60212,
-      "forks": 21684,
+      "totalStars": 60469,
+      "forks": 21809,
       "license": "AGPL-3.0",
-      "pushedAt": "12/31/2026 05:24:56",
+      "pushedAt": "12/31/2026 11:18:57",
       "tags": [
         "agent",
         "llm",
@@ -819,10 +833,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 24528,
-      "totalStars": 32515,
-      "forks": 5716,
+      "totalStars": 32757,
+      "forks": 5752,
       "license": "Apache-2.0",
-      "pushedAt": "12/31/2026 07:52:41",
+      "pushedAt": "12/31/2026 12:11:23",
       "tags": [
         "agent",
         "llm",
@@ -866,8 +880,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 20045,
-      "totalStars": 149532,
-      "forks": 15815,
+      "totalStars": 149647,
+      "forks": 15819,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -914,8 +928,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 14739,
-      "totalStars": 16569,
-      "forks": 1064,
+      "totalStars": 16678,
+      "forks": 1074,
       "license": "MIT",
       "pushedAt": "12/26/2026 18:28:23",
       "tags": [
@@ -965,8 +979,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.openui.com",
       "language": "TypeScript",
       "starsGained": 13209,
-      "totalStars": 28928,
-      "forks": 1868,
+      "totalStars": 28987,
+      "forks": 1872,
       "license": "MIT",
       "pushedAt": "12/28/2026 21:05:42",
       "tags": [
@@ -977,8 +991,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
@@ -987,8 +1001,7 @@ window.GITHUB_AI_TRENDS = {
           "核心线索：The Open Standard for Generative UI"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1003,10 +1016,10 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 11475,
-      "totalStars": 33363,
-      "forks": 3545,
+      "totalStars": 33639,
+      "forks": 3572,
       "license": "",
-      "pushedAt": "12/31/2026 07:35:58",
+      "pushedAt": "12/31/2026 08:06:18",
       "tags": [
         "agent"
       ],
@@ -1038,8 +1051,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 11142,
-      "totalStars": 16352,
-      "forks": 1509,
+      "totalStars": 16667,
+      "forks": 1547,
       "license": "MIT",
       "pushedAt": "12/28/2026 15:27:28",
       "tags": [
@@ -1097,8 +1110,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 11002,
-      "totalStars": 45391,
-      "forks": 2983,
+      "totalStars": 45416,
+      "forks": 2985,
       "license": "NOASSERTION",
       "pushedAt": "12/31/2026 03:26:52",
       "tags": [
@@ -1138,8 +1151,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "",
       "language": "JavaScript",
       "starsGained": 9640,
-      "totalStars": 12162,
-      "forks": 753,
+      "totalStars": 12204,
+      "forks": 755,
       "license": "Apache-2.0",
       "pushedAt": "12/24/2026 15:00:21",
       "tags": [
@@ -1189,8 +1202,8 @@ window.GITHUB_AI_TRENDS = {
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 9290,
-      "totalStars": 24719,
-      "forks": 3181,
+      "totalStars": 24809,
+      "forks": 3191,
       "license": "MIT",
       "pushedAt": "12/31/2026 00:02:23",
       "tags": [
