@@ -1,57 +1,7 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2027-01-01T08:07:58.7740885+00:00",
+  "generatedAt": "2027-01-01T12:42:31.8777270+00:00",
   "weekly": [
-    {
-      "owner": "ccch1mneyyy",
-      "repo": "dsh-Go",
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "homepage": "go.chimneys.ai",
-      "language": "Dart",
-      "starsGained": 13294,
-      "totalStars": 87809,
-      "forks": 3617,
-      "license": "AGPL-3.0",
-      "pushedAt": "01/01/2027 08:06:42",
-      "tags": [
-        "agent",
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。"
-        ]
-      }
-    },
     {
       "owner": "BitterSecurity",
       "repo": "Decepticon",
@@ -77,10 +27,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 9499,
-      "totalStars": 33394,
-      "forks": 5908,
+      "totalStars": 33561,
+      "forks": 5940,
       "license": "Apache-2.0",
-      "pushedAt": "01/01/2027 08:06:04",
+      "pushedAt": "01/01/2027 12:40:36",
       "tags": [
         "agent",
         "llm",
@@ -124,10 +74,10 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 8531,
-      "totalStars": 16228,
-      "forks": 1316,
+      "totalStars": 16387,
+      "forks": 1332,
       "license": "MIT",
-      "pushedAt": "12/31/2026 19:33:36",
+      "pushedAt": "01/01/2027 11:27:42",
       "tags": [
         "agent",
         "llm",
@@ -182,8 +132,8 @@
       "homepage": "https://agent-reach.ai",
       "language": "Python",
       "starsGained": 8475,
-      "totalStars": 131885,
-      "forks": 11839,
+      "totalStars": 131980,
+      "forks": 11849,
       "license": "MIT",
       "pushedAt": "12/28/2026 09:25:09",
       "tags": [
@@ -230,10 +180,10 @@
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 8402,
-      "totalStars": 25060,
-      "forks": 3210,
+      "totalStars": 25125,
+      "forks": 3219,
       "license": "MIT",
-      "pushedAt": "01/01/2027 07:27:17",
+      "pushedAt": "01/01/2027 10:08:34",
       "tags": [
         "agent",
         "llm"
@@ -287,8 +237,8 @@
       "homepage": "https://www.uupm.cc/",
       "language": "Python",
       "starsGained": 8164,
-      "totalStars": 177535,
-      "forks": 18324,
+      "totalStars": 177669,
+      "forks": 18336,
       "license": "MIT",
       "pushedAt": "12/29/2026 04:06:52",
       "tags": [
@@ -328,8 +278,8 @@
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 7424,
-      "totalStars": 17592,
-      "forks": 1627,
+      "totalStars": 17781,
+      "forks": 1638,
       "license": "MIT",
       "pushedAt": "12/28/2026 15:27:28",
       "tags": [
@@ -385,10 +335,10 @@
       "homepage": "https://opendatalab.github.io/MinerU/",
       "language": "Python",
       "starsGained": 4706,
-      "totalStars": 90786,
-      "forks": 7287,
+      "totalStars": 90877,
+      "forks": 7298,
       "license": "NOASSERTION",
-      "pushedAt": "01/01/2027 06:28:05",
+      "pushedAt": "01/01/2027 12:23:58",
       "tags": [
         "agent",
         "llm",
@@ -411,53 +361,6 @@
         "scenarioPoints": [
           "适合企业资料入库、PDF/Office 文档问答、知识库构建和批量文档预处理。",
           "适用线索：— Due to ZeroGPU limitations, only the flash and basic tiers are available."
-        ]
-      }
-    },
-    {
-      "owner": "Leonxlnx",
-      "repo": "cinetic",
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
-      ],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 4689,
-      "totalStars": 17071,
-      "forks": 1107,
-      "license": "MIT",
-      "pushedAt": "12/26/2026 18:28:23",
-      "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
-        ],
-        "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -493,7 +396,7 @@
       "homepage": "https://cccrafts.ai",
       "language": "Python",
       "starsGained": 2947,
-      "totalStars": 9835,
+      "totalStars": 9860,
       "forks": 1243,
       "license": "MIT",
       "pushedAt": "12/29/2026 11:04:26",
@@ -552,8 +455,8 @@
       "homepage": "https://ai-pose-gallery.anhao.app",
       "language": "TypeScript",
       "starsGained": 2643,
-      "totalStars": 13825,
-      "forks": 3462,
+      "totalStars": 13880,
+      "forks": 3478,
       "license": "MIT",
       "pushedAt": "12/29/2026 09:32:45",
       "tags": [
@@ -576,6 +479,61 @@
         ],
         "scenarioPoints": [
           "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
+      "owner": "OpenBMB",
+      "repo": "VoxCPM",
+      "fullName": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63361337?s=40&v=4",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "topics": [
+        "audio",
+        "deeplearning",
+        "minicpm",
+        "multilingual",
+        "python",
+        "pytorch",
+        "speech",
+        "speech-synthesis",
+        "text-to-speech",
+        "tts",
+        "tts-model",
+        "voice-cloning",
+        "voice-design",
+        "voxcpm"
+      ],
+      "homepage": "https://voxcpm.com",
+      "language": "Python",
+      "starsGained": 2554,
+      "totalStars": 47178,
+      "forks": 5329,
+      "license": "Apache-2.0",
+      "pushedAt": "11/09/2026 07:36:59",
+      "tags": [
+        "multimodal",
+        "ml",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "Voice design (no reference audio needed)",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。",
+          "适用线索：Requirements: Python ≥ 3.10 (<3.13), PyTorch ≥ 2.5.0, CUDA ≥ 12.0. See Quick Start Docs for details."
         ]
       }
     },
@@ -610,8 +568,8 @@
       "homepage": "https://renderanything.ai",
       "language": "TypeScript",
       "starsGained": 2488,
-      "totalStars": 9897,
-      "forks": 705,
+      "totalStars": 10062,
+      "forks": 713,
       "license": "NOASSERTION",
       "pushedAt": "12/31/2026 22:55:41",
       "tags": [
@@ -624,6 +582,51 @@
       "insight": {
         "source": "readme",
         "readmeTitle": "",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+        ]
+      }
+    },
+    {
+      "owner": "Gamer92000",
+      "repo": "echo-dot-assist",
+      "fullName": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "topics": [
+        "assist",
+        "echo-dot",
+        "esphome-api",
+        "home-assistant",
+        "music-assistant",
+        "sendspin",
+        "voice-assistant"
+      ],
+      "homepage": "",
+      "language": "C",
+      "starsGained": 1532,
+      "totalStars": 4872,
+      "forks": 433,
+      "license": "MIT",
+      "pushedAt": "12/31/2026 16:03:17",
+      "tags": [
+        "multimodal"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "echo-dot-assist",
         "category": "multimodal-generation",
         "zhTitle": "AI 多模态内容生成工具",
         "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
@@ -672,10 +675,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 82420,
-      "totalStars": 228763,
-      "forks": 14982,
+      "totalStars": 229124,
+      "forks": 15008,
       "license": "MIT",
-      "pushedAt": "01/01/2027 08:06:17",
+      "pushedAt": "01/01/2027 12:40:33",
       "tags": [
         "agent",
         "llm"
@@ -722,10 +725,10 @@
       "homepage": "go.chimneys.ai",
       "language": "Dart",
       "starsGained": 54433,
-      "totalStars": 87809,
-      "forks": 3617,
+      "totalStars": 88154,
+      "forks": 3621,
       "license": "AGPL-3.0",
-      "pushedAt": "01/01/2027 08:06:42",
+      "pushedAt": "01/01/2027 08:12:49",
       "tags": [
         "agent",
         "llm"
@@ -781,10 +784,10 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 34539,
-      "totalStars": 61213,
-      "forks": 22099,
+      "totalStars": 61387,
+      "forks": 22171,
       "license": "AGPL-3.0",
-      "pushedAt": "12/31/2026 17:31:58",
+      "pushedAt": "01/01/2027 12:40:03",
       "tags": [
         "agent",
         "llm",
@@ -833,10 +836,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 26025,
-      "totalStars": 33394,
-      "forks": 5908,
+      "totalStars": 33561,
+      "forks": 5940,
       "license": "Apache-2.0",
-      "pushedAt": "01/01/2027 08:06:04",
+      "pushedAt": "01/01/2027 12:40:36",
       "tags": [
         "agent",
         "llm",
@@ -880,8 +883,8 @@
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
       "starsGained": 20367,
-      "totalStars": 150030,
-      "forks": 15849,
+      "totalStars": 150104,
+      "forks": 15857,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -928,8 +931,8 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 15206,
-      "totalStars": 17071,
-      "forks": 1107,
+      "totalStars": 17155,
+      "forks": 1112,
       "license": "MIT",
       "pushedAt": "12/26/2026 18:28:23",
       "tags": [
@@ -964,35 +967,22 @@
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
       "description": "The Open Standard for Generative UI",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "homepage": "https://www.openui.com",
+      "topics": [],
+      "homepage": "",
       "language": "TypeScript",
       "starsGained": 13544,
-      "totalStars": 29259,
-      "forks": 1885,
-      "license": "MIT",
-      "pushedAt": "12/28/2026 21:05:42",
+      "totalStars": 0,
+      "forks": 0,
+      "license": "",
+      "pushedAt": "",
       "tags": [
-        "agent",
-        "llm",
         "generation"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "OpenUI - The Open Standard for Generative UI",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
@@ -1001,8 +991,7 @@
           "核心线索：The Open Standard for Generative UI"
         ],
         "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：OpenUI Lang support - Start with structured UI generation built into the app flow."
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     },
@@ -1017,8 +1006,8 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 13327,
-      "totalStars": 34066,
-      "forks": 3631,
+      "totalStars": 34165,
+      "forks": 3638,
       "license": "",
       "pushedAt": "12/31/2026 20:29:04",
       "tags": [
@@ -1052,8 +1041,8 @@
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 12054,
-      "totalStars": 17592,
-      "forks": 1627,
+      "totalStars": 17781,
+      "forks": 1638,
       "license": "MIT",
       "pushedAt": "12/28/2026 15:27:28",
       "tags": [
@@ -1111,8 +1100,8 @@
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 11107,
-      "totalStars": 45485,
-      "forks": 2991,
+      "totalStars": 45512,
+      "forks": 2995,
       "license": "NOASSERTION",
       "pushedAt": "01/01/2027 08:01:19",
       "tags": [
@@ -1124,8 +1113,8 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "readme",
-        "readmeTitle": "Context Mode",
+        "source": "metadata",
+        "readmeTitle": "",
         "category": "context-compression",
         "zhTitle": "LLM 上下文压缩工具",
         "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
@@ -1136,8 +1125,7 @@
           "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
         ],
         "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
-          "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
+          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。"
         ]
       }
     },
@@ -1162,10 +1150,10 @@
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 9553,
-      "totalStars": 25060,
-      "forks": 3210,
+      "totalStars": 25125,
+      "forks": 3219,
       "license": "MIT",
-      "pushedAt": "01/01/2027 07:27:17",
+      "pushedAt": "01/01/2027 10:08:34",
       "tags": [
         "agent",
         "llm"
@@ -1209,10 +1197,10 @@
       "homepage": "",
       "language": "Python",
       "starsGained": 9413,
-      "totalStars": 16228,
-      "forks": 1316,
+      "totalStars": 16387,
+      "forks": 1332,
       "license": "MIT",
-      "pushedAt": "12/31/2026 19:33:36",
+      "pushedAt": "01/01/2027 11:27:42",
       "tags": [
         "agent",
         "llm",
