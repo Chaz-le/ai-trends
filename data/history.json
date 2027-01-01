@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:34:58.744Z",
+  "generatedAt": "2027-01-01T08:08:28.659Z",
   "snapshots": [
     {
       "date": "2026-11-03",
@@ -5281,78 +5281,78 @@
     },
     {
       "date": "2027-01-01",
-      "generatedAt": "2027-01-01T06:34:40.5823667+00:00",
+      "generatedAt": "2027-01-01T08:07:58.7740885+00:00",
       "repos": {
         "ccch1mneyyy/dsh-Go": {
-          "stars": 87687,
+          "stars": 87809,
           "periodGain": 54433
         },
         "BitterSecurity/Decepticon": {
-          "stars": 33358,
+          "stars": 33394,
           "periodGain": 26025
         },
         "0x0funky/agent-sprite-forge": {
-          "stars": 16163,
+          "stars": 16228,
           "periodGain": 9413
         },
         "Panniantong/Agent-Reach": {
-          "stars": 131867,
+          "stars": 131885,
           "periodGain": 8475
         },
         "Thysrael/Horizon": {
-          "stars": 25046,
+          "stars": 25060,
           "periodGain": 9553
         },
         "nextlevelbuilder/ui-ux-pro-max-skill": {
-          "stars": 177497,
+          "stars": 177535,
           "periodGain": 8164
         },
         "kalil0321/reverse-api-engineer": {
-          "stars": 17535,
+          "stars": 17592,
           "periodGain": 12054
         },
         "opendatalab/MinerU": {
-          "stars": 90747,
+          "stars": 90786,
           "periodGain": 4706
         },
         "Leonxlnx/cinetic": {
-          "stars": 17048,
+          "stars": 17071,
           "periodGain": 15206
         },
         "sergebulaev/linkedin-skills": {
-          "stars": 9825,
+          "stars": 9835,
           "periodGain": 2947
         },
         "anhao/ai-pose-gallery-zh": {
-          "stars": 13800,
+          "stars": 13825,
           "periodGain": 2643
         },
         "shinyobjectz/raea": {
-          "stars": 9821,
+          "stars": 9897,
           "periodGain": 2488
         },
         "stablyai/orca": {
-          "stars": 228653,
+          "stars": 228763,
           "periodGain": 82420
         },
         "BaaRai/ARTEX": {
-          "stars": 61174,
+          "stars": 61213,
           "periodGain": 34539
         },
         "VoltAgent/awesome-design-md": {
-          "stars": 149994,
+          "stars": 150030,
           "periodGain": 20367
         },
         "thesysdev/openui": {
-          "stars": 29244,
+          "stars": 29259,
           "periodGain": 13544
         },
         "cursor/plugins": {
-          "stars": 34032,
+          "stars": 34066,
           "periodGain": 13327
         },
         "mksglu/context-mode": {
-          "stars": 45482,
+          "stars": 45485,
           "periodGain": 11107
         }
       }
