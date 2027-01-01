@@ -1,84 +1,6 @@
 {
-  "generatedAt": "2026-12-31T12:13:20.803Z",
+  "generatedAt": "2027-01-01T06:34:58.744Z",
   "snapshots": [
-    {
-      "date": "2026-11-02",
-      "generatedAt": "2026-11-02T12:17:38.1941046+00:00",
-      "repos": {
-        "pbakaus/impeccable": {
-          "stars": 99986,
-          "periodGain": 26119
-        },
-        "Nutlope/hallmark": {
-          "stars": 45515,
-          "periodGain": 15201
-        },
-        "cloudflare/security-audit-skill": {
-          "stars": 56892,
-          "periodGain": 32599
-        },
-        "affaan-m/ECC": {
-          "stars": 295150,
-          "periodGain": 6299
-        },
-        "obra/superpowers": {
-          "stars": 310943,
-          "periodGain": 5896
-        },
-        "thedotmack/claude-mem": {
-          "stars": 110220,
-          "periodGain": 14011
-        },
-        "JetBrains/thinkrail": {
-          "stars": 7093,
-          "periodGain": 5760
-        },
-        "TauricResearch/TradingAgents": {
-          "stars": 119790,
-          "periodGain": 5432
-        },
-        "Leonxlnx/taste-skill": {
-          "stars": 108288,
-          "periodGain": 16333
-        },
-        "heygen-com/hyperframes": {
-          "stars": 77428,
-          "periodGain": 22225
-        },
-        "AgriciDaniel/claude-seo": {
-          "stars": 25811,
-          "periodGain": 5034
-        },
-        "multica-ai/andrej-karpathy-skills": {
-          "stars": 228293,
-          "periodGain": 4459
-        },
-        "morluto/rea": {
-          "stars": 420923,
-          "periodGain": 422016
-        },
-        "debpalash/VoiceStudio": {
-          "stars": 98516,
-          "periodGain": 47055
-        },
-        "tashfeenahmed/freellmapi": {
-          "stars": 46047,
-          "periodGain": 15908
-        },
-        "mksglu/context-mode": {
-          "stars": 33221,
-          "periodGain": 8666
-        },
-        "anthropics/claude-plugins-official": {
-          "stars": 45774,
-          "periodGain": 8625
-        },
-        "anthropics/knowledge-work-plugins": {
-          "stars": 34431,
-          "periodGain": 8486
-        }
-      }
-    },
     {
       "date": "2026-11-03",
       "generatedAt": "2026-11-03T11:52:36.2743505+00:00",
@@ -5354,6 +5276,84 @@
         "google-gemini/demolab": {
           "stars": 12204,
           "periodGain": 9640
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01T06:34:40.5823667+00:00",
+      "repos": {
+        "ccch1mneyyy/dsh-Go": {
+          "stars": 87687,
+          "periodGain": 54433
+        },
+        "BitterSecurity/Decepticon": {
+          "stars": 33358,
+          "periodGain": 26025
+        },
+        "0x0funky/agent-sprite-forge": {
+          "stars": 16163,
+          "periodGain": 9413
+        },
+        "Panniantong/Agent-Reach": {
+          "stars": 131867,
+          "periodGain": 8475
+        },
+        "Thysrael/Horizon": {
+          "stars": 25046,
+          "periodGain": 9553
+        },
+        "nextlevelbuilder/ui-ux-pro-max-skill": {
+          "stars": 177497,
+          "periodGain": 8164
+        },
+        "kalil0321/reverse-api-engineer": {
+          "stars": 17535,
+          "periodGain": 12054
+        },
+        "opendatalab/MinerU": {
+          "stars": 90747,
+          "periodGain": 4706
+        },
+        "Leonxlnx/cinetic": {
+          "stars": 17048,
+          "periodGain": 15206
+        },
+        "sergebulaev/linkedin-skills": {
+          "stars": 9825,
+          "periodGain": 2947
+        },
+        "anhao/ai-pose-gallery-zh": {
+          "stars": 13800,
+          "periodGain": 2643
+        },
+        "shinyobjectz/raea": {
+          "stars": 9821,
+          "periodGain": 2488
+        },
+        "stablyai/orca": {
+          "stars": 228653,
+          "periodGain": 82420
+        },
+        "BaaRai/ARTEX": {
+          "stars": 61174,
+          "periodGain": 34539
+        },
+        "VoltAgent/awesome-design-md": {
+          "stars": 149994,
+          "periodGain": 20367
+        },
+        "thesysdev/openui": {
+          "stars": 29244,
+          "periodGain": 13544
+        },
+        "cursor/plugins": {
+          "stars": 34032,
+          "periodGain": 13327
+        },
+        "mksglu/context-mode": {
+          "stars": 45482,
+          "periodGain": 11107
         }
       }
     }
