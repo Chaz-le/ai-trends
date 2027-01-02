@@ -1,6 +1,6 @@
 {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2027-01-02T07:40:47.2034765+00:00",
+  "generatedAt": "2027-01-02T11:23:23.1310060+00:00",
   "weekly": [
     {
       "owner": "BitterSecurity",
@@ -27,10 +27,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 9949,
-      "totalStars": 34530,
-      "forks": 6106,
+      "totalStars": 34696,
+      "forks": 6133,
       "license": "Apache-2.0",
-      "pushedAt": "01/02/2027 07:39:27",
+      "pushedAt": "01/02/2027 11:23:08",
       "tags": [
         "agent",
         "llm",
@@ -84,8 +84,8 @@
       "homepage": "https://asf.suixu.ai",
       "language": "Python",
       "starsGained": 9273,
-      "totalStars": 16852,
-      "forks": 1362,
+      "totalStars": 16931,
+      "forks": 1366,
       "license": "MIT",
       "pushedAt": "01/02/2027 03:51:04",
       "tags": [
@@ -142,8 +142,8 @@
       "homepage": "https://agent-reach.ai",
       "language": "Python",
       "starsGained": 8655,
-      "totalStars": 132355,
-      "forks": 11884,
+      "totalStars": 132428,
+      "forks": 11895,
       "license": "MIT",
       "pushedAt": "12/28/2026 09:25:09",
       "tags": [
@@ -190,10 +190,10 @@
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 7767,
-      "totalStars": 25356,
-      "forks": 3245,
+      "totalStars": 25393,
+      "forks": 3252,
       "license": "MIT",
-      "pushedAt": "01/02/2027 07:40:06",
+      "pushedAt": "01/02/2027 10:12:31",
       "tags": [
         "agent",
         "llm"
@@ -227,10 +227,10 @@
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 7012,
-      "totalStars": 18602,
-      "forks": 1706,
+      "totalStars": 18709,
+      "forks": 1713,
       "license": "MIT",
-      "pushedAt": "01/01/2027 21:51:03",
+      "pushedAt": "01/02/2027 11:22:05",
       "tags": [
         "agent",
         "llm"
@@ -251,67 +251,6 @@
         ],
         "scenarioPoints": [
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
-        ]
-      }
-    },
-    {
-      "owner": "nextlevelbuilder",
-      "repo": "ui-ux-pro-max-skill",
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "topics": [
-        "ai-skills",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "codex",
-        "command-line",
-        "copilot",
-        "cursor-ai",
-        "html5",
-        "kiro",
-        "landing-page",
-        "mobile-ui",
-        "qoder",
-        "react",
-        "tailwindcss",
-        "trae",
-        "ui-design",
-        "uikit",
-        "windsurf-ai"
-      ],
-      "homepage": "https://www.uupm.cc/",
-      "language": "Python",
-      "starsGained": 6816,
-      "totalStars": 178148,
-      "forks": 18386,
-      "license": "MIT",
-      "pushedAt": "01/02/2027 07:04:44",
-      "tags": [
-        "agent",
-        "llm",
-        "coding",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "UI UX Pro Max",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：GitHub Copilot: Discovers Agent Skills from .github/skills//SKILL.md (or /.copilot/skills/ globally). Workspace-level guidance is provided via .github/copilot-instructions.md."
         ]
       }
     },
@@ -345,10 +284,10 @@
       "homepage": "https://opendatalab.github.io/MinerU/",
       "language": "Python",
       "starsGained": 5320,
-      "totalStars": 91104,
-      "forks": 7314,
+      "totalStars": 91142,
+      "forks": 7312,
       "license": "NOASSERTION",
-      "pushedAt": "01/02/2027 06:25:09",
+      "pushedAt": "01/02/2027 09:19:27",
       "tags": [
         "agent",
         "llm",
@@ -405,10 +344,10 @@
       "homepage": "https://renderanything.ai",
       "language": "TypeScript",
       "starsGained": 3557,
-      "totalStars": 10418,
-      "forks": 737,
+      "totalStars": 10496,
+      "forks": 745,
       "license": "NOASSERTION",
-      "pushedAt": "01/02/2027 07:30:36",
+      "pushedAt": "01/02/2027 08:26:45",
       "tags": [
         "agent",
         "llm",
@@ -465,8 +404,8 @@
       "homepage": "https://cccrafts.ai",
       "language": "Python",
       "starsGained": 3072,
-      "totalStars": 10006,
-      "forks": 1249,
+      "totalStars": 10031,
+      "forks": 1251,
       "license": "MIT",
       "pushedAt": "12/29/2026 11:04:26",
       "tags": [
@@ -524,8 +463,8 @@
       "homepage": "https://ai-pose-gallery.anhao.app",
       "language": "TypeScript",
       "starsGained": 2851,
-      "totalStars": 14062,
-      "forks": 3510,
+      "totalStars": 14110,
+      "forks": 3518,
       "license": "MIT",
       "pushedAt": "12/29/2026 09:32:45",
       "tags": [
@@ -577,8 +516,8 @@
       "homepage": "https://voxcpm.com",
       "language": "Python",
       "starsGained": 2621,
-      "totalStars": 47320,
-      "forks": 5341,
+      "totalStars": 47352,
+      "forks": 5343,
       "license": "Apache-2.0",
       "pushedAt": "11/09/2026 07:36:59",
       "tags": [
@@ -636,10 +575,10 @@
       "homepage": "https://deerflow.tech",
       "language": "Python",
       "starsGained": 1784,
-      "totalStars": 88676,
-      "forks": 12715,
+      "totalStars": 88712,
+      "forks": 12724,
       "license": "MIT",
-      "pushedAt": "01/02/2027 07:39:09",
+      "pushedAt": "01/02/2027 10:29:11",
       "tags": [
         "agent",
         "llm"
@@ -660,6 +599,50 @@
         ],
         "scenarioPoints": [
           "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
+        ]
+      }
+    },
+    {
+      "owner": "NVIDIA",
+      "repo": "warp",
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97630937?s=40&v=4",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "topics": [
+        "cuda",
+        "differentiable-programming",
+        "gpu",
+        "gpu-acceleration",
+        "nvidia",
+        "nvidia-warp",
+        "python"
+      ],
+      "homepage": "https://nvidia.github.io/warp/stable/",
+      "language": "Python",
+      "starsGained": 1550,
+      "totalStars": 9124,
+      "forks": 906,
+      "license": "Apache-2.0",
+      "pushedAt": "01/02/2027 01:34:38",
+      "tags": [
+        "ml",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "NVIDIA Warp",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "projectIntro": "该项目的 GitHub 简介是：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "featurePoints": [
+          "核心线索：A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
         ]
       }
     }
@@ -697,10 +680,10 @@
       "homepage": "https://orca.dev",
       "language": "TypeScript",
       "starsGained": 81861,
-      "totalStars": 230437,
-      "forks": 15103,
+      "totalStars": 230788,
+      "forks": 15142,
       "license": "MIT",
-      "pushedAt": "01/02/2027 07:39:42",
+      "pushedAt": "01/02/2027 11:22:06",
       "tags": [
         "agent",
         "llm"
@@ -731,14 +714,26 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "go.chimneys.ai",
       "language": "Dart",
       "starsGained": 54919,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 89503,
+      "forks": 3650,
+      "license": "AGPL-3.0",
+      "pushedAt": "01/02/2027 11:23:20",
       "tags": [
         "agent",
         "llm"
@@ -746,7 +741,7 @@
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
+        "source": "readme",
         "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
@@ -794,8 +789,8 @@
       "homepage": "",
       "language": "Go",
       "starsGained": 34058,
-      "totalStars": 62091,
-      "forks": 22444,
+      "totalStars": 62237,
+      "forks": 22487,
       "license": "AGPL-3.0",
       "pushedAt": "01/02/2027 07:25:00",
       "tags": [
@@ -845,10 +840,10 @@
       "homepage": "https://decepticon.red",
       "language": "Python",
       "starsGained": 26819,
-      "totalStars": 34530,
-      "forks": 6106,
+      "totalStars": 34696,
+      "forks": 6133,
       "license": "Apache-2.0",
-      "pushedAt": "01/02/2027 07:39:27",
+      "pushedAt": "01/02/2027 11:23:08",
       "tags": [
         "agent",
         "llm",
@@ -912,6 +907,41 @@
       }
     },
     {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "topics": [],
+      "homepage": "https://magnitude.dev",
+      "language": "Rust",
+      "starsGained": 17272,
+      "totalStars": 26587,
+      "forks": 2302,
+      "license": "Apache-2.0",
+      "pushedAt": "01/02/2027 03:22:11",
+      "tags": [
+        "ml"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "other",
+        "zhTitle": "AI 开源工具",
+        "zhIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "projectIntro": "该项目的 GitHub 简介是：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "featurePoints": [
+          "核心线索：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+        ],
+        "scenarioPoints": [
+          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
+        ]
+      }
+    },
+    {
       "owner": "Leonxlnx",
       "repo": "cinetic",
       "fullName": "Leonxlnx/cinetic",
@@ -929,8 +959,8 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 15627,
-      "totalStars": 17447,
-      "forks": 1130,
+      "totalStars": 17505,
+      "forks": 1133,
       "license": "MIT",
       "pushedAt": "12/26/2026 18:28:23",
       "tags": [
@@ -959,41 +989,6 @@
       }
     },
     {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
-      "description": "The Open Standard for Generative UI",
-      "topics": [],
-      "homepage": "",
-      "language": "TypeScript",
-      "starsGained": 13793,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
-      "tags": [
-        "generation"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
-        "category": "other",
-        "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "projectIntro": "该项目的 GitHub 简介是：The Open Standard for Generative UI",
-        "featurePoints": [
-          "核心线索：The Open Standard for Generative UI"
-        ],
-        "scenarioPoints": [
-          "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。"
-        ]
-      }
-    },
-    {
       "owner": "cursor",
       "repo": "plugins",
       "fullName": "cursor/plugins",
@@ -1004,18 +999,18 @@
       "homepage": "",
       "language": "TypeScript",
       "starsGained": 13642,
-      "totalStars": 0,
-      "forks": 0,
+      "totalStars": 34676,
+      "forks": 3695,
       "license": "",
-      "pushedAt": "",
+      "pushedAt": "01/02/2027 08:17:48",
       "tags": [
         "agent"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Cursor plugins",
         "category": "other",
         "zhTitle": "AI 开源工具",
         "zhIntro": "该项目的 GitHub 简介是：Cursor plugin specification and official plugins",
@@ -1039,10 +1034,10 @@
       "homepage": "https://reverseapi.dev",
       "language": "Python",
       "starsGained": 13093,
-      "totalStars": 18602,
-      "forks": 1706,
+      "totalStars": 18709,
+      "forks": 1713,
       "license": "MIT",
-      "pushedAt": "01/01/2027 21:51:03",
+      "pushedAt": "01/02/2027 11:22:05",
       "tags": [
         "agent",
         "llm"
@@ -1073,24 +1068,46 @@
       "url": "https://github.com/mksglu/context-mode",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "topics": [],
-      "homepage": "",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
       "starsGained": 11168,
-      "totalStars": 0,
-      "forks": 0,
-      "license": "",
-      "pushedAt": "",
+      "totalStars": 45713,
+      "forks": 3009,
+      "license": "NOASSERTION",
+      "pushedAt": "01/02/2027 03:25:27",
       "tags": [
         "agent",
         "llm",
-        "coding"
+        "coding",
+        "learning"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Context Mode",
         "category": "context-compression",
         "zhTitle": "LLM 上下文压缩工具",
         "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
@@ -1101,7 +1118,8 @@
           "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
         ],
         "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。"
+          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
+          "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
         ]
       }
     },
@@ -1136,8 +1154,8 @@
       "homepage": "https://asf.suixu.ai",
       "language": "Python",
       "starsGained": 10223,
-      "totalStars": 16852,
-      "forks": 1362,
+      "totalStars": 16931,
+      "forks": 1366,
       "license": "MIT",
       "pushedAt": "01/02/2027 03:51:04",
       "tags": [
@@ -1186,10 +1204,10 @@
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
       "starsGained": 9857,
-      "totalStars": 25356,
-      "forks": 3245,
+      "totalStars": 25393,
+      "forks": 3252,
       "license": "MIT",
-      "pushedAt": "01/02/2027 07:40:06",
+      "pushedAt": "01/02/2027 10:12:31",
       "tags": [
         "agent",
         "llm"
