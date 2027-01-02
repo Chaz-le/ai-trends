@@ -1,6 +1,6 @@
 window.GITHUB_AI_TRENDS = {
   "source": "GitHub Trending + GitHub Repo API",
-  "generatedAt": "2027-01-01T12:42:31.8777270+00:00",
+  "generatedAt": "2027-01-02T05:53:06.4305870+00:00",
   "weekly": [
     {
       "owner": "BitterSecurity",
@@ -26,11 +26,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://decepticon.red",
       "language": "Python",
-      "starsGained": 9499,
-      "totalStars": 33561,
-      "forks": 5940,
+      "starsGained": 9949,
+      "totalStars": 34453,
+      "forks": 6097,
       "license": "Apache-2.0",
-      "pushedAt": "01/01/2027 12:40:36",
+      "pushedAt": "01/02/2027 05:52:04",
       "tags": [
         "agent",
         "llm",
@@ -59,25 +59,35 @@ window.GITHUB_AI_TRENDS = {
       "fullName": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "topics": [
+        "2d-game",
         "agent-skills",
         "antigravity",
         "claude-code",
+        "claude-skills",
         "codex",
+        "game-assets",
+        "game-development",
+        "gamedev",
         "gemini",
+        "godot",
         "grok",
         "grok-build",
         "pixel-art",
-        "sprite-generator"
+        "sprite-animation",
+        "sprite-generator",
+        "spritesheet",
+        "tilemap",
+        "unity"
       ],
-      "homepage": "",
+      "homepage": "https://asf.suixu.ai",
       "language": "Python",
-      "starsGained": 8531,
-      "totalStars": 16387,
-      "forks": 1332,
+      "starsGained": 9273,
+      "totalStars": 16821,
+      "forks": 1358,
       "license": "MIT",
-      "pushedAt": "01/01/2027 11:27:42",
+      "pushedAt": "01/02/2027 03:51:04",
       "tags": [
         "agent",
         "llm",
@@ -87,7 +97,7 @@ window.GITHUB_AI_TRENDS = {
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "Agent Sprite Forge",
+        "readmeTitle": "",
         "category": "agent-skills",
         "zhTitle": "AI 编程 Agent 技能库",
         "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
@@ -99,7 +109,7 @@ window.GITHUB_AI_TRENDS = {
         ],
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：Claude Code (plugin)"
+          "适用线索：All four agents at once (needs Node.js)"
         ]
       }
     },
@@ -131,9 +141,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://agent-reach.ai",
       "language": "Python",
-      "starsGained": 8475,
-      "totalStars": 131980,
-      "forks": 11849,
+      "starsGained": 8655,
+      "totalStars": 132313,
+      "forks": 11879,
       "license": "MIT",
       "pushedAt": "12/28/2026 09:25:09",
       "tags": [
@@ -179,11 +189,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
-      "starsGained": 8402,
-      "totalStars": 25125,
-      "forks": 3219,
+      "starsGained": 7767,
+      "totalStars": 25336,
+      "forks": 3243,
       "license": "MIT",
-      "pushedAt": "01/01/2027 10:08:34",
+      "pushedAt": "01/02/2027 03:57:23",
       "tags": [
         "agent",
         "llm"
@@ -203,6 +213,44 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
           "适用线索：With Node.js 22.20+, install the Horizon skill for Claude Code, Codex, OpenCode, or OpenClaw:"
+        ]
+      }
+    },
+    {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "topics": [],
+      "homepage": "https://reverseapi.dev",
+      "language": "Python",
+      "starsGained": 7012,
+      "totalStars": 18550,
+      "forks": 1702,
+      "license": "MIT",
+      "pushedAt": "01/01/2027 21:51:03",
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "featurePoints": [
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
+        ],
+        "scenarioPoints": [
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
     },
@@ -236,11 +284,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.uupm.cc/",
       "language": "Python",
-      "starsGained": 8164,
-      "totalStars": 177669,
-      "forks": 18336,
+      "starsGained": 6816,
+      "totalStars": 178096,
+      "forks": 18384,
       "license": "MIT",
-      "pushedAt": "12/29/2026 04:06:52",
+      "pushedAt": "01/02/2027 04:04:27",
       "tags": [
         "agent",
         "llm",
@@ -264,44 +312,6 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
           "适用线索：GitHub Copilot: Discovers Agent Skills from .github/skills//SKILL.md (or /.copilot/skills/ globally). Workspace-level guidance is provided via .github/copilot-instructions.md."
-        ]
-      }
-    },
-    {
-      "owner": "kalil0321",
-      "repo": "reverse-api-engineer",
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "topics": [],
-      "homepage": "https://reverseapi.dev",
-      "language": "Python",
-      "starsGained": 7424,
-      "totalStars": 17781,
-      "forks": 1638,
-      "license": "MIT",
-      "pushedAt": "12/28/2026 15:27:28",
-      "tags": [
-        "agent",
-        "llm"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "",
-        "category": "terminal-coding-agent",
-        "zhTitle": "终端 AI 编码 Agent",
-        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
-        "featurePoints": [
-          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
-          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
-          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
-        ],
-        "scenarioPoints": [
-          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
     },
@@ -334,11 +344,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://opendatalab.github.io/MinerU/",
       "language": "Python",
-      "starsGained": 4706,
-      "totalStars": 90877,
-      "forks": 7298,
+      "starsGained": 5320,
+      "totalStars": 91071,
+      "forks": 7313,
       "license": "NOASSERTION",
-      "pushedAt": "01/01/2027 12:23:58",
+      "pushedAt": "01/02/2027 03:20:14",
       "tags": [
         "agent",
         "llm",
@@ -361,6 +371,65 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合企业资料入库、PDF/Office 文档问答、知识库构建和批量文档预处理。",
           "适用线索：— Due to ZeroGPU limitations, only the flash and basic tiers are available."
+        ]
+      }
+    },
+    {
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "fullName": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
+      ],
+      "homepage": "https://renderanything.ai",
+      "language": "TypeScript",
+      "starsGained": 3557,
+      "totalStars": 10390,
+      "forks": 737,
+      "license": "NOASSERTION",
+      "pushedAt": "01/02/2027 05:52:23",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "multimodal-generation",
+        "zhTitle": "AI 多模态内容生成工具",
+        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "featurePoints": [
+          "支持围绕视频、图像或语音素材的生成与自动化处理。",
+          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
+          "适合内容生产型 AI 应用原型。"
+        ],
+        "scenarioPoints": [
+          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
         ]
       }
     },
@@ -395,9 +464,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://cccrafts.ai",
       "language": "Python",
-      "starsGained": 2947,
-      "totalStars": 9860,
-      "forks": 1243,
+      "starsGained": 3072,
+      "totalStars": 9997,
+      "forks": 1248,
       "license": "MIT",
       "pushedAt": "12/29/2026 11:04:26",
       "tags": [
@@ -454,9 +523,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://ai-pose-gallery.anhao.app",
       "language": "TypeScript",
-      "starsGained": 2643,
-      "totalStars": 13880,
-      "forks": 3478,
+      "starsGained": 2851,
+      "totalStars": 14052,
+      "forks": 3508,
       "license": "MIT",
       "pushedAt": "12/29/2026 09:32:45",
       "tags": [
@@ -507,9 +576,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://voxcpm.com",
       "language": "Python",
-      "starsGained": 2554,
-      "totalStars": 47178,
-      "forks": 5329,
+      "starsGained": 2621,
+      "totalStars": 47313,
+      "forks": 5339,
       "license": "Apache-2.0",
       "pushedAt": "11/09/2026 07:36:59",
       "tags": [
@@ -538,106 +607,59 @@ window.GITHUB_AI_TRENDS = {
       }
     },
     {
-      "owner": "shinyobjectz",
-      "repo": "raea",
-      "fullName": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "owner": "bytedance",
+      "repo": "deer-flow",
+      "fullName": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "topics": [
-        "3d",
-        "agent-skills",
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
         "ai-agents",
-        "ai-video",
-        "bevy",
-        "claude-code",
-        "game-engine",
-        "gpu",
-        "linux",
-        "macos",
-        "motion-design",
-        "motion-graphics",
-        "react",
-        "rust",
-        "typescript",
-        "video-editing",
-        "video-rendering",
-        "wgpu",
-        "windows"
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
       ],
-      "homepage": "https://renderanything.ai",
-      "language": "TypeScript",
-      "starsGained": 2488,
-      "totalStars": 10062,
-      "forks": 713,
-      "license": "NOASSERTION",
-      "pushedAt": "12/31/2026 22:55:41",
+      "homepage": "https://deerflow.tech",
+      "language": "Python",
+      "starsGained": 1784,
+      "totalStars": 88664,
+      "forks": 12708,
+      "license": "MIT",
+      "pushedAt": "01/02/2027 05:23:01",
       "tags": [
         "agent",
-        "llm",
-        "learning"
+        "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
         "source": "readme",
-        "readmeTitle": "",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
+        "readmeTitle": "Docker",
+        "category": "terminal-coding-agent",
+        "zhTitle": "终端 AI 编码 Agent",
+        "zhIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
+        "projectIntro": "在命令行里运行的 AI 编码 Agent，集成代码编辑、LSP、浏览器、Python、子 Agent 和更可靠的改动定位能力。",
         "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
+          "在终端中完成代码理解、编辑、运行工具和多 Agent 协作。",
+          "通过 hash 锚定等方式提高代码改动定位和应用的可靠性。",
+          "把浏览器、Python、语言服务和子任务代理整合进编码工作台。"
         ],
         "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
-        ]
-      }
-    },
-    {
-      "owner": "Gamer92000",
-      "repo": "echo-dot-assist",
-      "fullName": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "topics": [
-        "assist",
-        "echo-dot",
-        "esphome-api",
-        "home-assistant",
-        "music-assistant",
-        "sendspin",
-        "voice-assistant"
-      ],
-      "homepage": "",
-      "language": "C",
-      "starsGained": 1532,
-      "totalStars": 4872,
-      "forks": 433,
-      "license": "MIT",
-      "pushedAt": "12/31/2026 16:03:17",
-      "tags": [
-        "multimodal"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "echo-dot-assist",
-        "category": "multimodal-generation",
-        "zhTitle": "AI 多模态内容生成工具",
-        "zhIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "projectIntro": "围绕图像、视频、语音或多模态内容生成提供自动化能力，适合把大模型输出转成可发布素材。",
-        "featurePoints": [
-          "支持围绕视频、图像或语音素材的生成与自动化处理。",
-          "把大模型、脚本和媒体处理流程组合成一键式内容生成。",
-          "适合内容生产型 AI 应用原型。"
-        ],
-        "scenarioPoints": [
-          "适合短视频生成、营销素材自动化、图文转视频和多媒体内容实验。"
+          "适合习惯命令行开发、希望用 AI 处理代码修改、调试和多步骤工程任务的开发者。"
         ]
       }
     }
@@ -674,11 +696,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://orca.dev",
       "language": "TypeScript",
-      "starsGained": 82420,
-      "totalStars": 229124,
-      "forks": 15008,
+      "starsGained": 81861,
+      "totalStars": 230282,
+      "forks": 15090,
       "license": "MIT",
-      "pushedAt": "01/01/2027 12:40:33",
+      "pushedAt": "01/02/2027 05:52:37",
       "tags": [
         "agent",
         "llm"
@@ -724,11 +746,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "go.chimneys.ai",
       "language": "Dart",
-      "starsGained": 54433,
-      "totalStars": 88154,
-      "forks": 3621,
+      "starsGained": 54919,
+      "totalStars": 89073,
+      "forks": 3642,
       "license": "AGPL-3.0",
-      "pushedAt": "01/01/2027 08:12:49",
+      "pushedAt": "01/02/2027 05:50:17",
       "tags": [
         "agent",
         "llm"
@@ -758,7 +780,7 @@ window.GITHUB_AI_TRENDS = {
       "fullName": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "topics": [
         "ai",
         "ai-agents",
@@ -771,6 +793,7 @@ window.GITHUB_AI_TRENDS = {
         "llm",
         "mcp",
         "nextjs",
+        "offensive-security",
         "penetration-testing",
         "pentest",
         "postgresql",
@@ -778,20 +801,18 @@ window.GITHUB_AI_TRENDS = {
         "red-team",
         "security",
         "security-automation",
-        "sqlite",
         "typescript"
       ],
       "homepage": "",
       "language": "Go",
-      "starsGained": 34539,
-      "totalStars": 61387,
-      "forks": 22171,
+      "starsGained": 34058,
+      "totalStars": 62031,
+      "forks": 22412,
       "license": "AGPL-3.0",
-      "pushedAt": "01/01/2027 12:40:03",
+      "pushedAt": "01/02/2027 00:27:09",
       "tags": [
         "agent",
-        "llm",
-        "ml"
+        "llm"
       ],
       "zhSummary": "",
       "summarySource": "pending",
@@ -800,14 +821,14 @@ window.GITHUB_AI_TRENDS = {
         "readmeTitle": "ARTEX",
         "category": "other",
         "zhTitle": "AI 开源工具",
-        "zhIntro": "该项目的 GitHub 简介是：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "projectIntro": "该项目的 GitHub 简介是：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "zhIntro": "该项目的 GitHub 简介是：Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+        "projectIntro": "该项目的 GitHub 简介是：Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
         "featurePoints": [
-          "核心线索：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+          "核心线索：Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes."
         ],
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
-          "适用线索：On Docker Desktop for Windows or macOS, add the Desktop overlay so agent isolation holds:"
+          "适用线索：Native binary deployments require Linux started as root, an existing PostgreSQL 16+"
         ]
       }
     },
@@ -835,11 +856,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://decepticon.red",
       "language": "Python",
-      "starsGained": 26025,
-      "totalStars": 33561,
-      "forks": 5940,
+      "starsGained": 26819,
+      "totalStars": 34453,
+      "forks": 6097,
       "license": "Apache-2.0",
-      "pushedAt": "01/01/2027 12:40:36",
+      "pushedAt": "01/02/2027 05:52:04",
       "tags": [
         "agent",
         "llm",
@@ -882,9 +903,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://getdesign.md/design-md-pro",
       "language": "",
-      "starsGained": 20367,
-      "totalStars": 150104,
-      "forks": 15857,
+      "starsGained": 20557,
+      "totalStars": 150451,
+      "forks": 15880,
       "license": "MIT",
       "pushedAt": "12/21/2026 15:13:32",
       "tags": [
@@ -930,9 +951,9 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 15206,
-      "totalStars": 17155,
-      "forks": 1112,
+      "starsGained": 15627,
+      "totalStars": 17422,
+      "forks": 1129,
       "license": "MIT",
       "pushedAt": "12/26/2026 18:28:23",
       "tags": [
@@ -970,7 +991,7 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 13544,
+      "starsGained": 13793,
       "totalStars": 0,
       "forks": 0,
       "license": "",
@@ -1005,11 +1026,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "",
       "language": "TypeScript",
-      "starsGained": 13327,
-      "totalStars": 34165,
-      "forks": 3638,
+      "starsGained": 13642,
+      "totalStars": 34539,
+      "forks": 3680,
       "license": "",
-      "pushedAt": "12/31/2026 20:29:04",
+      "pushedAt": "01/01/2027 16:57:55",
       "tags": [
         "agent"
       ],
@@ -1040,11 +1061,11 @@ window.GITHUB_AI_TRENDS = {
       "topics": [],
       "homepage": "https://reverseapi.dev",
       "language": "Python",
-      "starsGained": 12054,
-      "totalStars": 17781,
-      "forks": 1638,
+      "starsGained": 13093,
+      "totalStars": 18550,
+      "forks": 1702,
       "license": "MIT",
-      "pushedAt": "12/28/2026 15:27:28",
+      "pushedAt": "01/01/2027 21:51:03",
       "tags": [
         "agent",
         "llm"
@@ -1099,11 +1120,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://contextmode.ai/engine",
       "language": "JavaScript",
-      "starsGained": 11107,
-      "totalStars": 45512,
-      "forks": 2995,
+      "starsGained": 11168,
+      "totalStars": 45667,
+      "forks": 3005,
       "license": "NOASSERTION",
-      "pushedAt": "01/01/2027 08:01:19",
+      "pushedAt": "01/02/2027 03:25:27",
       "tags": [
         "agent",
         "llm",
@@ -1113,8 +1134,8 @@ window.GITHUB_AI_TRENDS = {
       "zhSummary": "",
       "summarySource": "pending",
       "insight": {
-        "source": "metadata",
-        "readmeTitle": "",
+        "source": "readme",
+        "readmeTitle": "Context Mode",
         "category": "context-compression",
         "zhTitle": "LLM 上下文压缩工具",
         "zhIntro": "在工具输出、日志、文件和 RAG 分块进入大模型前先做压缩，目标是在保留答案质量的同时减少 60% 到 95% 的 token 消耗。",
@@ -1125,7 +1146,68 @@ window.GITHUB_AI_TRENDS = {
           "强调本地优先和可逆压缩，适合对上下文噪音和 token 成本敏感的场景。"
         ],
         "scenarioPoints": [
-          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。"
+          "适合长日志分析、RAG 知识库问答、代码仓库阅读和 Agent 工具输出过长的工作流。",
+          "适用线索：The agent gets the part it asks for. The full output stays in the local index, and ctxsearch reads it back."
+        ]
+      }
+    },
+    {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "topics": [
+        "2d-game",
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "game-development",
+        "gamedev",
+        "gemini",
+        "godot",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-animation",
+        "sprite-generator",
+        "spritesheet",
+        "tilemap",
+        "unity"
+      ],
+      "homepage": "https://asf.suixu.ai",
+      "language": "Python",
+      "starsGained": 10223,
+      "totalStars": 16821,
+      "forks": 1358,
+      "license": "MIT",
+      "pushedAt": "01/02/2027 03:51:04",
+      "tags": [
+        "agent",
+        "llm",
+        "learning"
+      ],
+      "zhSummary": "",
+      "summarySource": "pending",
+      "insight": {
+        "source": "readme",
+        "readmeTitle": "",
+        "category": "agent-skills",
+        "zhTitle": "AI 编程 Agent 技能库",
+        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
+        "featurePoints": [
+          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
+          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
+          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
+        ],
+        "scenarioPoints": [
+          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
+          "适用线索：All four agents at once (needs Node.js)"
         ]
       }
     },
@@ -1149,11 +1231,11 @@ window.GITHUB_AI_TRENDS = {
       ],
       "homepage": "https://www.horizon1123.top",
       "language": "Python",
-      "starsGained": 9553,
-      "totalStars": 25125,
-      "forks": 3219,
+      "starsGained": 9857,
+      "totalStars": 25336,
+      "forks": 3243,
       "license": "MIT",
-      "pushedAt": "01/01/2027 10:08:34",
+      "pushedAt": "01/02/2027 03:57:23",
       "tags": [
         "agent",
         "llm"
@@ -1173,56 +1255,6 @@ window.GITHUB_AI_TRENDS = {
         "scenarioPoints": [
           "适合先打开仓库 README 和示例快速试用，再判断是否值得接入自己的工作流。",
           "适用线索：With Node.js 22.20+, install the Horizon skill for Claude Code, Codex, OpenCode, or OpenClaw:"
-        ]
-      }
-    },
-    {
-      "owner": "0x0funky",
-      "repo": "agent-sprite-forge",
-      "fullName": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "gemini",
-        "grok",
-        "grok-build",
-        "pixel-art",
-        "sprite-generator"
-      ],
-      "homepage": "",
-      "language": "Python",
-      "starsGained": 9413,
-      "totalStars": 16387,
-      "forks": 1332,
-      "license": "MIT",
-      "pushedAt": "01/01/2027 11:27:42",
-      "tags": [
-        "agent",
-        "llm",
-        "learning"
-      ],
-      "zhSummary": "",
-      "summarySource": "pending",
-      "insight": {
-        "source": "readme",
-        "readmeTitle": "Agent Sprite Forge",
-        "category": "agent-skills",
-        "zhTitle": "AI 编程 Agent 技能库",
-        "zhIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "projectIntro": "面向 Claude Code、Codex、Cursor 等 AI 编程 Agent 的工程技能集合，把 API 设计、前端工程、测试、评审等工作沉淀成可复用操作规范。",
-        "featurePoints": [
-          "提供按任务触发的 Agent 技能，让模型在写代码、设计接口、构建 UI 等场景调用对应工程流程。",
-          "把工程经验写成可复用技能文件，减少 Agent 生成泛泛代码或漏掉关键检查。",
-          "适配多种 AI 编程环境，重点提升编码 Agent 的项目执行质量，而不是压缩上下文。"
-        ],
-        "scenarioPoints": [
-          "适合经常用 Claude Code、Codex、Cursor 做真实项目开发的人，把常用工程规范变成 Agent 可执行技能。",
-          "适用线索：Claude Code (plugin)"
         ]
       }
     }
